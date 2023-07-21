@@ -1,1 +1,12 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
+
+* 1.0.0 First Major Release. Many changes for the conference version. Since prior to this point all changes were internal, won't list them all here, but will keep better records from now on.
+* 0.2.1 Various bug fixes. PRs from Cameron (Thank you!). input clique rounding up now. Victims/attackers no longer being counted. No more windows support.
+* 0.2.0 Fixed subgraph issues. Changed the -1 and 101% cases to be SpecialPercentAdoptions
+* 0.1.03 Fixed subgraph bug that resulted in incorrect graphs
+* 0.1.02 Removed slots from ASes since it does not increase speed, and now ASes with different slots can be interchanged
+* 0.1.01 Added optional gao rexford kwargs to allow easier subclassing (I undid this)
+* 0.1.0 Major refactor and name change. I believe this version will be stable. Deps saved.
+* 0.0.4 Major refactor
+* 0.0.2 Fixed dependencies so that they weren't relying off ssh, since github doesn't support pip installs with ssh and github actions failed
+* 0.0.1 Refactored package. Semi working version
