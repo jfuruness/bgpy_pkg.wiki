@@ -1,1 +1,32 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
+
+### Some things to note:
+
+When running BGPy, we highly recommend using [PyPy](https://www.pypy.org/features.html) instead of Python. [PyPy](https://www.pypy.org/features.html) is usually 5-10x faster than Python for this repo with no code changes. If you'd rather use Python, that's fine too, simply replace all instances of PyPy with Python3.
+
+We also highly recommend using Python environments. These will not be included in the installation instructions since they are a part of the Python programming language and are also optional. If you don't know what these are, I highly recommend looking them up on [Youtube](https://www.youtube.com).
+
+### Installation Procedures
+
+After installing Python, PyPy, and Pip, run:
+
+```bash
+# Needed for graphviz and Pillow
+sudo apt-get install -y graphviz libjpeg-dev zlib1g-dev
+pypy3 -m pip install pip --upgrade
+pypy3 -m pip install wheel --upgrade
+```
+
+If you want to install BGPy for production:
+
+```bash
+pypy3 -m pip install git@github.com:jfuruness/bgpy.git
+```
+
+If you want to install BGPy for development:
+
+```bash
+git clone https://github.com/jfuruness/bgpy.git
+cd bgpy
+pypy3 -m pip install -e .[test]
+```
