@@ -30,3 +30,5 @@ git clone https://github.com/jfuruness/bgpy.git
 cd bgpy
 pypy3 -m pip install -e .[test]
 ```
+
+Testing instructions located [here](https://github.com/jfuruness/bgpy/wiki/Testing)
