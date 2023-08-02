@@ -4,6 +4,8 @@
 
 # bgpy
 
+# NOTE: These docs are in the process of being updated and will be completed August 3rd
+
 This documentation is meant to serve as an implementation guide for using and extending BGPy. Rather than copying all of the information here, see an in depth overview of BGPy in (insert link here once published). Additionally, unlike the paper, which takes a top down approach, this documentation takes a bottom up approach, from the simulation engine, to the framework, to the test suite.
 
 The [Simulation Engine](https://github.com/jfuruness/bgpy/wiki/Simulation-Engine) at a high level can simulate BGP on the AS topology. It is flexible enough that a user can define their own routing policies for any given AS, and has built in functionality to be able to use real world ROV data in the simulations.
