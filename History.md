@@ -1,5 +1,6 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.0.02 Updates to PDF aggregation. Mypy fixes. Added conference examples to test suite.
 * 1.0.0 First Major Release. Many changes for the conference version. Since prior to this point all changes were internal, won't list them all here, but will keep better records from now on.
 * 0.2.1 Various bug fixes. PRs from Cameron (Thank you!). input clique rounding up now. Victims/attackers no longer being counted. No more windows support.
 * 0.2.0 Fixed subgraph issues. Changed the -1 and 101% cases to be SpecialPercentAdoptions
