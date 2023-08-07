@@ -41,4 +41,4 @@ This allows us to converge in O(E) time in a single round of propagation, allowi
 
 Of course, you can propagate for multiple rounds, this is simply a parameter to the simulator class, and indeed some of our projects use this feature to do things like propagate route leaks (which require two rounds of propagation since they violate the valley free routing rules and principles).
 
-[Next: Conclusion](https://github.com/jfuruness/bgpy/wiki/Conclusion) 
+[Conclusion and Future Work](https://github.com/jfuruness/bgpy/wiki/Conclusion-And-Future-Work)
