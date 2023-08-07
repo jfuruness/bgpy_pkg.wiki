@@ -34,3 +34,7 @@ Then there is a background in BGP, ROV, BGP Hijacking, etc. These papers will pr
 3. Profiling BGP Serial Hijackers: Capturing Persistent Misbehavior in the Global Routing Table
 4. Mind Your Blocks: On the Stealthiness of Malicious BGP Hijacks
 5. RPKI is Coming of Age: A Longitudinal Study of RPKI Deployment and Invalid Route Origins
+
+Beyond that, here is an example that we will go over with some very brief BGP Background:
+
+![](https://drive.google.com/file/d/1puqxtJEFtUpx8gEKTT87jh5tzcJvc3LB/view?usp=sharing)
