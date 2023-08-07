@@ -50,6 +50,4 @@ for percent_adopt in percent_adoptions:
             engine.clear()
 ```
 
-### Scenario
-
-From here on in  we will focus on the examples contained within 
+[Next: Code Examples](https://github.com/jfuruness/bgpy/wiki/Code-Examples) 
