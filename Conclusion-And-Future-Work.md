@@ -5,7 +5,6 @@
 ### Conclusion
 
 This concludes our tutorial. Don't forget, after installing BGPy, you can now run the examples we've been discussing by running the simulation.py file located [here](https://github.com/jfuruness/bgpy/blob/master/scripts/tutorial/simulation.py).
-NOTE: We've discovered a bug that's affecting some of the graphs since we did the latest release. We hope to have it corrected by EOD August 8th 2023. Thank you for your patience.
 
 Below is some future work if you'd like to contribute.
 
