@@ -1,5 +1,7 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+[Tutorial](https://github.com/jfuruness/bgpy/wiki/Tutorial)
+
 The Simulation Framework makes the graphs on the previous tutorial section possible.
 The Simulation Framework contains the simulation class, which controls all overarching aspects of the simulation. This includes the number of trials, the percent adoptions (the X axis on the graph on the previous tutorial section), the number of rounds of propagation, etc.
 Scenario classes are also included, which control the attacker strategy and the defensive routing policy.
