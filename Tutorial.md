@@ -1,5 +1,7 @@
 This tutorial is meant to be a walk through for how to use and extend BGPy for your own projects. For the high level overview of BGPy, I highly recommend reading our publication. I won't repeat the details here. Once we have posted it online I will add the link here, but for now you can probably download it from CSET2023, the conference we have published it in, or you can just ask for it in an email to jfuruness@gmail.com and I would be happy to provide.
 
+* [Background]()
+
 # Background
 
 Beyond the background in the paper, there are two areas you should be aware of. Programming skills and a background in BGP
