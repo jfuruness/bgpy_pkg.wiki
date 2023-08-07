@@ -17,4 +17,18 @@ cd bgpy
 tox
 ```
 
-Otherwise, whenever you push your code, github actions will automatically run all linters and tests in github
+Otherwise, whenever you push your code, github actions will automatically run all linters and tests in github.
+
+Additionally, if you want to view the diagrams from the system test suite, when you run your system tests you can run them with a --view argument. For example:
+
+```
+cd bgpy
+pytest bgpy --view
+```
+
+If you have just written a new system test, and want to write the results without verifying, use the --overwrite flag. This is often used to write results before verifying, and then verifying afterwards, which is much faster than writing them out by hand.
+
+```
+cd bgpy
+pytest bgpy --overwrite
+```
