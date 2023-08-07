@@ -10,3 +10,5 @@ There are also classes that control the metrics that output the graphs on the pr
 ![Image](https://drive.google.com/uc?export=view&id=1Ps_7WHglTGLGPehq4Gnh-m45g34TOtkf)
 
 Above is an image of the Simulation Framework and how it interacts with the Simulation Engine, which can simulate BGP (we will discuss the Simulation Engine later).
+
+### How the Simulation Framework Works
