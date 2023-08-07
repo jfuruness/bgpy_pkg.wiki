@@ -82,4 +82,4 @@ class SubprefixHijack(Scenario):
         return tuple(anns)
 ```
 
-[Next: Code Examples](https://github.com/jfuruness/bgpy/wiki/Code-Examples) 
+[Next: Simulation Code Example](https://github.com/jfuruness/bgpy/wiki/Simulation-Code-Example) 
