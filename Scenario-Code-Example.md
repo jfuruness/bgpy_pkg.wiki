@@ -2,7 +2,7 @@
 
 [Tutorial](https://github.com/jfuruness/bgpy/wiki/Tutorial)
 
-### Code Examples
+### Scenario Code Example
 
 For the remainder of this walkthrough we will refer to code examples located within [this folder](https://github.com/jfuruness/bgpy/tree/master/scripts/tutorial).
 
