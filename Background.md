@@ -37,4 +37,4 @@ Then there is a background in BGP, ROV, BGP Hijacking, etc. These papers will pr
 
 Beyond that, here is an example that we will go over with some very brief BGP Background:
 
-![](https://drive.google.com/file/d/1puqxtJEFtUpx8gEKTT87jh5tzcJvc3LB/view?usp=sharing)
+![Image](https://drive.google.com/file/d/1puqxtJEFtUpx8gEKTT87jh5tzcJvc3LB/view?usp=sharing)
