@@ -49,3 +49,7 @@ for percent_adopt in percent_adoptions:
             # Remove announcements from the graph
             engine.clear()
 ```
+
+### Scenario
+
+From here on in  we will focus on the examples contained within 
