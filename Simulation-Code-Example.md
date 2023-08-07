@@ -12,6 +12,7 @@ This is the actual code that was used to generate those graphs earlier.
 You can see the code [here](https://github.com/jfuruness/bgpy/blob/master/scripts/tutorial/simulation.py), but I've also copied it into the documentation for ease of viewing
 
 ```python
+from multiprocessing import cpu_count
 from pathlib import Path
 
 from subprefix_hijack import SubprefixHijack
@@ -39,8 +40,8 @@ def main():
             ScenarioConfig(ScenarioCls=SubprefixHijack, AdoptASCls=PeerROVAS),
         ),
         output_dir=Path("~/Desktop/tutorial_ex").expanduser(),
-        num_trials=2,
-        parse_cpus=2,
+        num_trials=100,
+        parse_cpus=cpu_count(),
     )
     sim.run()
 
