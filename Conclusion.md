@@ -4,7 +4,7 @@
 
 ### Conclusion
 
-This concludes our tutorial. Don't forget, after installing BGPy, you can now run the examples we've been discussing by running the simulation.py file located here.
+This concludes our tutorial. Don't forget, after installing BGPy, you can now run the examples we've been discussing by running the simulation.py file located [here](https://github.com/jfuruness/bgpy/blob/master/scripts/tutorial/simulation.py).
 
 Below is some future work if you'd like to contribute.
 
