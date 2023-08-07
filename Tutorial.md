@@ -6,3 +6,4 @@ This tutorial is meant to be a walk through for how to use and extend BGPy for y
 * [Simulation Framework](https://github.com/jfuruness/bgpy/wiki/Simulation-Framework)
 * [Scenario Code Example](https://github.com/jfuruness/bgpy/wiki/Scenario-Code-Example)
 * [Simulation Code Example](https://github.com/jfuruness/bgpy/wiki/Simulation-Code-Example)
+* [AS Class Code Example](https://github.com/jfuruness/bgpy/wiki/AS-Class-Code-Example)
