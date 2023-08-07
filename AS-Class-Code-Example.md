@@ -74,4 +74,4 @@ class PeerROVAS(BGPSimpleAS):
             )
 ```
 
-[Next: AS Class Code Example](https://github.com/jfuruness/bgpy/wiki/AS-Class-Code-Example) 
+[Next: Announcement Code Example](https://github.com/jfuruness/bgpy/wiki/Announcement-Code-Example) 
