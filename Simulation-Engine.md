@@ -6,6 +6,10 @@
 
 The AS and Announcement classes are utilitized in the simulation engine.
 The simulation engine abstracts away packet level and intra domain routing details to perform BGP simulations by propagating announcements across the entire AS topology.
+
+![Image](https://drive.google.com/uc?export=view&id=1Ps_7WHglTGLGPehq4Gnh-m45g34TOtkf)
+
+
 We abstract away this low level data again because:
 * We don’t have good ground truth data for things like iBGP, MED, etc
 * We want to run efficiently on normal hardware and still be able to write in a high level language such as Python
