@@ -14,11 +14,7 @@ The [Simulation Framework](https://github.com/jfuruness/bgpy/wiki/Simulation-Fra
 
 BGPy also contains a [System Test Suite](https://github.com/jfuruness/bgpy/wiki/System-Test-Suite). This test suite allows users to run various attack defense scenarios on small topologies, ensure that they are functioning properly, and generates diagrams for easy viewing of these results.
 
-* Code Extensions
-    * [Simulation Engine](https://github.com/jfuruness/bgpy/wiki/Simulation-Engine)
-    * [Simulation Framework](https://github.com/jfuruness/bgpy/wiki/Simulation-Framework)
-    * [System Test Suite](https://github.com/jfuruness/bgpy/wiki/System-Test-Suite)
-    * Usage Examples
+* [Tutorial](https://github.com/jfuruness/bgpy/wiki/Tutorial)
 * [Installation](https://github.com/jfuruness/bgpy/wiki/Installation)
 * [Testing](https://github.com/jfuruness/bgpy/wiki/Testing)
 * [Development/Contributing](https://github.com/jfuruness/bgpy/wiki/Development-Contributing)
