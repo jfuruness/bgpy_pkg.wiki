@@ -1,5 +1,6 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.02.00 Fixed a bug that resulted in tox failing when run with python3.10. Pytest did not fail, and tox with pypy did not fail, but sometimes the test would fail when run with tox and python3.10. Just had to change a list comparison to a set comparison in the tests, it didn't affect the results.
 * 1.01.00 Fixed a bug resulting in incorrectly graphed data
 * 1.0.03 Documentation updates and code examples
 * 1.0.02 Updates to PDF aggregation. Mypy fixes. Added conference examples to test suite. Fixed bug when using SpecialPercentAdoption
