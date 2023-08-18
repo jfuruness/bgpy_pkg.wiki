@@ -1,5 +1,7 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.05.00 Fixed a typo on ```get_real_world_rov_asn_cls_dict``` that resulted in an error
+* 1.04.00 Remove self parameter from ```get_real_world_rov_asn_cls_dict```
 * 1.04.00 Remove self parameter from ```get_real_world_rov_asn_cls_dict```
 * 1.03.01 Moved ```get_real_world_rov_asn_cls_dict``` to a top level import
 * 1.03.00 Removed ```__init_subclass__``` from Announcement class since Announcement was changed to a dataclass, which screwed up subclassing
