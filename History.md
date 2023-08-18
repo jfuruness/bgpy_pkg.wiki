@@ -1,5 +1,6 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.03.00 Removed ```__init_subclass__``` from Announcement class since Announcement was changed to a dataclass, which screwed up subclassing
 * 1.02.00 Fixed a bug that resulted in tox failing when run with python3.10. Pytest did not fail, and tox with pypy did not fail, but sometimes the test would fail when run with tox and python3.10. Just had to change a list comparison to a set comparison in the tests, it didn't affect the results.
 * 1.01.00 Fixed a bug resulting in incorrectly graphed data
 * 1.0.03 Documentation updates and code examples
