@@ -8,6 +8,12 @@ Beyond the other examples, a common class that often warrants extension is the a
 You can see the base class [here](https://github.com/jfuruness/bgpy/blob/master/bgpy/simulation_engine/announcement.py)
 
 ```python
+from dataclasses import dataclass
+
+from yamlable import yaml_info
+
+from bgpy import Announcement
+
 @yaml_info(yaml_tag="ROVPPAnn")
 @dataclass(frozen=true, slots=true)
 class ROVPPAnn(Announcement):
