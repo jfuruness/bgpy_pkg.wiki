@@ -4,7 +4,10 @@
 
 ### Engine Tests
 
-There is also the ability to produce system tests that result in diagrams that can be easily viewed. These are essential for debugging routing policies on a small scale.
+There is also the ability to produce system tests that result in diagrams that can be easily viewed, such as the one below. These are essential for debugging routing policies on a small scale.
+
+![Image](https://drive.google.com/uc?export=view&id=1puqxtJEFtUpx8gEKTT87jh5tzcJvc3LB)
+
 
 To do this, we use the pytest framework. You can see an example of how to run this on a single config object in bgpy/scripts/tutorial/tests.
 
