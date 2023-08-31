@@ -1,5 +1,12 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.06.00
+  * fixed .gitignore, which was tracking all the guesses for the tests
+  * Added system test tutorial, both in code and in docs
+  * Added necessary columns to CSVs (required a test overwrite for both bgp and ROV++)
+  * Fixed an issue where graphs were no longer being saved in directories and were instead being saved in one giant folder
+  * Raised an exception with special percent adoptions bug
+  * Added links to the paper in the docs and finalized the docs, also adding ROV++ as a reference
 * 1.05.00 Fixed a typo on ```get_real_world_rov_asn_cls_dict``` that resulted in an error
 * 1.04.00 Remove self parameter from ```get_real_world_rov_asn_cls_dict```
 * 1.04.00 Remove self parameter from ```get_real_world_rov_asn_cls_dict```
