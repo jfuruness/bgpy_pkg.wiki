@@ -1,5 +1,9 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.07.00
+  * Fixed mypy issues
+  * Fixed black linter issues
+  * Added "ALL" subcategory of ASes both to the enums and to the CAIDA collector
 * 1.06.00
   * fixed .gitignore, which was tracking all the guesses for the tests
   * Added system test tutorial, both in code and in docs
