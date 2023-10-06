@@ -1,5 +1,6 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.08.01 When multiple scenarios are being compared with various numbers of attackers, the scenarios with more attackers are now using a superset of attackers from the scenarios with less attackers.
 * 1.08.00 Fixed multi attacker issue where if you ran different levels of attackers on the same graph it would default to the first number of attackers used
 * 1.07.00
   * Fixed mypy issues
