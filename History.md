@@ -1,5 +1,6 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.13.00 Correctly changed the name to bgpy_pkg
 * 1.12.00 Changed the name to bgpy_pkg. Amazingly, this is not a breaking change, as git will simply reroute you, and this was not published to pypi yet. With this version, we are now live on pypi under bgpy_pkg
 * 1.11.00 Fixed a typo in the previous commit, fixed minor linter errors
 * 1.10.03 Extended the EngineTester class to be more easily extended
