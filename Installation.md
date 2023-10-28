@@ -15,6 +15,8 @@ After installing Python, PyPy, and Pip, run:
 sudo apt-get install -y graphviz libjpeg-dev zlib1g-dev
 pypy3 -m pip install pip --upgrade
 pypy3 -m pip install wheel --upgrade
+# Numpy for some reason needs a special install due to https://github.com/numpy/numpy/issues/24964
+pip install numpy --config-settings=setup-args="-Dallow-noblas=true"
 ```
 Before doing a pypi release we discovered that BGPy was already taken, so you can merely install bgpy_pkg and just import from bgpy.
 
