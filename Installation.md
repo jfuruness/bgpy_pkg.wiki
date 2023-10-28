@@ -16,17 +16,18 @@ sudo apt-get install -y graphviz libjpeg-dev zlib1g-dev
 pypy3 -m pip install pip --upgrade
 pypy3 -m pip install wheel --upgrade
 ```
+Before doing a pypi release we discovered that BGPy was already taken, so you can merely install bgpy_pkg and just import from bgpy.
 
 If you want to install BGPy for production:
 
 ```bash
-pypy3 -m pip install git@github.com:jfuruness/bgpy.git
+pypy3 -m pip install bgpy_pkg
 ```
 
 If you want to install BGPy for development:
 
 ```bash
-git clone https://github.com/jfuruness/bgpy.git
+git clone https://github.com/jfuruness/bgpy_pkg.git
 cd bgpy
 pypy3 -m pip install -e .[test]
 precommit install
