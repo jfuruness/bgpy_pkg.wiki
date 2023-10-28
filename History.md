@@ -1,5 +1,7 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.10.02 Added optional arg to get_real_world_asn_cls_dict for caida_run_kwargs
+* 1.10.01 Added ASGroups to top level import
 * 1.10.00 Fixed bugs in the deprecated simulation_framework aka subgraph_simulation_framework. Added another deprecated function to scenario.py. Added caida_run_kwargs to the simulation to allow the passing in of a specific datetime. Added metadata to deprecated subgraph simulator
 * 1.09.00 Added deprecated simulation framework so that a few PhD students could use it to graduate. Fixed .gitignore, moved the data collection out into it's own function within the Simulation class. Added deprecated function to the scenario class.
 * 1.08.02 Added an optional kwarg to the graph factory class for easy relabelling
