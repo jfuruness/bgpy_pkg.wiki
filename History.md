@@ -1,5 +1,6 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.14.00 Updated deprecated simulator
 * 1.13.00 Correctly changed the name to bgpy_pkg within setup.cfg
 * 1.12.00 Changed the name to bgpy_pkg. Amazingly, this is not a breaking change, as git will simply reroute you, and this was not published to pypi yet. With this version, we are now live on pypi under bgpy_pkg
 * 1.11.00 Fixed a typo in the previous commit, fixed minor linter errors
