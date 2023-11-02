@@ -6,6 +6,8 @@ When running BGPy, we highly recommend using [PyPy](https://www.pypy.org/feature
 
 We also highly recommend using Python environments. These will not be included in the installation instructions since they are a part of the Python programming language and are also optional. If you don't know what these are, I highly recommend looking them up on [Youtube](https://www.youtube.com).
 
+This has only been tested on ubuntu, but it's been used on windows, mac, redhat, without issues (although the apt install commands below may need to be modified)
+
 ### Installation Procedures
 
 After installing Python, PyPy, and Pip, run:
