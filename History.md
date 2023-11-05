@@ -1,5 +1,6 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.17.01 Patch for line markers
 * 1.17.00 Added markers and line styles to the graphs
 * 1.16.00 Added optional graphing kwargs for running simulations
 * 1.15.00 Added deprecated subgraph simulation param for scenarios
