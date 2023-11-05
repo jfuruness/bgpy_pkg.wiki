@@ -1,5 +1,6 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.16.00 Added optional graphing kwargs for running simulations
 * 1.15.00 Added deprecated subgraph simulation param for scenarios
 * 1.14.01 Upgraded PyYaml to work with redhat
 * 1.14.00 Updated deprecated simulator
