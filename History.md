@@ -1,5 +1,6 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 1.17.02 Patch for ```MetricTracker.__add__``` deepcopy slowdowns when running with large trials and cpu cores
 * 1.17.01 Patch for line markers
 * 1.17.00 Added markers and line styles to the graphs
 * 1.16.00 Added optional graphing kwargs for running simulations
