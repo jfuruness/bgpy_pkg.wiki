@@ -25,3 +25,7 @@ Thank you for taking this tutorial! This documentation is fairly new and a bit s
 * Rust bindings with the PyO3 crate for speed improvements
 * More real data as defaults (IXPs, BGP communities, AS Blacklists, etc)
 * etc
+
+### Citations and Use Cases
+
+If you want to hear more about some citations and/or use cases, please check them out here: https://github.com/jfuruness/bgpy_pkg/wiki/Citations-and-Use-Cases
