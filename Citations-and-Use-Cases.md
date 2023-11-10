@@ -36,3 +36,29 @@ location = {Marina del Rey, CA, USA},
 series = {CSET '23}
 }
 ```
+
+# ROV++:
+
+### ROV++ Description
+
+ROV++ contains multiple variants that are incremental improvements over ROV
+
+### ROV++ Links
+
+* Github: https://github.com/jfuruness/rovpp
+* PyPi: https://pypi.org/project/rovpp/
+* Paper: https://www.ndss-symposium.org/wp-content/uploads/ndss2021_1A-4_24438_paper.pdf
+* Unofficial Paper: https://www.researchgate.net/publication/346777643_ROV_Improved_Deployable_Defense_against_BGP_Hijacking
+
+### ROV++ Citation:
+
+```
+@inproceedings{inproceedings,
+author = {Morillo, Reynaldo and Furuness, Justin and Herzberg, Amir and Morris, Cameron and Breslin, James},
+year = {2020},
+month = {12},
+pages = {},
+title = {ROV++: Improved Deployable Defense against BGP Hijacking},
+doi = {10.14722/ndss.2021.24438}
+}
+```
