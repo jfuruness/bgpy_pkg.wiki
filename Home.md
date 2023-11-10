@@ -15,6 +15,7 @@ The Simulation Framework is a wrapper around the Simulation Engine. The Simulati
 BGPy also contains a System Test Suite. This test suite allows users to run various attack defense scenarios on small topologies, ensure that they are functioning properly, and generates diagrams for easy viewing of these results.
 
 * [Tutorial](https://github.com/jfuruness/bgpy/wiki/Tutorial)
+* [Citations and Use Cases](https://github.com/jfuruness/bgpy/wiki/Citations-and-Use-Cases)
 * [Installation](https://github.com/jfuruness/bgpy/wiki/Installation)
 * [Testing](https://github.com/jfuruness/bgpy/wiki/Testing)
 * [Development/Contributing](https://github.com/jfuruness/bgpy/wiki/Development-Contributing)
