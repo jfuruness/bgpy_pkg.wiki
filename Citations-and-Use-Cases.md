@@ -49,8 +49,11 @@ ROV++ contains multiple variants that are incremental improvements over ROV
 * PyPi: https://pypi.org/project/rovpp/
 * Paper: https://www.ndss-symposium.org/wp-content/uploads/ndss2021_1A-4_24438_paper.pdf
 * Unofficial Paper: https://www.researchgate.net/publication/346777643_ROV_Improved_Deployable_Defense_against_BGP_Hijacking
+* Journal Version: (in progress)
 
 ### ROV++ Citation:
+
+(Journal version in progress)
 
 ```
 @inproceedings{inproceedings,
