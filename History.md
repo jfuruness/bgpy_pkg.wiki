@@ -1,5 +1,7 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 2.0.0
+  * Modified file structure to account for multiple engines, frameworks etc. Now folders consist of as_graphs (previously CAIDACollector), enums, simulation_engines, simulation_frameworks. Very different init structure as well to better clarify imports.
 * 1.18.02 Fixed bug where two scenarios running with different versions of mixed deployment would not set adopting ASes properly for the hardcoded_asn_cls_dict
 * 1.18.01 Better error messages for hardcoded_asn_cls_dict being a frozendict
 * 1.18.00 Update to CAIDA collector for more clear error messages
