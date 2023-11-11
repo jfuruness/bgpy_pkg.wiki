@@ -8,6 +8,10 @@
   * Updated keywords
   * Updated Gao Rexford funcs to be more like bgpsecsim
   * Added parameters for SimulationEngineCls and CaidaCollectorClass to simulation.py
+* 1.18.06 Fix in deprected subgraph simulator for an assert statement involving the labels
+* 1.18.05 Updated PyPi README description
+* 1.18.04 Updated keywords in setup.cfg
+* 1.18.03 Removed very old tests that are no longer supported
 * 1.18.02 Fixed bug where two scenarios running with different versions of mixed deployment would not set adopting ASes properly for the hardcoded_asn_cls_dict
 * 1.18.01 Better error messages for hardcoded_asn_cls_dict being a frozendict
 * 1.18.00 Update to CAIDA collector for more clear error messages
