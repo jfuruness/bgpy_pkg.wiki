@@ -8,6 +8,7 @@
   * Updated keywords
   * Updated Gao Rexford funcs to be more like bgpsecsim
   * Added parameters for SimulationEngineCls and CaidaCollectorClass to simulation.py
+* 1.18.06 Updated deprecated scenario funcs to remove warnings since it adds 17s per trial in ezbgp project (it's still deprecated though, although the way to get to that func is with the subgraph, and there is a warning in that)
 * 1.18.06 Fix in deprected subgraph simulator for an assert statement involving the labels
 * 1.18.05 Updated PyPi README description
 * 1.18.04 Updated keywords in setup.cfg
