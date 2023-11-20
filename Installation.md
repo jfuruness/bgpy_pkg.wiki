@@ -8,7 +8,9 @@ We also highly recommend using Python environments. These will not be included i
 
 This has only been tested on ubuntu, but it's been used on windows, mac, redhat, without issues (although the apt install commands below may need to be modified)
 
-NOTE: while installing with python will enforce that you use python3.10 and up, installing with pypy will not automatically enforce that you use pypy3.10 and up, although it is a requirement that you MUST use pypy3.10 and up
+NOTE: while installing with python will enforce that you use python3.10 and up, installing with pypy will not automatically enforce that you use pypy3.10 and up, although it is a requirement that you MUST use pypy3.10 and up (if you plan on using pypy instead of Python)
+Additionally, you likely must install this directly from the download by using this link https://www.pypy.org/download.html.
+Also if you have problems with pypy, you can always use Python, although it is considerably slower.
 
 ### Installation Procedures
 
