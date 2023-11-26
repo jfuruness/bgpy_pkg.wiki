@@ -8,8 +8,9 @@
   * Updated keywords
   * Updated Gao Rexford funcs to be more like bgpsecsim
   * Added parameters for SimulationEngineCls and CaidaCollectorClass to simulation.py
+* 1.21.0 Changed CSVs to be outcome.name instead of outcome.value
 * 1.20.0
-  * output Outcome.name instead of Outcome.value in the CSV
+  * output metric_key.name instead of metric.value in the CSV
   * added back SpecialPercentAdoptions. I couldn't reproduce the error, I think it may have just been due to large variability at low numbers of ASes (just 1 AS)
   * Fixed bug in GraphFactory for Any (introduced in 1.19.0) and fixed type in MetricKey (introduced in (1.19.0)
 * 1.19.0
