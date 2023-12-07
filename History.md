@@ -1,6 +1,6 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
-* 2.0.0
+* 3.0.0
   * Different init structure as well to better clarify imports.
   * Upgraded all dependencies
   * Split the AS Class and it's routing policy
@@ -8,6 +8,7 @@
   * Updated keywords
   * Updated Gao Rexford funcs to be more like bgpsecsim
   * Added parameters for SimulationEngineCls and CaidaCollectorClass to simulation.py
+* 2.0.0 Added IXPs to the BGPDAG class within the CAIDACollector. This is a breaking change because anyone using the system test engine will need to rerun their tests with --overwrite. Now the IXPs are being saved to the yaml, so the yaml for the engine will have changed, and if you don't overwrite, the tests will break.
 * 1.21.0 Changed CSVs to be outcome.name instead of outcome.value
 * 1.20.0
   * output metric_key.name instead of metric.value in the CSV
