@@ -8,7 +8,9 @@
   * Updated keywords
   * Updated Gao Rexford funcs to be more like bgpsecsim
   * Added parameters for SimulationEngineCls and CaidaCollectorClass to simulation.py
-* 2.0.0 Added IXPs to the BGPDAG class within the CAIDACollector. This is a breaking change because anyone using the system test engine will need to rerun their tests with --overwrite. Now the IXPs are being saved to the yaml, so the yaml for the engine will have changed, and if you don't overwrite, the tests will break.
+* 2.0.0
+    * Added IXPs to the BGPDAG class within the CAIDACollector. This is a breaking change because anyone using the system test engine will need to rerun their tests with --overwrite. Now the IXPs are being saved to the yaml, so the yaml for the engine will have changed, and if you don't overwrite, the tests will break.
+    * Additionally changed a function called _get_engine in the EngineTester so that the scenario gets passed in the engine class when it get initialized for the tests, which is the way it's meant to be. Unless you've overwritten that function in the engine_tester.py, this change won't affect you.
 * 1.21.0 Changed CSVs to be outcome.name instead of outcome.value
 * 1.20.0
   * output metric_key.name instead of metric.value in the CSV
