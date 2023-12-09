@@ -70,36 +70,24 @@ doi = {10.14722/ndss.2021.24438}
 
 ### BGP-iSec Description
 
-BGP-iSec includes improvements over BGPSec for path manipulation attacks and defense
+BGP-iSec includes enhancements to BGPSec for defending against path manipulation attacks.
 
 ### BGP-iSec Links
 
-* Github: 
-* PyPi: N/A
-* Paper: (paper just accepted, camera ready version coming soon)
-* Unofficial paper: (paper just accepted, camera ready version coming soon)
+* Github: https://github.com/c-morris/bgpy_pathsec
+* Paper: https://www.researchgate.net/publication/375553362_BGP-iSec_Improved_Security_of_Internet_Routing_Against_Post-ROV_Attacks
 
 ### BGP-iSec Citation:
-
-(paper just accepted, citation coming soon)
-
-# BGP-iSec Low:
-
-### BGP-iSec Low Description
-
-(in progress)
-
-### BGP-iSec Low Links
-
-* Github: (not yet public)
-* PyPi: (not yet public)
-* Paper: (in progress)
-* Unofficial paper: (in progress)
-
-### BGP-iSec Low Citation:
-
-(in progress)
-
+```
+@inproceedings{ndss2024:241035,
+author = {Cameron Morris and Amir Herzberg and Bing Wang and Samuel Secondo},
+title = {{BGP}-i{S}ec: {I}mproved {S}ecurity of {I}nternet {R}outing against {P}ost-{ROV} {A}ttacks},
+booktitle = {Proceedings of the 2024 Network and Distributed System Security ({NDSS}) Symposium},
+year = {2024},
+isbn = {1-891562-93-2},
+doi = {10.14722/ndss.2024.241035}
+}
+```
 
 # ROV++V4:
 
