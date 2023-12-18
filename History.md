@@ -1,5 +1,20 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 3.0.0
+    * Significant refactor in almost every class.
+  * Split the AS Class and it's routing policy
+    * This was a necessary change to be able to more easily support Rust objects, since we were using the Python __class__ to swap out objects for no good reason
+    * Much more modular imo
+  * Different init structure as well to better clarify imports
+  * Upgraded all dependencies
+  * Updated keywords
+  * Updated Gao Rexford funcs to be more like bgpsecsim
+    * Before I was having a bunch of nested if statements. MUCH better to just do this in a simple for loop
+  * Added parameters for SimulationEngineCls and CaidaCollectorClass to simulation.py
+    * This will make it much easier to swap out Rust modules with this
+  * Significant refactor around the ASGraphs so that we could have any AS graph implementation. Before the CAIDACollector class was from another repo, when we merged it into BGPy we did not set up the proper abstractions. That's what this refactor is meant to address.
+  * Significant refactor around the SimulationEngine, so that it does not inherit from the ASGraph, but rather takes in an ASGraph as a parameter and controls it. This way you can have any type of ASGraph in the SimulationEngine without crazy inheritance.
+  * significant changes in the scenario class - moved the seed_announcements and set_as_classes out into the SimulationEngine. After all - scenario class should not need to know the internals of the engine! This should be abstracted away.
 * 2.0.0
     * Added IXPs to the BGPDAG class within the CAIDACollector. This is a breaking change because anyone using the system test engine will need to rerun their tests with --overwrite. Now the IXPs are being saved to the yaml, so the yaml for the engine will have changed, and if you don't overwrite, the tests will break.
     * Additionally changed a function called _get_engine in the EngineTester so that the scenario gets passed in the engine class when it get initialized for the tests, which is the way it's meant to be. Unless you've overwritten that function in the engine_tester.py, this change won't affect you.
