@@ -5,6 +5,7 @@
   * Split the AS Class and it's routing policy
     * This was a necessary change to be able to more easily support Rust objects, since we were using the Python __class__ to swap out objects for no good reason
     * Much more modular imo
+    * This also required overhauling the __eq__ functionality in a lot of places
   * Different init structure as well to better clarify imports
   * Upgraded all dependencies
   * Updated keywords
