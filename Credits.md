@@ -12,4 +12,4 @@ Thanks to Matt Jaccino and Tony Zheng for assistance with the initial implementa
 
 Thanks to https://github.com/pybind/python_example for providing a great resource on how to compile C++ into Python
 
-Thanks to the many people who have worked on various iterations of the extrapolator over the years, including, but not limited to Sam Secondo, James Breslin, Michael Pappas
+Thanks to the many people who have worked on various iterations of the extrapolator over the years, including, but not limited to Sam Secondo (https://github.com/Same4254/BGPExtrapolator/), James Breslin, Michael Pappas
