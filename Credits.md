@@ -10,6 +10,8 @@ Thanks to Dr. Herzberg and Dr. Wang for employing me and allowing this project t
 
 Thanks to Matt Jaccino and Tony Zheng for assistance with the initial implementation of the Caida Collector
 
+Thanks to CAIDA for providing AS relationship datasets
+
 Big thanks to pybind11 for not only binding C++ to Python, but also PyPy, and making it so that it is extremely fast!
 
 Thanks to https://github.com/pybind/python_example for providing a great resource on how to compile C++ into Python
