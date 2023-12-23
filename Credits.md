@@ -6,7 +6,7 @@ Thanks to Cameron and Reynaldo for helping out a ton with this simulator and it'
 
 Also thanks to Reynaldo for the awesome name, love it.
 
-Thanks to Dr. Herzberg and Dr. Wang for employing me and allowing this project to be open source
+Thanks to Dr. Herzberg and Dr. Wang for employing me and allowing this project to be open source, as well as advising me throughout my research on BGP for my PhD
 
 Thanks to Matt Jaccino and Tony Zheng for assistance with the initial implementation of the Caida Collector
 
