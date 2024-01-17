@@ -37,6 +37,9 @@ If you want to install BGPy for development:
 ```bash
 git clone https://github.com/jfuruness/bgpy_pkg.git
 cd bgpy
+# Needed for mypy on editable installs 
+# https://github.com/python/mypy/issues/13392
+export SETUPTOOLS_ENABLE_FEATURES="legacy-editable"
 pypy3 -m pip install -e .[test]
 precommit install
 ```
