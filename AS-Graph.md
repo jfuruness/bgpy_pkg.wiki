@@ -12,7 +12,7 @@ In BGPy, we divide an AS Graph into three parts (as can be seen in the bgpy_pkg/
 * ASGraphConstructor: Actually builds the ASGraph object
 * ASGraph: contains the information related to the AS topology
 
-By default, the simulator uses the CAIDA topology given in it's [serial-2 dataset](https://www.caida.org/catalog/datasets/as-relationships/), and you can see the implementation [here](https://github.com/jfuruness/bgpy_pkg/tree/master/bgpy/as_graphs/caida_as_graph).
+By default, the simulator uses the CAIDA topology given in it's [serial-2 dataset](https://www.caida.org/catalog/datasets/as-relationships/), and you can see the implementation of these three base classes [here](https://github.com/jfuruness/bgpy_pkg/tree/master/bgpy/as_graphs/caida_as_graph).
 
 The ASGraph class itself stores the ASes in an as_dict attribute, where the keys are the ASNs, and the values are the as_objects. This is essentially the sole owner of the AS object. If an AS object is deleted out of this dictionary, it will be reclaimed in memory. The AS Graph also has a few AS Groups as attributes, both as sets of ASNs and as sets of AS objects, for convenience. These groups can be changed by modifying the additional_as_group_filters that are passed into the __init__ of this class seen [here](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/as_graphs/base/as_graph/as_graph.py)
 
