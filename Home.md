@@ -7,13 +7,15 @@
 
 # bgpy
 
-This documentation is meant to serve as an implementation guide for using and extending BGPy. Rather than copying all of the information here, see an in depth overview of BGPy [here](https://drive.google.com/file/d/1GNx_M6jd8KVjzvvCkrG6BhkRhf-F-7IM/view?usp=sharing). Additionally, unlike the paper, which takes a top down approach, this documentation takes a bottom up approach, from the simulation engine, to the framework, to the test suite.
+This documentation is meant to serve as an implementation guide for using and extending BGPy. From a high level, BGPy is an extendable BGP simulator that can be used for security simulations for attack and defense. You can see our previous publication of the tool [here](https://drive.google.com/file/d/1GNx_M6jd8KVjzvvCkrG6BhkRhf-F-7IM/view?usp=sharing) for a high level overview (albeit a bit outdated at this point). Additionally, unlike the paper, which takes a top down approach, this documentation takes a bottom up approach, from the as graph, to the simulation engine, to the framework, to the test suite.
 
 The Simulation Engine at a high level can simulate BGP on the AS topology. It is flexible enough that a user can define their own routing policies for any given AS, and has built in functionality to be able to use real world ROV data in the simulations.
 
 The Simulation Framework is a wrapper around the Simulation Engine. The Simulation Framework contains the ability to run various attack defense scenarios. It also contains default metrics that are used for analysis, enabling the user to easily compare different defensive and attacker strategies.
 
 BGPy also contains a System Test Suite. This test suite allows users to run various attack defense scenarios on small topologies, ensure that they are functioning properly, and generates diagrams for easy viewing of these results.
+
+For an in depth understanding, it is highly recommended that users go through the tutorial, which walks through the repository step by step.
 
 * [Tutorial](https://github.com/jfuruness/bgpy/wiki/Tutorial)
 * [Citations and Use Cases](https://github.com/jfuruness/bgpy/wiki/Citations-and-Use-Cases)
