@@ -4,23 +4,22 @@
 
 ### Routing Policy Code Example
 
-Then there are extensions of the BGP AS class.
+Then there are extensions of the BGP Policy class.
 You can configure the routing policy to do basically whatever you want, but often the extensions are fairly simple.
 This is an example of an extension of BGP to perform ROV, where all we need to do is extend the function that checks the validity of the announcement to include a check to see if it’s invalid for ROV
 
-You can see the code [here](https://github.com/jfuruness/bgpy/blob/master/scripts/tutorial/rov_as.py), but I've also copied it into the documentation for ease of viewing
+You can see the code [here](https://github.com/jfuruness/bgpy/blob/master/scripts/tutorial/rov_policy.py), but I've also copied it into the documentation for ease of viewing
 
 ```python
-from bgpy import BGPSimpleAS
-from bgpy import Announcement as Ann
+from bgpy.simulation_engine import BGPSimplePolicy
+from bgpy.simulation_engine import Announcement as Ann
 
 
-class ROVAS(BGPSimpleAS):
-    """An AS that deploys ROV"""
+class ROVPolicy(BGPSimplePolicy):
+    """An Policy that deploys ROV"""
 
     name: str = "TutorialROV"
 
-    # mypy doesn't understand that this func is valid
     def _valid_ann(self, ann: Ann, *args, **kwargs) -> bool:  # type: ignore
         """Returns announcement validity
 
@@ -34,22 +33,19 @@ class ROVAS(BGPSimpleAS):
             return False
         # Use standard BGP to determine if the announcement is valid
         else:
-            # Mypy doesn't map superclasses properly
-            return super(ROVAS, self)._valid_ann(  # type: ignore
-                ann, *args, **kwargs
-            )
+            return super(ROVPolicy, self)._valid_ann(ann, *args, **kwargs)
 ```
 
 And here is the example for Peer ROV (which only filters announcements coming from peers:
 
 ```python
-from bgpy import Announcement as Ann
-from bgpy import BGPSimpleAS
-from bgpy import Relationships
+from bgpy.simulation_engine import Announcement as Ann
+from bgpy.simulation_engine import BGPSimplePolicy
+from bgpy.enums import Relationships
 
 
-class PeerROVAS(BGPSimpleAS):
-    """An AS that deploys PeerROV"""
+class PeerROVPolicy(BGPSimplePolicy):
+    """An Policy that deploys PeerROV"""
 
     name: str = "TutorialPeerROV"
 
@@ -69,7 +65,7 @@ class PeerROVAS(BGPSimpleAS):
         # Use standard BGP to determine if the announcement is valid
         else:
             # Mypy doesn't map superclasses properly
-            return super(PeerROVAS, self)._valid_ann(  # type: ignore
+            return super(PeerROVPolicy, self)._valid_ann(  # type: ignore
                 ann, *args, **kwargs
             )
 ```
