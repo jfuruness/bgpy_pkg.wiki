@@ -51,4 +51,4 @@ if __name__ == "__main__":
     main()
 ```
 
-[Next: AS Class Code Example](https://github.com/jfuruness/bgpy/wiki/AS-Class-Code-Example) 
+[Next: Routing Policy Code Example](https://github.com/jfuruness/bgpy/wiki/AS-Class-Code-Example) 
