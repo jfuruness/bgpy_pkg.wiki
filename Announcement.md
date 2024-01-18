@@ -46,8 +46,12 @@ We'll discuss traceback in later sections of this tutorial. For now, just know t
 
 This is a tuple of BGP communities. We have yet to have any policies that have used this, but it's provided here just in case
 
-##### Other functions and properties
+##### Properties
 
-There are also various useful properties of the Announcement class, such as origin, invalid_by_roa, etc. It's important that when copying the Announcement class, you use the built in copy function of the Announcement. That way, you can change the underlying data structure of the announcement, and the simulations will not break. For example, certain use cases have changed the announcements to not even be a dataclass, and since the Announcement.copy was used everywhere, the announcement was still compatible with the simulations. While this may seem like a good use case for an abstract class, we don't implement an abstract class for the Announcement since it significantly slows down the simulations. Copying of announcements is the number 1 bottleneck, so doing anything that makes that slower (such as inheriting from an abstract class) tends to make this quite a bit slower.
+There are also various useful properties of the Announcement class, such as origin, invalid_by_roa, etc.
+
+##### Copying announcements
+
+It's important that when copying the Announcement class, you use the built in copy function of the Announcement. That way, you can change the underlying data structure of the announcement, and the simulations will not break. For example, certain use cases have changed the announcements to not even be a dataclass, and since the Announcement.copy was used everywhere, the announcement was still compatible with the simulations. While this may seem like a good use case for an abstract class, we don't implement an abstract class for the Announcement since it significantly slows down the simulations. Copying of announcements is the number 1 bottleneck, so doing anything that makes that slower (such as inheriting from an abstract class) tends to make this quite a bit slower.
 
 [Next: Simulation Engine](https://github.com/jfuruness/bgpy/wiki/Simulation-Engine) 
