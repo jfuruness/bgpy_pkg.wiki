@@ -4,7 +4,7 @@
 
 ### BGPPolicy
 
-BGPPolicy, located [here](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp_policy/bgp_policy.py), is the more complicated version of BGPSimplePolicy that we just discussed. Most simulations require only 1 round of propagation. A victim announces a prefix, an attacker attacks the prefix, and metrics are used to determine how successful the attacker is.
+BGPPolicy, located [here](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp_policy/bgp_policy.py), is the more complicated version of BGPSimplePolicy that we just discussed. Most simulations require only 1 round of propagation, since the AS graph converges after only 1 round of propagation. A victim announces a prefix, an attacker attacks the prefix, and metrics are used to determine how successful the attacker is.
 
 However, some simulations require more in depth, complex attacks and require multiple rounds of propagation. Multiple rounds of propagation are required whenever the AS Graph does not converge after a single round of propagation. This mainly occurs for attacks such as route leaks (which break valley free/gao rexford routing), or attacks where the attacker only makes their move after the victim's prefix has propagated to the entire internet. Usually for these attacks, 2 rounds of propagation are required.
 
