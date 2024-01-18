@@ -6,4 +6,25 @@
 
 Routing policies define the import and export policy of each AS. Unlike some previous iterations of BGPy, these are now separate from the AS class so that they are easily swappable. The base class for a policy can be seen [here](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/policy.py)
 
-[Next: Simulation Framework](https://github.com/jfuruness/bgpy/wiki/Simulation-Framework) 
+The base class of the policy defines the core functionality. It must be able to:
+* receive an announcement (which will later be processed).
+* process incoming announcements
+* propagate announcements to providers, peers, and customers
+
+BGPy supports a plethora of routing policies. By May of 2024, we plan on supporting:
+
+* BGP
+* ROV
+* ROV++
+  * v1
+  * v2 (all variants)
+  * v3
+  * corresponding LITE versions
+* BGPSec
+* ASPA
+* BGP-iSec
+* Pathend
+
+If you wish to add a policy to this list, please just let us know at jfuruness@gmail.com, we'd be happy to add more!
+
+[Next: BGPSimplePolicy](https://github.com/jfuruness/bgpy/wiki/BGPSimplePolicy) 
