@@ -2,7 +2,7 @@
 
 [Tutorial](https://github.com/jfuruness/bgpy/wiki/Tutorial)
 
-### AS Class Code Example
+### Routing Policy Code Example
 
 Then there are extensions of the BGP AS class.
 You can configure the routing policy to do basically whatever you want, but often the extensions are fairly simple.
