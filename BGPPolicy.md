@@ -10,7 +10,7 @@ However, some simulations require more in depth, complex attacks and require mul
 
 NOTE: if this doesn't pertain to you, just skip to the next section!
 
-Additionally, since the graph has not convereged, some ASes may want to __ withdraw __ their previous announcements from earlier propagation rounds. To do this, withdrawals are implemented, and more data structures, such as the RIBsIn, RIBsOut, are also implemented.
+Additionally, since the graph has not converged, some ASes may want to __ withdraw __ their previous announcements from earlier propagation rounds. To do this, withdrawals are implemented, and more data structures, such as the RIBsIn, RIBsOut, are also implemented.
 
 Honestly, adding these data structures drastically increases the complexity of this class. If you're not familiar with a RIBsIn and RIBout, or what a withdrawal is, I won't describe it here, because those are also fairly complex topics and just require a background in BGP. Don't fret though - most of the time, your custom routing policy will never touch this code, and can simply override basic hook functions used such as _valid_ann.
 
