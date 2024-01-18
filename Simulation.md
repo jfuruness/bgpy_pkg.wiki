@@ -8,4 +8,4 @@ Next is the simulation object. This controls all aspects of the simulation, such
 
 When the Simulation class runs, it first generates the ASGraph object. Then for each percent adoption, and for each ScenarioConfig, we set up the engine according to the Scenario defined within the ScenarioConfig. Then we run the engine. Then we collect the engine data using the ASGraphAnalyzer classes and the MetricTracker classes. And then we graph the results using the GraphFactory class. Later in this tutorial we'll show code for how to build one of these simulations yourself.
 
-[Next: System Test Suite](https://github.com/jfuruness/bgpy/wiki/System-Test-Suite) 
+[Next: System Test Suite](https://github.com/jfuruness/bgpy/wiki/Engine-Tests) 
