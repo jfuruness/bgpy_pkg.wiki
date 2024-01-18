@@ -18,4 +18,4 @@ You can see examples of this class in the BGPSec, BGP-iSec, and ASPA policies. T
 
 It's also important to note that adding these extra data structures and accommodating the extra logic of withdrawals drastically increases the runtime of the simulator. If you can frame your problem in a way that only requires one round of propagation, and can use the BGPSimplePolicy class instead, that will make your life a lot simpler.
 
-[Next: Simulation Framework](https://github.com/jfuruness/bgpy/wiki/Simulation-Framework) 
+[Next: Announcement](https://github.com/jfuruness/bgpy/wiki/Announcement) 
