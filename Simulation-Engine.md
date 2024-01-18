@@ -45,7 +45,6 @@ When propagating announcements, we do the following steps:
 This allows us to converge in O(E) time in a single round of propagation, allowing us to remain efficient enough to both write this all in a high level language such as Python and be efficient enough to run on a basic laptop.
 
 Of course, as discussed in the [BGPPolicy](https://github.com/jfuruness/bgpy_pkg/wiki/BGPPolicy) section, you can propagate for multiple rounds, this is simply a parameter to the simulator class, and indeed some of our projects use this feature to do things like propagate route leaks (which require two rounds of propagation since they violate the valley free routing rules and principles).
-[Next: Scenario](https://github.com/jfuruness/bgpy/wiki/Scenario).
 
 After propagation, the SimulationEngine contains the ASGraph. The ASGraph contains the ASes, and the ASes contain the routing policy which has the localRIB at each AS. In other words, we have the best announcemetns for each prefix at each AS. This can be further utilized for analysis that can determine which ASes where hijacked during an attack, which ASes were disconnected, or which ASes were successfully connected to the legitimate origin (aka victim).
 
