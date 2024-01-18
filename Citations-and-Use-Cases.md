@@ -1,5 +1,4 @@
-Included here are some use cases for BGPy.
-The works that have been completed are included here, beyond that I've included some works that are in progress.
+Included here are some use cases for BGPy, i.e. some papers that have been completed or are in progress by other teams by extending BGPy.
 Please do cite and/or contact if you end up using it, we'd love to hear your use case and add it here!
 We're also in the process of actively developing BGPy, so any changes you'd like to see please let us know :)
 
