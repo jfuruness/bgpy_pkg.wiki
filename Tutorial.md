@@ -7,6 +7,9 @@ Additionally, this tutorial assumes that you've already [installed BGPy](https:/
 
 * [Background](https://github.com/jfuruness/bgpy/wiki/Background)
 * [AS Graph](https://github.com/jfuruness/bgpy/wiki/AS-Graph)
+* [Routing Policies](https://github.com/jfuruness/bgpy_pkg/wiki/Routing-Policies)
+* [BGPSimplePolicy](https://github.com/jfuruness/bgpy_pkg/wiki/BGPSimplePolicy)
+* [BGPPolicy](https://github.com/jfuruness/bgpy_pkg/wiki/BGPPolicy)
 * [Simulation Framework](https://github.com/jfuruness/bgpy/wiki/Simulation-Framework)
 * [Scenario Code Example](https://github.com/jfuruness/bgpy/wiki/Scenario-Code-Example)
 * [Simulation Code Example](https://github.com/jfuruness/bgpy/wiki/Simulation-Code-Example)
