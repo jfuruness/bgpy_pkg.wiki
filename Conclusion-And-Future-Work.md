@@ -6,11 +6,9 @@
 
 This concludes our tutorial. Don't forget, after installing BGPy, you can now run the examples we've been discussing by running the simulation.py file located [here](https://github.com/jfuruness/bgpy/blob/master/scripts/tutorial/simulation.py).
 
-There is also the code for ROV++. This is a work that extends the ROV security policy into three distinct ROV++ classes. The repo also details extensive use of the system test suite. It's not nearly as refactored as bgpy, but it can be useful if you want to take a look at a second repo doing this from scratch [ROV++ Repo](https://www.github.com/jfuruness/rovpp_pkg)
-
 Below is some future work if you'd like to contribute, and some citations/use cases if you're interested.
 
-Thank you for taking this tutorial! This documentation is fairly new and a bit sparse, and we will continue to add to it. We'll also continue to iterate on BGPy, we just released a new version prior to CSET2023. All this to say that any feedback is more than appreciated :) And any questions you may have, you can feel free to reach out directly to me at jfuruness@gmail.com, or other members of the team (below). Additionally, if you reach out with your specific use case, we can try to add documentation around whatever features you may need and potentially help walk you through how to get started, and we would just love to hear about how others are using BGPy!
+Thank you for taking this tutorial! This documentation is fairly new, and we will continue to add to it. We'll also continue to iterate on BGPy, we just released a new version prior to CSET2024. All this to say that any feedback is more than appreciated :) And any questions you may have, you can feel free to reach out directly to me at jfuruness@gmail.com, or other members of the team (below). Additionally, if you reach out with your specific use case, we can try to add documentation around whatever features you may need and potentially help walk you through how to get started, and we would just love to hear about how others are using BGPy!
 
 * Justin Furuness: jfuruness@gmail.com
 * Cameron Morris: cameron.morris@uconn.edu
@@ -21,10 +19,7 @@ Thank you for taking this tutorial! This documentation is fairly new and a bit s
 ### Future Work
 
 * More unit tests
-* More documentation, especially for other features not covered in this tutorial, (for example, adding system tests)
-* Rust bindings with the PyO3 crate for speed improvements
-* More real data as defaults (IXPs, BGP communities, AS Blacklists, etc)
-* etc
+* Progress bar when running a simulation
 
 ### Citations and Use Cases
 
