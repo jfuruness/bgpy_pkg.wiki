@@ -104,3 +104,88 @@ doi = {10.14722/ndss.2024.241035}
 ### ROV++ V4 Citation:
 
 (in progress)
+
+# Path Manipulation Evaluation:
+
+### Path Manipulation Evaluation Description
+
+(in progress)
+
+### Path Manipulation Evaluation Links
+
+* Github: (not yet public)
+* PyPi: (not yet public)
+* Paper: (in progress)
+* Unofficial paper: (in progress)
+
+### Path Manipulation Evaluation Citation:
+
+(in progress)
+
+# Advanced Prefix Interception Attacks:
+
+### Advanced Prefix Interception Attacks Description
+
+(in progress)
+
+### Advanced Prefix Interception Attacks Links
+
+* Github: (not yet public)
+* PyPi: (not yet public)
+* Paper: (in progress)
+* Unofficial paper: (in progress)
+
+### Advanced Prefix Interception Attacks Citation:
+
+(in progress)
+
+# BGPc:
+
+### BGPc Description
+
+(in progress)
+
+### BGPc Links
+
+* Github: (not yet public)
+* PyPi: (not yet public)
+* Paper: (in progress)
+* Unofficial paper: (in progress)
+
+### BGPc Citation:
+
+(in progress)
+
+# Extrapolator:
+
+### Extrapolator Description
+
+(in progress)
+
+### Extrapolator Links
+
+* Github: (not yet public)
+* PyPi: (not yet public)
+* Paper: (in progress)
+* Unofficial paper: (in progress)
+
+### Extrapolator Citation:
+
+(in progress)
+
+# BGP-iSec v2:
+
+### BGP-iSec v2 Description
+
+(in progress)
+
+### BGP-iSec v2 Links
+
+* Github: (not yet public)
+* PyPi: (not yet public)
+* Paper: (in progress)
+* Unofficial paper: (in progress)
+
+### BGP-iSec v2 Citation:
+
+(in progress)
