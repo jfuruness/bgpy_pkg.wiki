@@ -4,6 +4,7 @@
   * Significant documentation updates
     * Significant refactor in almost every class, along with significant changes to folder, file, test, and import structure
   * Added support for python3.12 and fixed deprecation warnings
+  * Changed all of the AnnContainers to be inherited from UserDict for a proper implementation
   * Split the AS Class and it's routing policy
     * This was a necessary change to be able to more easily support Rust objects, since we were using the Python __class__ to swap out objects for no good reason
     * Much more modular imo
