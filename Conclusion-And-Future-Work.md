@@ -20,6 +20,7 @@ Thank you for taking this tutorial! This documentation is fairly new, and we wil
 
 * More unit tests
 * Progress bar when running a simulation
+* Allowing the setting of a default AS Class per AS instead of BGP (for routing policies that by default do down only attributes, etc)
 * etc
 
 ### Citations and Use Cases
