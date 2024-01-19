@@ -4,7 +4,7 @@
 
 ### Announcement
 
-We've mentioned Announcements several times. Announcements are the messages that ASes send to one another. This class can be seen [here](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/announcement.py).
+We've mentioned Announcements several times. Announcements are the messages that ASes send to one another. This class can be seen [here](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/announcement.py). The nice feature about this Announcement class is that it is a frozen dataclass. That means it is both immutable, and hashable, so you'll never have to worry about a reference being changed unexpectedly. 
 
 There are a few attributes defined in the Announcement class:
 
