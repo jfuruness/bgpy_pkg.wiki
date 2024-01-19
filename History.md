@@ -1,6 +1,7 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
 * 3.0.0
+  * Significant documentation updates
     * Significant refactor in almost every class, along with significant changes to folder, file, test, and import structure
   * Split the AS Class and it's routing policy
     * This was a necessary change to be able to more easily support Rust objects, since we were using the Python __class__ to swap out objects for no good reason
