@@ -17,7 +17,9 @@ These are some skills below that probably would be pretty useful for extending B
 
 ### Programming skills for contributing to BGPy
 
-This is mainly for new hires who come to work for us at UConn who want to contribute directly to BGPy. Some areas that might be nice to brush up on:
+This is mainly for new hires who come to work for us at UConn who want to contribute directly to BGPy. If you're just looking to use BGPy, and not modify the source code, this list probably isn't relevant to you.
+
+Some areas that might be nice to brush up on:
 
 1. git/github
 2. Python packaging
