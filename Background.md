@@ -5,25 +5,30 @@
 
 Beyond the background in the paper, there are two areas you should be aware of. Programming skills and a background in BGP
 
-### Programming Skills
+### Programming Skills for extending BGPy
 
-The first is general programming skills. I've included a list of skills below that are highly useful for this repo, along with some resources for them. This is mainly for new hires who come to work for us, if you're on another team these are more recommendations than requirements:
+These are some skills below that probably would be pretty useful for extending BGPy to run your own simulations, along with some resources for them, if applicable. If you're a beginner at Python programming, this repo may not be for you, but maybe our BGPy website would be helpful to you (COMING SOON).
 
 1. Linux/bash (basic terminal commands, since Windows is not supported)
-2. git/github
-3. Python packaging
-4. ruff, black, tox, github actions, git precommit: https://www.youtube.com/watch?v=DhUpxWjOhME
-5. pytest https://www.udemy.com/course/elegant-automation-frameworks-with-python-and-pytest/
-6. Mypy
-7. dunder/magic methods (I recommend the first chapter from an O'Reilly book called Fluent Python if you need a good resource for this)
-8. dataclasses (mcoding on youtube has some good videos on this)
-9. Python Environments (best not to be installing globally, especially since you may want to switch back and forth between Python and PyPy)
-10. PyPy https://www.pypy.org/download.html
-11. Inheritance, Generators, and other general advanced Python topics
-12. Basic docs from matplotlib, collections (specifically defaultdict), pathlib. You can find courses for this stuff but the docs are probably good enough.
-13. Basic understanding of YAML, and check out YAMLable https://smarie.github.io/python-yamlable/
-14. Multiprocessing in Python (the GIL, basic understanding of multiprocessing).
+2. pytest https://www.udemy.com/course/elegant-automation-frameworks-with-python-and-pytest/
+3. Python Environments (best not to be installing globally, especially since you may want to switch back and forth between Python and PyPy)
+4. PyPy https://www.pypy.org/download.html
+5. Inheritance
 
+### Programming skills for contributing to BGPy
+
+This is mainly for new hires who come to work for us at UConn, some areas to brush up on:
+
+1. git/github
+2. Python packaging
+3. ruff, black, tox, github actions, git precommit: https://www.youtube.com/watch?v=DhUpxWjOhME
+4. Mypy
+5. dunder/magic methods (I recommend the first chapter from an O'Reilly book called Fluent Python if you need a good resource for this)
+6. dataclasses (mcoding on youtube has some good videos on this)
+7. Various intermediate Python topics
+8. Basic understanding of matplotlib, collections (specifically defaultdict), pathlib.
+9. Basic understanding of YAML, and check out YAMLable https://smarie.github.io/python-yamlable/
+10. Multiprocessing in Python (the GIL, basic understanding of multiprocessing).
 
 ### BGP, ROV, Hijacking Background
 
