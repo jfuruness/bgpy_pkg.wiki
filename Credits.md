@@ -1,6 +1,6 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
-Thanks to Cameron Morris for helping with extending the BGP policy to include withdrawals, RIBsIn, RIBsOut.
+Thanks to Cameron Morris for helping with extending the BGP policy to include withdrawals, RIBsIn, RIBsOut. Additionally thanks for the initial implementations of the BGPSec, BGP-iSec, and Pathend policies, as well as being instrumental in writing several others.
 
 Thanks to Cameron and Reynaldo for helping out a ton with this simulator and it's corresponding testing. They have been major contributors and I appreciate it.
 
