@@ -22,6 +22,13 @@ BGPy supports a plethora of routing policies. By May of 2024, we plan on support
 
 You can also find other implementations of policies elsewhere, on old versions of BGPy, such as ROV++ and BGP-iSec (see the citations and use cases for links to the github repos)
 
+As far as our requirements for integrating a policy into the BGPy, repo, this is typically our philosophy:
+
+* Needs a peer reviewed publication
+* Must be implemented in both the Simple and non Simple versions (discussed in the next two tutorial pages)
+* Must work for any possible scenario or simulation
+* Ideally is gaining some traction in the BGP community (but not a requirement)
+
 If you wish to add a policy to this list, please just let us know at jfuruness@gmail.com, we'd be happy to add more!
 
 [Next: BGPSimplePolicy](https://github.com/jfuruness/bgpy/wiki/BGPSimplePolicy) 
