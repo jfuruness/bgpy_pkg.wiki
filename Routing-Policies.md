@@ -17,7 +17,6 @@ BGPy supports a plethora of routing policies. By May of 2024, we plan on support
 * ROV
 * BGPSec
 * ASPA
-* BGP-iSec
 * Pathend
 
 You can also find other implementations of policies elsewhere, on old versions of BGPy, such as ROV++ and BGP-iSec (see the citations and use cases for links to the github repos)
