@@ -15,15 +15,12 @@ BGPy supports a plethora of routing policies. By May of 2024, we plan on support
 
 * BGP
 * ROV
-* ROV++
-  * v1
-  * v2 (all variants)
-  * v3
-  * corresponding LITE versions
 * BGPSec
 * ASPA
 * BGP-iSec
 * Pathend
+
+You can also find other implementations of policies elsewhere, on old versions of BGPy, such as ROV++ and BGP-iSec (see the citations and use cases for links to the github repos)
 
 If you wish to add a policy to this list, please just let us know at jfuruness@gmail.com, we'd be happy to add more!
 
