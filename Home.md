@@ -26,5 +26,4 @@ For an in depth understanding, it is highly recommended that users go through th
 * [History](https://github.com/jfuruness/bgpy/wiki/History)
 * [Credits](https://github.com/jfuruness/bgpy/wiki/Credits)
 * [License](https://github.com/jfuruness/bgpy/blob/master/LICENSE)
-* [Todo and Possible Future Improvements](https://github.com/jfuruness/bgpy/wiki/TODO-and-Possible-Future-Improvements)
 * [FAQ](https://github.com/jfuruness/bgpy/wiki/FAQ)
