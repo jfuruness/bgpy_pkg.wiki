@@ -1,6 +1,11 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
 * 3.0.0
+  * Added support for new policies:
+    * bgpsec
+    * aspa
+    * pathend
+  * Added a new hook function that the policy can override to control seeding
   * Significant documentation updates
     * Significant refactor in almost every class, along with significant changes to folder, file, test, and import structure
   * Added support for python3.12 and fixed deprecation warnings
