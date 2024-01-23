@@ -19,3 +19,5 @@ Thanks to https://github.com/pybind/python_example for providing a great resourc
 And even more thanks to https://github.com/pybind/scikit_build_example for by far the best example I could find on how to use cmake and pybind11 to add C++ to yoru code
 
 Thanks to the many people who have worked on various iterations of the extrapolator over the years, including, but not limited to Sam Secondo (https://github.com/Same4254/BGPExtrapolator/), James Breslin, and Michael Pappas
+
+Thanks to Joel Braun for pointing out some issues, fixed in release 3.0.1!
