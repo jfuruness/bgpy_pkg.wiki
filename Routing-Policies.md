@@ -27,6 +27,7 @@ As far as our requirements for integrating a policy into the BGPy, repo, this is
 * Must be implemented in both the Simple and non Simple versions (discussed in the next two tutorial pages)
 * Must work for any possible scenario or simulation
 * Ideally is gaining some traction in the BGP community (but not a requirement)
+* Ideally, the policy would not be ambiguous as to it's implementation (but not a requirement)
 
 If you wish to add a policy to this list, please just let us know at jfuruness@gmail.com, we'd be happy to add more!
 
