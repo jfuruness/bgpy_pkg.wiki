@@ -5,6 +5,7 @@
     * bgpsec
     * aspa
     * pathend
+  * The engine test configs and as graph infos within the system test suite have been overhauled so that they all use the same topology, don't include redundant tests, and are much better examples for the website, teaching, the policies themselves, and the attacks
   * Added a new hook function that the policy can override to control seeding
   * Significant documentation updates
     * Significant refactor in almost every class, along with significant changes to folder, file, test, and import structure
