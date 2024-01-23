@@ -1,10 +1,9 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 3.0.1
+  * Somehow there is an edge case where a policy can be imported twice, even though Python should only ever import things once. This causes an error since the Policy class thinks two different classes have the same name. To correct this fragile behavior, we now use a dictionary to store the AS class names.
+  * If a test fails for the first time, the DiagramAggregator will suppress the test failure due to pytest internals. Unfortunately I don't know a good workaround other than to instead suppress the DiagramAggregator error. The only issue this could cause is if the tests pass, but the PDF fails to generate, it will be suppressed, but that will be pretty obvious when the PDF is missing, there is an error printed, and additionally if the tests are passing then that's a success.
 * 3.0.0
-  * Added support for new policies:
-    * bgpsec
-    * aspa
-    * pathend
   * The engine test configs and as graph infos within the system test suite have been overhauled so that they all use the same topology, don't include redundant tests, and are much better examples for the website, teaching, the policies themselves, and the attacks
   * Added a new hook function that the policy can override to control seeding
   * Significant documentation updates
@@ -29,10 +28,7 @@
   * made customer_cone_size calculations optional in the as graph class since they take ~1.5s each time
   * removed get_real_world_rov_asn_cls_dict. This function is __very__ outdated when it comes to mixed deployment to the point of being wrong. I've also removed this functionality from the CAIDACollector. See github.com/jfuruness/rov_collector for actual mixed deployment information
   * Moved EngineRunConfig and Diagram into the utils folder since these should be decoupled from testing as they are useful for both the tests and the API
-  * Added an API for users that is deployed on a UConn server
   * Fixed circular reference issues around the ASGraph with proxys from weakref to fix memory management issues. Also discovered that just adding customer cone info adds .3gb of RAM to pypy that won't get reclaimed because it doesn't do reference counting (but it will copy this to other processes)
-  * Abstracted away the SimulationEngine and put that in it's own directory
-    * This way we will have abstractions ready to go for the C++ SimulationEngine
   * Abstracted away the Policy class so that it's separate from BGPSimplePolicy
     * Really we should have checked long ago for minimum working functionality of the policy class in mypy, not the full functionality of BGPSimplePolicy
   * Drastic changes to the way process_incoming_anns works
