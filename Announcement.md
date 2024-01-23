@@ -56,4 +56,12 @@ It may also seem like it would make more sense to simply include these optional 
 
 > These two attributes are for ROAs. These were explained in the Background section of this tutorial so I won't re-explain them here. Normally ROA validity (both by length and by origin) are determined by something like [routinator](https://nlnetlabs.nl/projects/rpki/routinator/) which can validate a prefix for an announcement based on ROAs. However, doing this at each AS would be slow, and for our simulations, is not necessary. We can simply determine this attribute once per announcement, upon the announcement's initialization, since it will never change. In theory you could just implement something that would validate ROAs once, but again, that's overly complex for no reason. We can simply set the attribute upon announcement initialization.
 
+* pathend_valid
+
+> This attribute is for the Pathend policy. Normally Pathend would have some sort of RPKI object containing information on whether or not the last two ASes in the path were valid or not. Instead of this, similar to the roa attributes above, we make a simple optimization and omit this RPKI object and instead just have a simple boolean attribute on the announcement. If it's False, ASes deploying pathend will drop it, similar to how ROV drops announcements that are invalid by roa.
+
+* bgpsec_as_path, next_hop_as
+
+> These are two attributes used by the bgpsec policy. The bgpsec_as_path represents the valid, signed AS path. the bgpsec_next_asn is the next asn attribute that gets set by the bgpsec AS.
+
 [Next: Simulation Engine](https://github.com/jfuruness/bgpy/wiki/Simulation-Engine) 
