@@ -20,4 +20,4 @@ And even more thanks to https://github.com/pybind/scikit_build_example for by fa
 
 Thanks to the many people who have worked on various iterations of the extrapolator over the years, including, but not limited to Sam Secondo (https://github.com/Same4254/BGPExtrapolator/), James Breslin, and Michael Pappas
 
-Thanks to Joel Braun for pointing out some issues, fixed in release 3.0.1!
+Thanks to Joel Braun for pointing the issues fixed in release 3.0.1
