@@ -20,6 +20,8 @@ For an in depth understanding, it is highly recommended that users go through th
 
 ### If you like the repo, it would be awesome if you could add a star to it! It really helps out the visibility. Also for any questions at all we'd love to hear from you at jfuruness@gmail.com
 
+##### Table of Contents
+
 * [Tutorial](https://github.com/jfuruness/bgpy/wiki/Tutorial)
 * [Citations and Use Cases](https://github.com/jfuruness/bgpy/wiki/Citations-and-Use-Cases)
 * [Installation](https://github.com/jfuruness/bgpy/wiki/Installation)
