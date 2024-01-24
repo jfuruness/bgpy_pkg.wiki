@@ -34,6 +34,8 @@ def main():
             0.2,
             0.4,
             0.8,
+            # Running with only 1 AS not adopting results in some very large variance
+            # .99 works a lot nicer
             0.99 # SpecialPercentAdoptions.ALL_BUT_ONE,
         ),
         scenario_configs=(
