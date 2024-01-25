@@ -64,8 +64,8 @@ It may also seem like it would make more sense to simply include these optional 
 
 > This attribute is for the Pathend policy. Normally Pathend would have some sort of RPKI object containing information on whether or not the last two ASes in the path were valid or not. Instead of this, similar to the roa attributes above, we make a simple optimization and omit this RPKI object and instead just have a simple boolean attribute on the announcement. If it's False, ASes deploying pathend will drop it, similar to how ROV drops announcements that are invalid by roa.
 
-* bgpsec_as_path, next_hop_as
+* bgpsec_as_path, bgpsec_next_asn
 
-> These are two attributes used by the bgpsec policy. The bgpsec_as_path represents the valid, signed AS path. the bgpsec_next_asn is the next asn attribute that gets set by the bgpsec AS.
+> These are two attributes used by the bgpsec policy. The bgpsec_as_path represents the valid, signed AS path. the bgpsec_next_asn is the next asn attribute that gets set by the bgpsec AS. Paradoxically named, the bgpsec_next_asn is the ASN that the announcement is being sent to, which is the opposite direction of next_hop_asn attribute or next_hop of normal BGP announcements
 
 [Next: Simulation Engine](https://github.com/jfuruness/bgpy/wiki/Simulation-Engine) 
