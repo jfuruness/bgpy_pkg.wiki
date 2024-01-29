@@ -18,6 +18,6 @@ It's also important to note that adding these extra data structures and accommod
 
 ### Caveat
 
-We have had publications using these policies, but it turns out that every single time it was actually unnecessary. In almost every case we can think of, BGPSimplePolicy will do. Even for Route Leaks, which don't even follow valley free routing. If you think you need classes derived from BGPPolicy, if you'd like some help you can reach out to jfuruness@gmail.com and we can see if we can rephrase your attack/scenario/simulation to work with classes derived only from BGPSimplePolicy.
+We have had publications using these policies, but it turns out that every single time it was actually unnecessary. In almost every case we can think of, BGPSimplePolicy will do. Even for Route Leaks, which don't even follow valley free routing, there's some tricks that can be used to make the attack require only BGPSimplePolicy. If you think you need classes derived from BGPPolicy, if you'd like some help you can reach out to jfuruness@gmail.com and we can see if we can rephrase your attack/scenario/simulation to work with classes derived only from BGPSimplePolicy.
 
 [Next: Announcement](https://github.com/jfuruness/bgpy/wiki/Announcement) 
