@@ -1,5 +1,9 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+#### Q: Why use weak references for the AS relationships instead of using dunder del to simply remove the references upon deletion?
+
+dunder del can't be relied upon to be called when garbage collecting in all python interpreters. This may work in Python, but for PyPy, there is no guarantee that objects will be garbage collected the same way or that dunder del will be called at all. At least, that's my interpretation of what the Fluent Python book says.
+
 #### Q: Why not, as an optimization, just include the results of the policies in the Announcement like you do with the ROA information?
 
 A: There are various places we could do this. If the attacker controls the seeding of announcements, they could in theory just set a boolean value on an announcement, like for pathend. This would certainly be much faster than using an algorithm to determine announcement validity. 
