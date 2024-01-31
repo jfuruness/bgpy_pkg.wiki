@@ -32,6 +32,14 @@ Attacker and victim both announce the same prefix. The attacker's announcement i
 
 Victim announces prefix covered by a ROA. Attacker announces a subprefix that is invalid by ROA
 
+##### OriginHijack
+
+Attacker announces an origin hijack that is valid by ROA for a prefix that is covered by a ROA. Victim announces a valid by ROA prefix. To do this attack, you'll need to set the preprocess_anns_func in the ScenarioConfig to origin_hijack.
+
+##### ShortestPathExportAllHijack
+
+Attacker finds the shortest valid path that can be announced to bypass various pathsec protections such as ASPA and BGP-iSec. Victim announces a prefix covered by a ROA. To do this attack, you'll need to set the preprocess_anns_func in the ScenarioConfig to shortest_path_export_all.
+
 ##### SuperprefixPrefixHijack
 
 Attacker announces a superprefix, not covered by a ROA and a prefix, invalid by ROA. Victim announces a prefix that is valid by ROA
