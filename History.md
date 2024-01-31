@@ -1,5 +1,41 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 4.0.0
+  * Speedups:
+    * There was a bug that didn't affect results that slowed down the ASGraphAnalyzer by an order of magnitude. This has been fixed.
+    * The GaoRexford functions where not being optimized by PyPy. This has been fixed, and these are now 7x faster
+    * peer_asns, customer_asns, provider_asns attributes have been added to the AS class for much faster lookups
+  * New features:
+    * Added support for:
+      * ASPA
+      * BGPSec
+      * Pathend
+      * OnlyToCustomers
+    * Added attributes to the Announcement class:
+      * BGPSec attributes
+      * only_to_customers attributes (RFC 9234)
+      * next_hop_asn (taking the place of next_hop)
+    * Added several new attacks/scenarios:
+      * AccidentalRouteLeak
+      * OriginHijack
+      * ShortestPathExportAllHijack
+    * new hook function within the BGPSimplePolicy class for seed_ann
+    * peer_asns, customer_asns, provider_asns attributes have been added to the AS class for much faster lookups
+    * Made GraphFactoryCls optional for the run function of the Simulation so that users can easily opt out of writing the graphs
+    * Added a weak reference to the as graph as an attribute of the AS class
+    * Diagrams now display next_hop_asn under certain attack conditions
+    * Changed the metric tracker testing to only overwrite the metrics when they are actually different, reducing the unnecessary git additions
+  * Breaking changes:
+    * Test internals have been removed
+      * It was a mistake to allow the as_graph_infos and engine_test_configs to be importable at a package level. These are internal to the BGPy tests, and when the BGPy tests change, these change as well. I've looked far and wide to determine how to deprecate an import statement in Python, but have been unable to figure it out. I have no easy way of making this a backwards compatible change, since I stupidly made the internal test infos importable, so I have to just remove it. Sorry. Simply copy your as_graph_info or engine_test_config into your own repo/fork for your own internal tests. 
+        * If you need a copy of the as_graph_infos from an old version, here's a link to the previous versions: [link](https://github.com/jfuruness/bgpy_pkg/tree/e2befaf3692d4c0d92ccf6cc68bd3ebc6cd517b3/bgpy/tests/engine_tests/as_graph_infos)
+    * The dynamic nature of gao_rexford_funcs was drastically slowing down the simulations (since PyPy can't optimize for this), so this has been changed back to the old way of computing the gao rexford best announcement (with nested if statements)
+    * Removed the __hash__ function of the Announcement class. It was hashing off of only three values, which is incorrect
+    * ASGraphAnalyzer's class has been modified to use the next_hop_asn for traceback to be more in line with real BGP
+    * next_hop_asn was added within BGPSimple's propagation function
+  * Other notes:
+    * This was a major release, and fairly close to the last one. Sorry about that. We've been trying to juggle getting features out to the people who need them while also maintaining some stability within this repo. I think it will be the common case that for most people, to update to the latest version will require just changing the as_graph_infos within their tests.
+    * If you have any trouble at all transititioning your code, please just lmk at jfuruness@gmail.com and I'd be happy to help. If you'd rather not transition to the latest version, you're always welcome to stick with the old version. No bugs have been found that affect simulation results. 
 * 3.0.2 Modified the dunder main to avoid SpecialPercentAdoptions.ALL_BUT_ONE due to very high variance
 * 3.0.1
   * Thanks to Joel Braun for pointing out these issues for this release :)
