@@ -11,7 +11,7 @@ The base class of the policy defines the core functionality. It must be able to:
 * process incoming announcements
 * propagate announcements to providers, peers, and customers
 
-BGPy supports a plethora of routing policies. By May of 2024, we plan on supporting:
+BGPy supports a plethora of routing policies. We currently support:
 
 * BGP
 * ROV
