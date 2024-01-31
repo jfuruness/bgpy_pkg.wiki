@@ -22,4 +22,4 @@ The random selection of ASNs for the adopting routing policy is defined in the g
 
 The Scenario class also defines which announcements get chosen for the attacker and victim. In most cases, this is the only function that needs to be overridden for your Scenario. You can see an example of a subprefix hijack scenario [here](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_framework/scenarios/hijack_scenarios/subprefix_hijack.py)
 
-[Next: ScenarioConfig](https://github.com/jfuruness/bgpy/wiki/ScenarioConfig) 
+[Next: Supported Scenarios](https://github.com/jfuruness/bgpy/wiki/Supported-Scenarios) 
