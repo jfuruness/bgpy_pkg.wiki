@@ -19,7 +19,7 @@ Thank you for taking this tutorial! This documentation is fairly new, and we wil
 ### Future Work
 
 * More unit tests
-* Remove useless engine test configs
+* It would appear that there is a lot of function overhead being incurred by the recv_q. Remove this wherever possible.
 * Change the route leaks to cut relationships in round 0 that aren't relevant to the attacker
 * Make the ann_preprocessing_funcs more resilient
 * Progress bar when running a simulation
