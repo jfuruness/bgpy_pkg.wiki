@@ -26,6 +26,7 @@
     * Diagrams now display next_hop_asn under certain attack conditions
     * Changed the metric tracker testing to only overwrite the metrics when they are actually different, reducing the unnecessary git additions
     * Added a heck of a lot of docs
+    * Much better typing
   * Breaking changes:
     * Test internals have been removed
       * It was a mistake to allow the as_graph_infos and engine_test_configs to be importable at a package level. These are internal to the BGPy tests, and when the BGPy tests change, these change as well. I've looked far and wide to determine how to deprecate an import statement in Python, but have been unable to figure it out. I have no easy way of making this a backwards compatible change, since I stupidly made the internal test infos importable, so I have to just remove it. Sorry. Simply copy your as_graph_info or engine_test_config into your own repo/fork for your own internal tests. 
