@@ -1,5 +1,7 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 4.0.3
+  * Updated tutorial script's conftest.py
 * 4.0.2
   * Added back the Policy changes to make it more resiliant to adding a dunder init to the top level dir, which helps some users
 * 4.0.1
