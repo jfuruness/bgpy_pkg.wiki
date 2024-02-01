@@ -1,6 +1,6 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
-*4.0.1
+* 4.0.1
   * Fixed Pathend to inherit from ROV
   * Fixed Pathend to work for any neighbor - not just providers
   * Changed the neighbors and a few other properties in the AS class to functools.cached_properties for speed
