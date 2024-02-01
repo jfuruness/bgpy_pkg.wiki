@@ -1,5 +1,11 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+*4.0.1
+  * Fixed Pathend to inherit from ROV
+  * Fixed Pathend to work for any neighbor - not just providers
+  * Changed the neighbors and a few other properties in the AS class to functools.cached_properties for speed
+  * Fixed the shortest path export all to do an origin hijack for any policy not deploying ASPA or Pathend
+  * There's a bug in the shortest path export all attack that consumes a ton of RAM when the entire AS graph is adopting ASPA. For now, we raise an Exception when that occurs rather than let laptops run out of RAM. This hijack can be run with 90% or less adoption for ASPA until we have the time to get a PR for this, but if this is important for your sims just lmk at jfuruness@gmail.com and we can prioritize it
 * 4.0.0
   * Speedups:
     * There was a bug that didn't affect results that slowed down the ASGraphAnalyzer by an order of magnitude. This has been fixed.
