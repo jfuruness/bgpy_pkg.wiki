@@ -2,6 +2,8 @@
 
 * 4.0.3
   * Updated tutorial script's conftest.py
+  * Added more debug messages for shortest_path_export_all_hijack
+  * Fixed GraphFactoryCls changes that didn't end up making it into the original
 * 4.0.2
   * Added back the Policy changes to make it more resiliant to adding a dunder init to the top level dir, which helps some users
 * 4.0.1
