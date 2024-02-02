@@ -2,6 +2,7 @@
 
 * 4.0.5
   * Added more debug info to withdrawal errors
+  * Fixed a bug that caused the non-simple policies to always fail when run on full scale topos
 * 4.0.4
   * Fixed shortest path export all hijack bug (see function notes if interested)
   * Fixed hardcoded metric keys. Now users can pass in their own sets of metric keys to be tracked/graphed.
