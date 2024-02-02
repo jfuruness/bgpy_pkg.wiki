@@ -1,5 +1,8 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 4.0.4
+  * Fixed shortest path export all hijack bug (see function notes if interested)
+  * Fixed hardcoded metric keys. Now users can pass in their own sets of metric keys to be tracked/graphed.
 * 4.0.3
   * Updated tutorial script's conftest.py
   * Added more debug messages for shortest_path_export_all_hijack
