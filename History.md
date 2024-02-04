@@ -1,5 +1,7 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 4.1.0
+  * Added TRANSIT subgrouping to ASGraph ad to ASGroups enum
 * 4.0.5
   * Added more debug info to withdrawal errors
   * Fixed a bug that caused the non-simple policies to always fail when run on full scale topos
