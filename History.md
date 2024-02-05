@@ -2,6 +2,7 @@
 
 * 5.0.0
   * Unfortunately I implemented the OnlyToCustomers (OTC attribute) incorrectly within the announcement class. It should have been an optional integer, and instead I made it an optional bool. This is a minor change, just fixing the announcement class, as well as fixing the functions within the OnlyToCustomersSimplePolicy, but since the announcement class changed, all the tests are going to need to be overwritten.
+  * Additionally, the OnlyToCustomers policies were not implemented properly. They did not catch OTC attributes sent to peers. This has been fixed.
 * 4.1.0
   * Added TRANSIT subgrouping to ASGraph ad to ASGroups enum
 * 4.0.5
