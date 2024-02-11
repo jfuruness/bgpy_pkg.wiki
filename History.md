@@ -1,5 +1,7 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 5.1.1
+  * Fixed typing info for AS PATH in the Announcement class (from tuple[int] to tuple[int, ...])
 * 5.1.0
   * Added a hook for _untracked_asns in the scenario class. By default, this is not tracking the attackers and victims. It now does track the hardcoded ASNs, which is a deviation from prior behavior. However, not tracking these was really invalid, so this is somewhat of a bug fix.
 * 5.0.0
