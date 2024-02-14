@@ -1,5 +1,18 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 6.0.0
+  * The main backwards breaking change for this release was simply moving the propagation rounds from the Simulation class into the ScenarioConfig class. If you are using a Scenario class that requires more than 1 propagation rounds (usually only the AccidentalRouteLeak), you can simply move this attribute into your ScenarioConfig (although I suspect almost all users are not).
+  * Moved the propagation rounds from the simulation class to the ScenarioConfig class
+    * This is because there are cases where you may want to compare scenario configs that require a different number of propagation rounds
+    * Additionally, the EngineRunConfig already pretty much did this
+    * On top of that, this will allow us to check if the Scenario is compatible with the number of propagation rounds being used
+  * The Scenario now has an abstract property called min_propagation_rounds to define the minimum number of propagation rounds that can be used
+  * This has the added benefit of being able to define the number of propagation rounds required per scenario. For example, the AccidentalRouteLeak requires a minimum of 2 propagation rounds, but this was never asserted anywhere before this change
+  * This will be really useful for the website we are planning on having as well
+  * The AccidentalRouteLeak class also now raises a warning if you use an ASGroup that contains stubs, since stubs can’t route leak
+  * Added typing to the _get_announcements function
+  * It would appear that the git merge added back the as_graph_infos by accident - this release removes them
+  * Also removed the propagation_rounds from the EngineRunConfig (and therefore also it’s subclass, EngineTestConfig) since it only needs to exist within the ScenarioConfig (which defaults to min_propagation_rounds listed within the ScenarioCls)
 * 5.1.1
   * Fixed typing info for AS PATH in the Announcement class (from tuple[int] to tuple[int, ...])
 * 5.1.0
