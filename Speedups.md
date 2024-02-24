@@ -8,7 +8,7 @@ Because BGPy was written in Python, and mainly built for development instead of 
 
 First and foremost, make sure that you are running with pypy3 -O (to turn the asserts off).
 
-Whenever possible, run with the BGPSimplePolicy subclasses, NOT BGPPolicy (much slower). Generally, if a class has the word Simple in it, it's much faster.
+Whenever possible, run with the BGP subclasses, NOT BGPFull (much slower). Generally, if a class has the word Full in it, it's much slower.
 
 Make sure you are running with parse_cpus=cpu_count() (you can import this from multiprocessing).
 
