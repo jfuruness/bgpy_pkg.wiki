@@ -2,9 +2,9 @@
 
 [Tutorial](https://github.com/jfuruness/bgpy/wiki/Tutorial)
 
-### BGPSimplePolicy
+### BGP
 
-To start with, we'll go over the BGPSimplePolicy. Almost all routing policies inherit from [this](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp_simple_policy/bgp_simple_policy.py) class.
+To start with, we'll go over the BGP. Almost all routing policies inherit from [this](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp/bgp.py) class.
 
 This policy (and most policies) have a few data structures.
 
@@ -15,16 +15,16 @@ The second is the localRIB at the AS. The LocalRIB class stores the best announc
 The third main data structure is the recv_queue, which can be seen [here](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/ann_containers/recv_queue.py). This is how the AS stores the announcements it is receiving from a particular relationship. After storing all of the announcements for a particular relationship, the AS will then process these announcements, and add the best ones (potentially) to their localRIB.
 
 Beyond the data structures, BGP's import and export policies are split up into three main files:
-* [propagate_funcs.py](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp_simple_policy/propagate_funcs.py)
-* [process_incoming_funcs.py](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp_simple_policy/process_incoming_funcs.py)
-* [gao_rexford.py](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp_simple_policy/gao_rexford.py)
+* [propagate_funcs.py](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp/propagate_funcs.py)
+* [process_incoming_funcs.py](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp/process_incoming_funcs.py)
+* [gao_rexford.py](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp/gao_rexford.py)
 
-The propagation functions are in line with business economic incentives. In other words, announcements that have been received from peers or providers are only sent to customers, and customer announcements are sent to every relationship. Every time an announcement is propagated, it first attempts to propagate it using the [_policy_propagate function](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp_simple_policy/propagate_funcs.py#L85), a hook for policies to define their own export policy based on specific conditions. If the hook does nothing, then it falls back on the [_process_outgoing_ann](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp_simple_policy/propagate_funcs.py#L85) function, which by default just calls the neighbor's receive_ann function.
+The propagation functions are in line with business economic incentives. In other words, announcements that have been received from peers or providers are only sent to customers, and customer announcements are sent to every relationship. Every time an announcement is propagated, it first attempts to propagate it using the [_policy_propagate function](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp/propagate_funcs.py#L85), a hook for policies to define their own export policy based on specific conditions. If the hook does nothing, then it falls back on the [_process_outgoing_ann](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp/propagate_funcs.py#L85) function, which by default just calls the neighbor's receive_ann function.
 
-The process incoming anns functions are a bit tricker. The main function here is the [process_incoming_anns](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp_simple_policy/process_incoming_funcs.py#L19) function. This function does the following:
+The process incoming anns functions are a bit tricker. The main function here is the [process_incoming_anns](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp/process_incoming_funcs.py#L19) function. This function does the following:
 
 1. For each announcement in the recv_queue
-2. Check if the announcement is valid using [_valid_ann](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp_simple_policy/process_incoming_funcs.py#L57), which is by default just checking if the ASN is in the AS Path to prevent loops (for but policies like ROV, it also checks if the announcement is invalid by ROA)
+2. Check if the announcement is valid using [_valid_ann](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/policies/bgp/bgp/process_incoming_funcs.py#L57), which is by default just checking if the ASN is in the AS Path to prevent loops (for but policies like ROV, it also checks if the announcement is invalid by ROA)
 3. Compare this announcement to the current best announcement in the local RIB using GaoRexford (to follow)
 4. If the new announcement is better, add it to the local RIB
 
@@ -36,4 +36,4 @@ The gao rexford functions define valley free routing behavior. Normally in a gra
 
 It's important to note that in normal BGP in the real world, tiebreaking strategies can be quite different, but since ground truth data for these tiebreaking strategies is scarce, we default to just tiebreaking by the lowest ASN.
 
-[Next: BGPPolicy](https://github.com/jfuruness/bgpy/wiki/BGPPolicy) 
+[Next: BGPFull](https://github.com/jfuruness/bgpy/wiki/BGPFull) 
