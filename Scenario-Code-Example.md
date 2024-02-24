@@ -14,7 +14,7 @@ Remember that the scenario controls the attacker and defender strategy. This inc
 * What routing policies are deployed at adopting ASes
 * Along with various other aspects of the simulation
 
-While pretty much all of these are extendable through subclassing, typically you only need to choose which announcements that the attacker and victim get seeded with.
+While pretty much all of these are extendable through subclassing, typically you only need to choose which announcements and ROAs that the attacker and victim get seeded with.
 Here the attacker has an invalid subprefix, 1.2.3.0/24, while the victim has 1.2.0.0/16, a prefix that is valid by ROV.
 
 You can see the code [here](https://github.com/jfuruness/bgpy/blob/master/scripts/tutorial/subprefix_hijack.py), but I've also copied it into the documentation for ease of viewing
