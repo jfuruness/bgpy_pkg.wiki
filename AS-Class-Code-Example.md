@@ -11,11 +11,11 @@ This is an example of an extension of BGP to perform ROV, where all we need to d
 You can see the code [here](https://github.com/jfuruness/bgpy/blob/master/scripts/tutorial/rov_policy.py), but I've also copied it into the documentation for ease of viewing
 
 ```python
-from bgpy.simulation_engine import BGPSimplePolicy
+from bgpy.simulation_engine import BGP
 from bgpy.simulation_engine import Announcement as Ann
 
 
-class ROVPolicy(BGPSimplePolicy):
+class ROV(BGP):
     """An Policy that deploys ROV"""
 
     name: str = "TutorialROV"
@@ -33,18 +33,18 @@ class ROVPolicy(BGPSimplePolicy):
             return False
         # Use standard BGP to determine if the announcement is valid
         else:
-            return super(ROVPolicy, self)._valid_ann(ann, *args, **kwargs)
+            return super(ROV, self)._valid_ann(ann, *args, **kwargs)
 ```
 
 And here is the example for Peer ROV (which only filters announcements coming from peers:
 
 ```python
 from bgpy.simulation_engine import Announcement as Ann
-from bgpy.simulation_engine import BGPSimplePolicy
+from bgpy.simulation_engine import BGP
 from bgpy.enums import Relationships
 
 
-class PeerROVPolicy(BGPSimplePolicy):
+class PeerROV(BGPSimplePolicy):
     """An Policy that deploys PeerROV"""
 
     name: str = "TutorialPeerROV"
@@ -65,7 +65,7 @@ class PeerROVPolicy(BGPSimplePolicy):
         # Use standard BGP to determine if the announcement is valid
         else:
             # Mypy doesn't map superclasses properly
-            return super(PeerROVPolicy, self)._valid_ann(  # type: ignore
+            return super(PeerROV, self)._valid_ann(  # type: ignore
                 ann, *args, **kwargs
             )
 ```
