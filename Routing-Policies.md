@@ -32,4 +32,4 @@ As far as our requirements for integrating a policy into the BGPy, repo, this is
 
 If you wish to add a policy to this list, please just let us know at jfuruness@gmail.com, we'd be happy to add more!
 
-[Next: BGPSimplePolicy](https://github.com/jfuruness/bgpy/wiki/BGPSimplePolicy) 
+[Next: BGP](https://github.com/jfuruness/bgpy/wiki/BGP) 
