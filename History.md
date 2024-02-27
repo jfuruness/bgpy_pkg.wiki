@@ -1,8 +1,8 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
 * 7.0.1
+  * Thanks Arvind for this PR!
   * Arvind discovered a bug that affects our BGPy website, but shouldn't (hopefully) affect anyone's simulations
-     * Thanks Arvind for this PR!
      * This was a bug where the Scenario class would check if the override_attacker_asns was truthy, and if so, it would set the attacker_asns to the override_attacker_asns. However - an empty set is a valid override_attacker_asns value, but this results in a boolean value of False, and therefore wasn't being used. Instead, we should check (as this release does) if the override_attacker_asns is not None.
        * The same behavior was fixed in the override_victim_asns
   * There was also a typo when overriding ROA information
