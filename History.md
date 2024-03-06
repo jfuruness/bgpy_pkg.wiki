@@ -1,5 +1,6 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 7.0.2 unit test updates
 * 7.0.1
   * Thanks Arvind for this PR!
   * Arvind discovered a bug that affects our BGPy website, but shouldn't (hopefully) affect anyone's simulations
