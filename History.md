@@ -1,5 +1,6 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 7.0.7 Made the error message for not setting the PYTHONHASHSEED slightly more clear
 * 7.0.6 Fixed a slight issue for the AccidentalRouteLeak class. If you leaked from a transit AS (which is not the default, so you would have needed to have been doing this intentionally), then the transit ASes customers would have been counted towards the attackers success. Normally this would make sense, but since we are specifically checking for __leakage__, and you can't leak to your own customers, this does not make sense, so the leakers customer cone is no longer checked for the metrics
 * 7.0.5 Updated ROA checker in requirements.txt and requirements_dev.txt, which I previously forgot to do
 * 7.0.4 Updated dependencies to get bug fix for roa_checker dependency. It would only have affected cases where multiple ROAs are used for the same prefix origin pair. Hopefully that's a relatively rare case.
