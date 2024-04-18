@@ -1,5 +1,6 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 7.0.9 Added two more system tests for ASPA
 * 7.0.8 Fixed some errors with the ASPA implementation for the downstream verification. Unfortunately, this bug likely affected results that used ASPA
 * 7.0.7 Made the error message for not setting the PYTHONHASHSEED slightly more clear
 * 7.0.6 Fixed a slight issue for the AccidentalRouteLeak class. If you leaked from a transit AS (which is not the default, so you would have needed to have been doing this intentionally), then the transit ASes customers would have been counted towards the attackers success. Normally this would make sense, but since we are specifically checking for __leakage__, and you can't leak to your own customers, this does not make sense, so the leakers customer cone is no longer checked for the metrics
