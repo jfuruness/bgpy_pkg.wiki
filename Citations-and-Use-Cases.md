@@ -189,3 +189,13 @@ doi = {10.14722/ndss.2024.241035}
 ### BGP-iSec v2 Citation:
 
 (in progress)
+
+# Rodday's ASPA evaluation:
+
+### Rodday's ASPA evaluation
+
+This work cited BGPy, although they didn't end up using it, noting that it would potentially be useful for future works. It was recently accepted, but the paper is not yet out.
+
+```bash
+Rodday, N., Dreo, G., 2024, May. Exploring the Benefit of Path Plausibility Algorithms in BGP. In Network Operations and Management Symposium (NOMS). IEEE. Accepted for publication.
+```
