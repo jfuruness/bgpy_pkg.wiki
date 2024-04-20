@@ -194,7 +194,7 @@ doi = {10.14722/ndss.2024.241035}
 
 ### Rodday's ASPA evaluation
 
-This work cited BGPy, although they didn't end up using it, noting that it would potentially be useful for future works. It was recently accepted, but the paper is not yet out.
+This work cited BGPy, although they didn't end up using it, since BGPy wasn't around when the work had been started, noting that it would potentially be useful for future works. It was recently accepted, but the paper is not yet out.
 
 ```bash
 Rodday, N., Dreo, G., 2024, May. Exploring the Benefit of Path Plausibility Algorithms in BGP. In Network Operations and Management Symposium (NOMS). IEEE. Accepted for publication.
