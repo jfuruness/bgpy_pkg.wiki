@@ -1,5 +1,6 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 7.0.12 fixed a shortest path export all bug with Pathend where the shortest path for a victim AS that was a stub with no customers and 1 peer was simply (attacker, legitimate origin), rather than the (attacker, peer, legitimate origin ASN)
 * 7.0.11 Minor change to internal tests
 * 7.0.10 Minor change to internal tests
 * 7.0.9 Added two more system tests for ASPA
