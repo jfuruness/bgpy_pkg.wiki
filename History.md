@@ -1,5 +1,6 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 7.0.10 Minor change to internal tests
 * 7.0.9 Added two more system tests for ASPA
 * 7.0.8 Fixed some errors with the ASPA implementation for the downstream verification. Unfortunately, this bug likely affected results that used ASPA
 * 7.0.7 Made the error message for not setting the PYTHONHASHSEED slightly more clear
