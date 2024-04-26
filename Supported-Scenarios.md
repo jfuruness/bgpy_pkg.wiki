@@ -32,7 +32,7 @@
 
 > Victim announces prefix covered by a ROA. Attacker announces a subprefix that is invalid by ROA
 
-##### OriginHijack
+##### ForgedOriginExportAllHijack
 
 > Attacker announces an origin hijack that is valid by ROA for a prefix that is covered by a ROA. Victim announces a valid by ROA prefix. To do this attack, you'll need to set the preprocess_anns_func in the ScenarioConfig to origin_hijack.
 
