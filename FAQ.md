@@ -1,5 +1,9 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
+#### Q: Why don't you store customer cones and provider cones as an attribute in the AS class?
+
+A: I tried this. Unfortunately, while timing tests were basically unchanged, the RAM usage literally doubled to around 2GB/core. Too much for most machines and VMs. Just not worth it unfortunately, had to scrap it. Going to have to just calculate them on the fly.
+
 #### Q: Why use weak references for the AS relationships instead of using dunder del to simply remove the references upon deletion?
 
 dunder del can't be relied upon to be called when garbage collecting in all python interpreters. This may work in Python, but for PyPy, there is no guarantee that objects will be garbage collected the same way or that dunder del will be called at all. At least, that's my interpretation of what the Fluent Python book says.
