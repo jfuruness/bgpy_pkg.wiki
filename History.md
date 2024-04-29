@@ -1,5 +1,6 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+ *7.2.0 Added DependentSimulation class, useful for very specific types of simulations
 * 7.1.3 internal test fix
 * 7.1.2 internal test fix
 * 7.1.1 Fixed bug where shortest path export all algorithm took Pathend into account but not PathEnd. This was introduced in the previous release and I fixed it within about an hour of that so I doubt this affected anyones simulation results.
