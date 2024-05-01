@@ -1,6 +1,8 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
-This tutorial is meant to be a walk through for how to use and extend BGPy for your own projects. For the high level overview of BGPy, I highly recommend reading our publication. Publication located [here](https://drive.google.com/file/d/1GNx_M6jd8KVjzvvCkrG6BhkRhf-F-7IM/view?usp=sharing)
+This tutorial is meant to be a walk through for how to use and extend BGPy for your own projects. For the high level overview of BGPy, you can read our publication, although it is a bit outdated at this time. Publication located [here](https://drive.google.com/file/d/1GNx_M6jd8KVjzvvCkrG6BhkRhf-F-7IM/view?usp=sharing)
+
+BGPy contains a simulation engine that can simulate BGP propagation, a simulation framework is a wrapper around the engine that can run trials, collect metrics, and create graph, and a system test suite for testing.
 
 Additionally, this tutorial assumes that you've already [installed BGPy](https://github.com/jfuruness/bgpy/wiki/Installation).
 
