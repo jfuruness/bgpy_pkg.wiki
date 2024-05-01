@@ -8,7 +8,7 @@ Then there are extensions of the BGP Policy class.
 You can configure the routing policy to do basically whatever you want, but often the extensions are fairly simple.
 This is an example of an extension of BGP to perform ROV, where all we need to do is extend the function that checks the validity of the announcement to include a check to see if it’s invalid for ROV
 
-You can see the code [here](https://github.com/jfuruness/bgpy/blob/master/scripts/tutorial/rov_policy.py), but I've also copied it into the documentation for ease of viewing
+You can see the code [here](https://github.com/jfuruness/bgpy/blob/master/scripts/tutorial/main_tutorial/rov_policy.py), but I've also copied it into the documentation for ease of viewing
 
 ```python
 from bgpy.simulation_engine import BGP
