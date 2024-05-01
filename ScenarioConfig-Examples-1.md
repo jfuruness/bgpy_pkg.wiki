@@ -6,7 +6,7 @@
 
 I've added a plausible example of how some of the bells and whistles in the ScenarioConfig can be used. You can see and run the example in bgpy_pkg/scripts/tutorial/examples/scenario_config_examples.py, but I've added the script here as well for convenience.
 
-In this simulation, we are trying to determine the impact of all the tier-1 ASes adopting ROV. These are also known as the input-clique by CAIDA, and if you're looking at the BGPy code it's often referred to as that.
+In this simulation, we are trying to determine the impact of all the tier-1 ASes adopting ROV (with the rest of the internet randomly adopting ROV), compared to the internet randomly adopting ROV. Additionally, let's make the attacker a transit AS that is not a tier-1 AS. Teir-1 ASes are also known as the input-clique by CAIDA, and if you're looking at the BGPy code it's often referred to as that.
 
 To do this, we first need to generate the AS graph. We do this using the CAIDAASGraphConstructor. We can then get the ASNs using the asn_groups attribute. If you wanted to access the AS objects, you could use the as_groups attribute instead.
 
