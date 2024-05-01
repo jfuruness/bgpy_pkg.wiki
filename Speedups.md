@@ -18,4 +18,4 @@ You can see an example of this [here](https://github.com/jfuruness/bgpy_pkg/tree
 
 We've also implemented BGPy in C++ with Python bindings as well, but that work is still in progress. For normal simulations it only resulted in about a 5X speedup, so unfortunately it's not the catch-all we were hoping for.
 
-[Conclusion and Future Work](https://github.com/jfuruness/bgpy/wiki/Conclusion-And-Future-Work)
+[ScenarioConfig examples](https://github.com/jfuruness/bgpy_pkg/wiki/ScenarioConfig-Examples-1)
