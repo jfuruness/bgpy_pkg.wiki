@@ -28,5 +28,6 @@ Additionally, this tutorial assumes that you've already [installed BGPy](https:/
 * [Engine Tests](https://github.com/jfuruness/bgpy/wiki/Engine-Tests)
 * [Extendability](https://github.com/jfuruness/bgpy_pkg/wiki/Extendability)
 * [Speedups](https://github.com/jfuruness/bgpy_pkg/wiki/Speedups)
+* [ScenarioConfig examples](https://github.com/jfuruness/bgpy_pkg/wiki/ScenarioConfig-Examples-1)
 * [Conclusion and Future Work](https://github.com/jfuruness/bgpy/wiki/Conclusion-And-Future-Work)
 * [Citations and Use Cases](https://github.com/jfuruness/bgpy_pkg/wiki/Citations-and-Use-Cases)
