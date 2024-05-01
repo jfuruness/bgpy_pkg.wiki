@@ -9,7 +9,7 @@ You can see here that we've chosen to see what happens when 10% of ASes adopt th
 The scenarios listed here are testing what happens when a subprefix hijack is set up against ROV, and a second scenario is a subprefix hijack against PeerROV.
 This is the actual code that was used to generate those graphs earlier.
 
-You can see the code [here](https://github.com/jfuruness/bgpy/blob/master/scripts/tutorial/simulation.py), but I've also copied it into the documentation for ease of viewing
+You can see the code [here](https://github.com/jfuruness/bgpy/blob/master/scripts/tutorial/main_tutorial/simulation.py), but I've also copied it into the documentation for ease of viewing
 
 ```python
 from multiprocessing import cpu_count
