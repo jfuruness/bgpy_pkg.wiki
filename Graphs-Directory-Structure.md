@@ -21,5 +21,4 @@ If you want to see examples of all the attacks, policies, etc, a great way to do
 
 In this section I have not copy pasted the code into here since it really requires the entire tree, so please view the code at [bgpy/scripts/tutorial/main_tutorial/tests](https://github.com/jfuruness/bgpy_pkg/tree/master/scripts/tutorial/tests), and if you'd like any clarification please email me at jfuruness@gmail.com
 
-[Next: Explanation of Graphs Directory Structure](https://github.com/jfuruness/bgpy/wiki/Graphs)
 [Next: Extendability](https://github.com/jfuruness/bgpy/wiki/Extendability)
