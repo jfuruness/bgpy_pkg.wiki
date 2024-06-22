@@ -26,6 +26,7 @@ Additionally, this tutorial assumes that you've already [installed BGPy](https:/
 * [Routing Policy Code Example](https://github.com/jfuruness/bgpy/wiki/AS-Class-Code-Example)
 * [Announcement Code Example](https://github.com/jfuruness/bgpy/wiki/Announcement-Code-Example)
 * [Engine Tests](https://github.com/jfuruness/bgpy/wiki/Engine-Tests)
+* [Explanation of Graphs Directory Structure](https://github.com/jfuruness/bgpy_pkg/wiki/Graphs-Directory-Structure)
 * [Extendability](https://github.com/jfuruness/bgpy_pkg/wiki/Extendability)
 * [Speedups](https://github.com/jfuruness/bgpy_pkg/wiki/Speedups)
 * [ScenarioConfig examples](https://github.com/jfuruness/bgpy_pkg/wiki/ScenarioConfig-Examples-1)
