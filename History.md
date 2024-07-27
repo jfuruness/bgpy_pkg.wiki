@@ -3,7 +3,7 @@
 * 9.0.0
   * Unfortunately this is going to be a breaking change. If you have any issues with the new version, please email me at jfuruness@gmail.com and I'll be sure to fix them.
   * Unfortunately we discovered a bug in the roa_checker repo that required fixing. Doing so required a total rewrite of that repo and the roa_collector repo, and thus required a total rewrite of everything having to do with the ROA logic within BGPy
-    * If you didn't write your own attacks, or don't modify the ROAs, then this change likely doesn't affect you, and you can simply run your tests with --overwrite to fix
+    * If you didn't write your own attacks, or don't modify the ROAs, then this change likely doesn't affect you
     * ROAChecker interface was dramatically changed
     * scenario._get_roa_infos -> scenario._get_roas
     * scenario.roa_infos -> scenario.roas
