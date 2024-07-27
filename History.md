@@ -1,5 +1,17 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
+* 9.0.0
+  * Unfortunately this is going to be a breaking change. If you have any issues with the new version, please email me at jfuruness@gmail.com and I'll be sure to fix them.
+  * Unfortunately we discovered a bug in the roa_checker repo that required fixing. Doing so required a total rewrite of that repo and the roa_collector repo, and thus required a total rewrite of everything having to do with the ROA logic within BGPy
+    * If you didn't write your own attacks, or don't modify the ROAs, then this change likely doesn't affect you, and you can simply run your tests with --overwrite to fix
+    * ROAChecker interface was dramatically changed
+    * scenario._get_roa_infos -> scenario._get_roas
+    * scenario.roa_infos -> scenario.roas
+    * scenario._get_roa_checker modified
+    * scenario._get_roa_origin modified
+    * scenario._get_roa_valid_length modified
+    * ROAInfo removed from simulation_framework.scenarios.roa_info, we now use the ROA from roa_checker
+  * 
 * 8.0.0
   * NOTE: This is not a breaking change for most people. The only aspect of this that is not backwards compatible is that we have changed ASPA to by default inherit from ROV, since it pretty much doesn't ever make sense to deploy ASPA without first deploying ROV (making this change is really a bug fix in that sense). For most people, this won't change their results at all, but just in case it does I've bumped this version up. Additionally, the Announcement class now has some new attributes for ROV++, so you'll need to run your tests with --overwrite once
   * ASPA now by default adopts from ROV. This is because in real life it'd be pointless to deploy ASPA without ROV. Updated example configs 23 and 24 for this as well
