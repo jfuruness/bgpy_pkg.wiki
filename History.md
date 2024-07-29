@@ -13,8 +13,13 @@
     * ROAInfo removed from simulation_framework.scenarios.roa_info, we now use the ROA from roa_checker
   * Changed conftest.py for easier copy pasting
   * ASGraphAnalyzer class was changed so that _get_most_specific_ann runs now off of an ordered prefix list, which you can pass in the __init__ func. Assuming you didn’t change the private methods this change should be backwards compatible, and now allows users to traceback for any arbitrary prefix
-  * Refactored the GraphFactory significantly, added a lot of features here. 
-
+  * Refactored the GraphFactory significantly, added a lot of features here.
+    * You can now pass in label, color, marker, and line style info for each label
+    * You can now average a line together if it's irrespective of the X axis (for example, ROV does nothing against a superprefix hijack on a non routed prefix, so you could average that line together)
+    * It's now possible to add a hardcoded line to your graph. This can be useful if you want to insert results from another paper onto your graphs to compare against
+    * Lines in the legend are now ordered based on the mean y value
+    * There is a legend hook for easy customizability
+    * There is a "strongest attack" parameter that allows you to take the highest of two lines and combine them for the strongest attack between the two
 * 8.0.0
   * NOTE: This is not a breaking change for most people. The only aspect of this that is not backwards compatible is that we have changed ASPA to by default inherit from ROV, since it pretty much doesn't ever make sense to deploy ASPA without first deploying ROV (making this change is really a bug fix in that sense). For most people, this won't change their results at all, but just in case it does I've bumped this version up. Additionally, the Announcement class now has some new attributes for ROV++, so you'll need to run your tests with --overwrite once
   * ASPA now by default adopts from ROV. This is because in real life it'd be pointless to deploy ASPA without ROV. Updated example configs 23 and 24 for this as well
