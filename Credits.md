@@ -8,7 +8,9 @@ Also thanks to Reynaldo for the awesome name, love it.
 
 Thanks to Arvind for various bug fixes, updates, and our glorious BGPy website!
 
-Thanks to Dr. Herzberg and Dr. Wang for employing me and allowing this project to be open source, as well as advising me throughout my research on BGP for my PhD
+Thanks to Dr. Herzberg and Dr. Wang for employing me and allowing this project to be open source, as well as advising me throughout my research on BGP for my PhD.
+
+Thanks to Joel as well for the great feedback around BGPy and his contributions around ASPA (in particular the latest implementation!). It's been a pleasure working with you :)
 
 Thanks to Matt Jaccino and Tony Zheng for assistance with the initial implementation of the Caida Collector
 
