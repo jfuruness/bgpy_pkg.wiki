@@ -244,8 +244,11 @@
 NOTE: these are NOT stable branches, most of the time they won't run at all. Do NOT use them please :)
 
 * 9.0.0
-  * Unfortunately this is going to be a breaking change. If you have any issues with the new version, please email me at jfuruness@gmail.com and I'll be sure to fix them.
-  * Unfortunately we discovered a bug in the roa_checker repo that required fixing. Doing so required a total rewrite of that repo and the roa_collector repo, and thus required a total rewrite of everything having to do with the ROA logic within BGPy
+  * This is a backwards compatability breaking change.
+    * WE WILL CONTINUE TO SUPPORT V8 and it's subsequent releases. If you've already started, it's probably easier to just stick with V8.
+    * If you want to upgrade to V9, you're more than welcome to contact me and I can offer considerable help, because there were a lot of backwards compatibility breaking changes in this release (jfuruness@gmail.com)
+    * Most of the simulation framework was rewritten, as well as some parts of the simulation engine and system test suite.
+  * Unfortunately we discovered a bug in the roa_checker repo that required fixing. Doing so required a total rewrite of that repo and the roa_collector repo, and thus required a total rewrite of everything having to do with the ROA logic within BGPy. (NOTE: V8 does not have this bug, but to avoid the bug you can not use a max length in a ROA greater than a prefix length. You can still work around this though by simply using multiple ROAs for each length you want to cover, which is why staying on V8 is totally fine.
     * If you didn't write your own attacks, or don't modify the ROAs, then this change likely doesn't affect you
     * ROAChecker interface was dramatically changed
     * scenario._get_roa_infos -> scenario._get_roas
@@ -265,3 +268,11 @@ NOTE: these are NOT stable branches, most of the time they won't run at all. Do 
     * There is a "strongest attack" parameter that allows you to take the highest of two lines and combine them for the strongest attack between the two
   * Removed DependentSimulation. This was for internal use only, the file noted as such, and was never included in any tutorials or documentation. The purpose was to use the same attacker and victim pairs across all trials, but it was done so in a very janky way. The reason was so that lines that are irrespective of the percent adoption can remain flat, but now we can simply use the GraphFactory functionality to average these lines in a clean manner.
   * Finally, finally added a dang progress bar and removed those annoying print statements. Removed Simulation._print_progress, Modified the _run_chunk, _get_mp_results for this, and added _get_completed_and_tasks, and _update_tqdm_progress for this
+  * Total refactor of the MetricTracker class. It was incredibly obtuse, and now has been removed completely in place of GraphDataAggregator. I've received pretty much universal negative feedback around the prior implementation, at the time it was just something we had to add so that we could get this out there. I think this version is much better and way more intuitive.
+    * This refactor also includes all classes within the metric_tracker folder, such as MetricKey, Metric, DataKey, etc. Everything is wayyy more modular and intuitive now.
+  * It was a required feature for several works for being able to keep attacker victim pairs the same across percent adoptions. This has now been added, but unfortunately this has caused major rewrites of most parts of the Simulator, including the Scenario class, Simulator class, and ScenarioConfig classes. All of the custom scenario classes have also had refactors as well.
+  * All these changes required updates in pretty much all the utils classes that ran the system test suite, such as the EngineRunner and it's subclasses. These were considerably modified.
+    * Almost all of the engine tests configs were modified as well
+  * preprocess_anns_funcs was an undocumented feature that never worked properly. This has been entirely removed and all these classes have been moved out into their own attacks.
+  * non_default_asn_cls_dict was completely removed. That feature was so messed up. We would try to pass it from scenario to scenario and try to heuristically extract the adopting_asns. Why not instead just pass the adopting_asns? Ridiculous, idk what I was thinking. Now we just pass the adopting ASNs. I also think that method is faster anyways.
+  * The SimulationEngine class was also modified to work with a Scenario class and all the other changes
