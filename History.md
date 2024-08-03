@@ -1,27 +1,7 @@
 ### [Home](https://github.com/jfuruness/bgpy/wiki)
 
-* 9.0.0
-  * Unfortunately this is going to be a breaking change. If you have any issues with the new version, please email me at jfuruness@gmail.com and I'll be sure to fix them.
-  * Unfortunately we discovered a bug in the roa_checker repo that required fixing. Doing so required a total rewrite of that repo and the roa_collector repo, and thus required a total rewrite of everything having to do with the ROA logic within BGPy
-    * If you didn't write your own attacks, or don't modify the ROAs, then this change likely doesn't affect you
-    * ROAChecker interface was dramatically changed
-    * scenario._get_roa_infos -> scenario._get_roas
-    * scenario.roa_infos -> scenario.roas
-    * scenario._get_roa_checker modified
-    * scenario._get_roa_origin modified
-    * scenario._get_roa_valid_length modified
-    * ROAInfo removed from simulation_framework.scenarios.roa_info, we now use the ROA from roa_checker
-  * Changed conftest.py for easier copy pasting
-  * ASGraphAnalyzer class was changed so that _get_most_specific_ann runs now off of an ordered prefix list, which you can pass in the __init__ func. Assuming you didn’t change the private methods this change should be backwards compatible, and now allows users to traceback for any arbitrary prefix
-  * Refactored the GraphFactory significantly, added a lot of features here.
-    * You can now pass in label, color, marker, and line style info for each label
-    * You can now average a line together if it's irrespective of the X axis (for example, ROV does nothing against a superprefix hijack on a non routed prefix, so you could average that line together)
-    * It's now possible to add a hardcoded line to your graph. This can be useful if you want to insert results from another paper onto your graphs to compare against
-    * Lines in the legend are now ordered based on the mean y value
-    * There is a legend hook for easy customizability
-    * There is a "strongest attack" parameter that allows you to take the highest of two lines and combine them for the strongest attack between the two
-  * Removed DependentSimulation. This was for internal use only, the file noted as such, and was never included in any tutorials or documentation. The purpose was to use the same attacker and victim pairs across all trials, but it was done so in a very janky way. The reason was so that lines that are irrespective of the percent adoption can remain flat, but now we can simply use the GraphFactory functionality to average these lines in a clean manner.
-  * Finally, finally added a dang progress bar and removed those annoying print statements. Removed Simulation._print_progress, Modified the _run_chunk, _get_mp_results for this, and added _get_completed_and_tasks, and _update_tqdm_progress for this
+# Stable releases
+
 * 8.0.0
   * NOTE: This is not a breaking change for most people. The only aspect of this that is not backwards compatible is that we have changed ASPA to by default inherit from ROV, since it pretty much doesn't ever make sense to deploy ASPA without first deploying ROV (making this change is really a bug fix in that sense). For most people, this won't change their results at all, but just in case it does I've bumped this version up. Additionally, the Announcement class now has some new attributes for ROV++, so you'll need to run your tests with --overwrite once
   * ASPA now by default adopts from ROV. This is because in real life it'd be pointless to deploy ASPA without ROV. Updated example configs 23 and 24 for this as well
@@ -258,3 +238,30 @@
 * 0.0.4 Major refactor
 * 0.0.2 Fixed dependencies so that they weren't relying off ssh, since github doesn't support pip installs with ssh and github actions failed
 * 0.0.1 Refactored package. Semi working version
+
+# In Development (DO NOT USE)
+
+NOTE: these are NOT stable branches, most of the time they won't run at all. Do NOT use them please :)
+
+* 9.0.0
+  * Unfortunately this is going to be a breaking change. If you have any issues with the new version, please email me at jfuruness@gmail.com and I'll be sure to fix them.
+  * Unfortunately we discovered a bug in the roa_checker repo that required fixing. Doing so required a total rewrite of that repo and the roa_collector repo, and thus required a total rewrite of everything having to do with the ROA logic within BGPy
+    * If you didn't write your own attacks, or don't modify the ROAs, then this change likely doesn't affect you
+    * ROAChecker interface was dramatically changed
+    * scenario._get_roa_infos -> scenario._get_roas
+    * scenario.roa_infos -> scenario.roas
+    * scenario._get_roa_checker modified
+    * scenario._get_roa_origin modified
+    * scenario._get_roa_valid_length modified
+    * ROAInfo removed from simulation_framework.scenarios.roa_info, we now use the ROA from roa_checker
+  * Changed conftest.py for easier copy pasting
+  * ASGraphAnalyzer class was changed so that _get_most_specific_ann runs now off of an ordered prefix list, which you can pass in the __init__ func. Assuming you didn’t change the private methods this change should be backwards compatible, and now allows users to traceback for any arbitrary prefix
+  * Refactored the GraphFactory significantly, added a lot of features here.
+    * You can now pass in label, color, marker, and line style info for each label
+    * You can now average a line together if it's irrespective of the X axis (for example, ROV does nothing against a superprefix hijack on a non routed prefix, so you could average that line together)
+    * It's now possible to add a hardcoded line to your graph. This can be useful if you want to insert results from another paper onto your graphs to compare against
+    * Lines in the legend are now ordered based on the mean y value
+    * There is a legend hook for easy customizability
+    * There is a "strongest attack" parameter that allows you to take the highest of two lines and combine them for the strongest attack between the two
+  * Removed DependentSimulation. This was for internal use only, the file noted as such, and was never included in any tutorials or documentation. The purpose was to use the same attacker and victim pairs across all trials, but it was done so in a very janky way. The reason was so that lines that are irrespective of the percent adoption can remain flat, but now we can simply use the GraphFactory functionality to average these lines in a clean manner.
+  * Finally, finally added a dang progress bar and removed those annoying print statements. Removed Simulation._print_progress, Modified the _run_chunk, _get_mp_results for this, and added _get_completed_and_tasks, and _update_tqdm_progress for this
