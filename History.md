@@ -3,7 +3,7 @@
 # Stable releases
 
 * 8.1.0
-  * The ASPA RFC was updated to version 18. Joel has pointed this out and made a great PR for this, thanks :)
+  * The ASPA RFC was updated to version 18. Joel Braun, a new BGPy author, has pointed this out and made a great PR for this, thanks :)
     * The next hop check for ASPA now exists in it's own function to make it easily subclassable for IXPs
     * I've confirmed this is functionally equivalent to the prior version, and is just as fast.
   * Discovered a bug in the ROAChecker where the max length for ROAs isn't working properly if it's not set to the same length as the ROA prefix. I've ensured this can't be set for now. You can simply issue multiple ROAs if you need more coverage. This will be permanently fixed in V9, but that won't be released for a while.
