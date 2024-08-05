@@ -286,7 +286,6 @@ NOTE: these are NOT stable branches, most of the time they won't run at all. Do 
   * The SimulationEngine class was also modified to work with a Scenario class and all the other changes
   * prev_scenario was also used in a lot of places, but this was also a terrible practice. The previous scenario from what? The last trial? The same trial but the last percent adoption? The same trial and percent adoption but the last scenario config? It was totally unclear. 've removed it for the much more clear parameters of attacker_asns, victim_asns, and adopting_asns, which are set in the Simulation class.
   * The deprecated Pathend was removed, please use Path-End now
-  * Path-End was also fixed based on comments from one of the authors of that paper. Path-End now checks along the entire path.
   * All old policy classes that ended in "Policy" such as ASPAPolicy were removed. These were pointing towards the original policy (ASPA) anyways so no need to keep them, they've been deprecated for a while now.
   * The Announcement class was modified.
     * Previously there was a traceback_end parameter. This has been removed since it is redundant to next_hop_asn. It was listed as deprecated for a while now. This was also moved out of all other parts of BGPy
