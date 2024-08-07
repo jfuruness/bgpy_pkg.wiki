@@ -291,4 +291,9 @@ NOTE: these are NOT stable branches, most of the time they won't run at all. Do 
   * The Announcement class was modified.
     * Previously there was a traceback_end parameter. This has been removed since it is redundant to next_hop_asn. It was listed as deprecated for a while now. This was also moved out of all other parts of BGPy
     * Previously the announcement.copy would also under the hood modify the seed ASN and the traceback_end. This is just bad behavior, a user would not expect a .copy function to be modifying variables unexpectedly. Instead, seed_asn is now set in the copy_and_process functions in BGP, and there's an assert to check that it's been correctly used. Copy function now does as you'd expect - copies the announcement.
+  * Arguments to the ASGraph changed as well. There new options include:
+    * store_customer_cone_size (stores customer cone size and as rank)
+    * store_customer_asns (stores all customer ASNs)
+    * store_provider_cone_size (stores provider cone size)
+    * store_provider_asns (stores all provider ASNs)
   * Like I said, there were a lot of changes, so many I lost track, if I've missed something notable or you'd like help with anything please just let me know at jfuruness@gmail.com!
