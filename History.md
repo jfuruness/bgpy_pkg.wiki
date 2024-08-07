@@ -2,6 +2,7 @@
 
 # Stable releases
 
+* 8.1.1 pyproject.toml email update in the Authors list. Thanks Joel Braun for his contributions!
 * 8.1.0
   * The ASPA RFC was updated to version 18. Joel Braun, a new BGPy author, has pointed this out and made a great PR for this, thanks :)
     * The next hop check for ASPA now exists in it's own function to make it easily subclassable for IXPs
