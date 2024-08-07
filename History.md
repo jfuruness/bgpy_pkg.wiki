@@ -293,10 +293,10 @@ NOTE: these are NOT stable branches, most of the time they won't run at all. Do 
     * Previously the announcement.copy would also under the hood modify the seed ASN and the traceback_end. This is just bad behavior, a user would not expect a .copy function to be modifying variables unexpectedly. Instead, seed_asn is now set in the copy_and_process functions in BGP, and there's an assert to check that it's been correctly used. Copy function now does as you'd expect - copies the announcement.
   * Arguments to the ASGraph changed as well. 
     * There new options include:
-      * store_customer_cone_size (stores customer cone size and as rank)
-      * store_customer_asns (stores all customer ASNs)
-      * store_provider_cone_size (stores provider cone size)
-      * store_provider_asns (stores all provider ASNs)
+      * store_customer_cone_size (stores customer cone size and as rank in the AS object)
+      * store_customer_asns (stores all customer ASNs in the AS object)
+      * store_provider_cone_size (stores provider cone size in the AS object)
+      * store_provider_asns (stores all provider ASNs in the AS object)
     * It's important to note that storing the provider_cone_asns doubles the RAM, and with multiprocessing, you may run out depending on your machine, so plan the number of cores accordingly.
     * Additionally, if you store the customer cone asns, the RAM balloons extremely fast. Plan accordingly.
   * Like I said, there were a lot of changes, so many I lost track, if I've missed something notable or you'd like help with anything please just let me know at jfuruness@gmail.com!
