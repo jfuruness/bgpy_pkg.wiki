@@ -302,4 +302,5 @@ NOTE: these are NOT stable branches, most of the time they won't run at all. Do 
       * To combat this we now print the expected RAM usage and available RAM, and raise a warning if the two are less than 10% apart
   * I've added an argument to be able to modify the DPI for the diagrams, which can be useful when reusing them for papers. To increase the DPI when running tests just use --dpi=300 or something
     * (NOTE: this will make tests run slower)
+    * This is also now a parameter in the Diagram class and in the EngineRunner class and EngineTester class
   * Like I said, there were a lot of changes, so many I lost track, if I've missed something notable or you'd like help with anything please just let me know at jfuruness@gmail.com!
