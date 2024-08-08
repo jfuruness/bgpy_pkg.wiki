@@ -23,6 +23,7 @@ pypy3 -m pip install pip --upgrade
 pypy3 -m pip install wheel --upgrade
 # Numpy for some reason needs a special install due to https://github.com/numpy/numpy/issues/24964
 pypy3 -m pip install numpy --config-settings=setup-args="-Dallow-noblas=true"
+CIBUILDWHEEL=1 pip install frozendict
 ```
 Before doing a pypi release we discovered that BGPy was already taken, so you can merely install bgpy_pkg and just import from bgpy.
 
