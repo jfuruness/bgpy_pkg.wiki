@@ -304,4 +304,5 @@ NOTE: these are NOT stable branches, most of the time they won't run at all. Do 
     * (NOTE: this will make tests run slower)
     * This is also now a parameter in the Diagram class and in the EngineRunner class and EngineTester class
   * This should be about 10% faster than the previous version
+  * BGPSec now adopts from ROV because no one would deploy bgpsec without first ROV
   * Like I said, there were a lot of changes, so many I lost track, if I've missed something notable or you'd like help with anything please just let me know at jfuruness@gmail.com!
