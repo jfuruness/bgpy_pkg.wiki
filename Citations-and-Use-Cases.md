@@ -201,6 +201,21 @@ NOTE: To be updated after publication, this is from a preprint and is unofficial
 
 (in progress)
 
+# BGPy Website:
+
+### BGPy Website Description
+
+(in progress)
+
+### BGPy Website Links
+
+* Paper: (in progress)
+* Unofficial paper: (in progress)
+
+### BGPy Website Citation:
+
+(in progress)
+
 # Rodday's ASPA evaluation:
 
 ### Rodday's ASPA evaluation
