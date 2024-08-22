@@ -88,22 +88,33 @@ doi = {10.14722/ndss.2024.241035}
 }
 ```
 
-# ROV++V4:
+# Ain’t How You Deploy: An Analysis of BGP Security Policies Performance Against Various Attack Scenarios with Differing Deployment Strategies:
 
-### ROV++V4 Description
+### Ain't How You Deploy Description
 
-(in progress)
+An Analysis of BGP Security Policies Performance Against Various Attack Scenarios with Differing Deployment Strategies
 
-### ROV++V4 Links
+### Ain't How You Deploy Links
 
-* Github: (not yet public)
-* PyPi: (not yet public)
-* Paper: (in progress)
-* Unofficial paper: (in progress)
+* Github: https://github.com/sethbarrett50/BGPy_Analysis/tree/main
+* Paper: Accepted, but conference has not occurred yet
+* Unofficial paper: Accepted, but conference has not occurred yet
 
-### ROV++ V4 Citation:
+### Ain't How You Deploy Citation:
 
-(in progress)
+NOTE: To be updated after publication, this is from a preprint and is unofficial
+
+```
+@inproceedings{barrett2024bgp,
+  title={Ain't How You Deploy: An Analysis of BGP Security Policies Performance Against Various Attack Scenarios with Differing Deployment Strategies},
+  author={Barrett, Seth and Idom, Calvin and Zavala Villafuerte, German and Byers, Andrew and Gulmezoglu, Berk},
+  booktitle={Proceedings of the 11th International Symposium on Networks, Computers, and Communications (ISNCC)},
+  year={2024},
+  month={June},
+  note={Accepted for publication}
+}
+
+```
 
 # Path Manipulation Evaluation:
 
@@ -139,20 +150,37 @@ doi = {10.14722/ndss.2024.241035}
 
 (in progress)
 
-# BGPc:
+# ASPA++:
 
-### BGPc Description
+### ASPA++ Description
 
 (in progress)
 
-### BGPc Links
+### ASPA++ Links
 
 * Github: (not yet public)
 * PyPi: (not yet public)
 * Paper: (in progress)
 * Unofficial paper: (in progress)
 
-### BGPc Citation:
+### ASPA++ Citation:
+
+(in progress)
+
+# SAV:
+
+### SAV Description
+
+(in progress)
+
+### SAV Links
+
+* Github: (not yet public)
+* PyPi: (not yet public)
+* Paper: (in progress)
+* Unofficial paper: (in progress)
+
+### SAV Citation:
 
 (in progress)
 
@@ -170,23 +198,6 @@ doi = {10.14722/ndss.2024.241035}
 * Unofficial paper: (in progress)
 
 ### Extrapolator Citation:
-
-(in progress)
-
-# BGP-iSec v2:
-
-### BGP-iSec v2 Description
-
-(in progress)
-
-### BGP-iSec v2 Links
-
-* Github: (not yet public)
-* PyPi: (not yet public)
-* Paper: (in progress)
-* Unofficial paper: (in progress)
-
-### BGP-iSec v2 Citation:
 
 (in progress)
 
