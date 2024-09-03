@@ -306,4 +306,5 @@ NOTE: these are NOT stable branches, most of the time they won't run at all. Do 
   * This should be about 10% faster than the previous version
   * BGPSec now adopts from ROV because no one would deploy bgpsec without first ROV
   * Changed all the announcement containers to public variables in the BGP and BGPFull classes. _local_rib -> local_rib, _recv_q -> recv_q. I've kept the old attributes as deprecated properties
+  * Changed the default locations of the CAIDACollector to not use tmp which is insecure, and to make them cross platform
   * Like I said, there were a lot of changes, so many I lost track, if I've missed something notable or you'd like help with anything please just let me know at jfuruness@gmail.com!
