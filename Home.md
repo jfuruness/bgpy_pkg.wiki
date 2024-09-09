@@ -8,7 +8,8 @@ Informational Badges:
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/bgpy_pkg)](https://pypi.org/project/bgpy_pkg/)
 ![Tests](https://github.com/jfuruness/bgpy/actions/workflows/tests.yml/badge.svg)
 ![Linux](https://img.shields.io/badge/os-Linux-blue.svg)
-![macOS](https://img.shields.io/badge/os-macOS-lightgrey.svg)
+![macOS Intel](https://img.shields.io/badge/os-macOS_Intel-lightgrey.svg)
+![macOS ARM](https://img.shields.io/badge/os-macOS_ARM-lightgrey.svg)
 ![Windows](https://img.shields.io/badge/os-Windows-blue.svg)
 
 Some Linting Badges (Where I could find them):
