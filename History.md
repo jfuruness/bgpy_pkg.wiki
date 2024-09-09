@@ -309,4 +309,5 @@ NOTE: these are NOT stable branches, most of the time they won't run at all. Do 
   * Changed the default locations of the CAIDACollector to not use tmp which is insecure, and to make them cross platform
   * significant refactoring around linters, especially with ruff
   * Significant refactoring around typing with mypy
+  * Added logging (removed all print statements)
   * Like I said, there were a lot of changes, so many I lost track, if I've missed something notable or you'd like help with anything please just let me know at jfuruness@gmail.com!
