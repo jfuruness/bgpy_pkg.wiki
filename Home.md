@@ -1,3 +1,5 @@
+Informational Badges:
+
 [![PyPI version](https://badge.fury.io/py/bgpy_pkg.svg)](https://badge.fury.io/py/bgpy_pkg)
 ![PyPy](https://img.shields.io/badge/PyPy-7.3.17-blue)
 [![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)](https://www.python.org/downloads/release/python-3100/)
@@ -9,7 +11,7 @@
 ![macOS](https://img.shields.io/badge/os-macOS-lightgrey.svg)
 ![Windows](https://img.shields.io/badge/os-Windows-blue.svg)
 
-Linting badges:
+Linting Badges:
 
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/charliermarsh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
