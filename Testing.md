@@ -4,9 +4,9 @@ This repository uses a variety of linters and pytest for it's testing. It also u
 
 ```bash
 cd bgpy
-ruff bgpy  # syntax checker
+ruff check bgpy  # syntax checker
+ruff format bgpy  # autoformatter
 mypy bgpy  # type checker
-black bgpy  # style auto formatter
 pytest bgpy  # Runs through all the tests
 ```
 
@@ -14,7 +14,7 @@ If you want to run the automated tests locally:
 
 ```bash
 cd bgpy
-tox
+tox --skip-missing-interpreters
 ```
 
 Otherwise, whenever you push your code, github actions will automatically run all linters and tests in github.
