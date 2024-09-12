@@ -253,7 +253,7 @@ NOTE: these are NOT stable branches, most of the time they won't run at all. Do 
 
 * 9.0.0
   * This is a backwards compatability breaking change.
-    * WE WILL CONTINUE TO SUPPORT V8 and it's subsequent releases. If you've already started, it's probably easier to just stick with V8.
+    * WE WILL CONTINUE TO SUPPORT V8 and it's subsequent releases. If you've already started a paper with v8, it's probably easier to just stick with V8.
     * If you want to upgrade to V9, you're more than welcome to contact me and I can offer considerable help, because there were a lot of backwards compatibility breaking changes in this release (jfuruness@gmail.com)
     * Most of the simulation framework was rewritten, as well as some parts of the simulation engine and system test suite.
   * Unfortunately we discovered a bug in the roa_checker repo that required fixing. Doing so required a total rewrite of that repo and the roa_collector repo, and thus required a total rewrite of everything having to do with the ROA logic within BGPy. (NOTE: V8 does not have this bug, but to avoid the bug you can not use a max length in a ROA greater than a prefix length. You can still work around this though by simply using multiple ROAs for each length you want to cover, which is why staying on V8 is totally fine.
