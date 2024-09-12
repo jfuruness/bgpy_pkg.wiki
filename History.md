@@ -310,4 +310,6 @@ NOTE: these are NOT stable branches, most of the time they won't run at all. Do 
   * significant refactoring around linters, especially with ruff
   * Significant refactoring around typing with mypy
   * Added logging (removed all print statements)
+  * Added a lot of linters and obsoleted black in exchange for ruff format
+  * from bgpy.enums -> from bgpy.shared.enums (although the latter will work for now as this is backwards compatible)
   * Like I said, there were a lot of changes, so many I lost track, if I've missed something notable or you'd like help with anything please just let me know at jfuruness@gmail.com!
