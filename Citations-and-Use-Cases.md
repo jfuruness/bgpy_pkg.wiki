@@ -44,6 +44,7 @@ ROV++ contains multiple variants that are incremental improvements over ROV
 
 ### ROV++ Links
 
+* NOTE: This used a very old version of BGPy. Most of the ROV++ policies have since been moved into BGPy
 * Github: https://github.com/jfuruness/rovpp
 * PyPi: https://pypi.org/project/rovpp/
 * Paper: https://www.ndss-symposium.org/wp-content/uploads/ndss2021_1A-4_24438_paper.pdf
