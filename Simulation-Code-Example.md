@@ -15,12 +15,12 @@ You can see the code [here](https://github.com/jfuruness/bgpy/blob/master/script
 from multiprocessing import cpu_count
 from pathlib import Path
 
+from peer_rov import PeerROV
+from rov import ROV
 from subprefix_hijack import SubprefixHijack
-from peer_rov_policy import PeerROV
-from rov_policy import ROV
 
 from bgpy.shared.enums import SpecialPercentAdoptions
-from bgpy.simulation_framework import Simulation, ScenarioConfig
+from bgpy.simulation_framework import ScenarioConfig, Simulation
 
 
 def main():
@@ -34,9 +34,7 @@ def main():
             0.2,
             0.4,
             0.8,
-            # Running with only 1 AS not adopting results in some very large variance
-            # .99 works a lot nicer
-            0.99 # SpecialPercentAdoptions.ALL_BUT_ONE,
+            0.99,  # SpecialPercentAdoptions.ALL_BUT_ONE,
         ),
         scenario_configs=(
             ScenarioConfig(ScenarioCls=SubprefixHijack, AdoptPolicyCls=ROV),
@@ -50,6 +48,7 @@ def main():
 
 
 if __name__ == "__main__":
+    print("This takes about 6 minutes with PyPy")
     main()
 ```
 
