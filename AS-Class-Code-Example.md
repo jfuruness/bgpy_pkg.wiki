@@ -13,6 +13,7 @@ You can see the code [here](https://github.com/jfuruness/bgpy/blob/master/script
 ```python
 from bgpy.simulation_engine import BGP
 from bgpy.simulation_engine import Announcement as Ann
+from bgpy.shared.enums import Relationships
 
 
 class ROV(BGP):
@@ -20,7 +21,7 @@ class ROV(BGP):
 
     name: str = "TutorialROV"
 
-    def _valid_ann(self, ann: Ann, *args, **kwargs) -> bool:  # type: ignore
+    def _valid_ann(self, ann: Ann, recv_rel: "Relationships") -> bool:
         """Returns announcement validity
 
         Returns false if invalid by roa,
@@ -33,7 +34,7 @@ class ROV(BGP):
             return False
         # Use standard BGP to determine if the announcement is valid
         else:
-            return super(ROV, self)._valid_ann(ann, *args, **kwargs)
+            return super(ROV, self)._valid_ann(ann, recv_rel)
 ```
 
 And here is the example for Peer ROV (which only filters announcements coming from peers:
@@ -41,7 +42,7 @@ And here is the example for Peer ROV (which only filters announcements coming fr
 ```python
 from bgpy.simulation_engine import Announcement as Ann
 from bgpy.simulation_engine import BGP
-from bgpy.enums import Relationships
+from bgpy.shared.enums import Relationships
 
 
 class PeerROV(BGPSimplePolicy):
@@ -49,8 +50,7 @@ class PeerROV(BGPSimplePolicy):
 
     name: str = "TutorialPeerROV"
 
-    # mypy doesn't understand that this func is valid
-    def _valid_ann(self, ann: Ann, *args, **kwargs) -> bool:  # type: ignore
+    def _valid_ann(self, ann: "Ann", recv_rel: "Relationships") -> bool:
         """Returns announcement validity
 
         Returns false if invalid by roa and coming from a peer,
@@ -65,9 +65,7 @@ class PeerROV(BGPSimplePolicy):
         # Use standard BGP to determine if the announcement is valid
         else:
             # Mypy doesn't map superclasses properly
-            return super(PeerROV, self)._valid_ann(  # type: ignore
-                ann, *args, **kwargs
-            )
+            return super(PeerROV, self)._valid_ann(ann, recv_rel)
 ```
 
 [Next: Announcement Code Example](https://github.com/jfuruness/bgpy/wiki/Announcement-Code-Example) 
