@@ -39,17 +39,17 @@ class ROV(BGP):
 And here is the example for Peer ROV (which only filters announcements coming from peers:
 
 ```python
-from bgpy.simulation_engine import Announcement as Ann
-from bgpy.simulation_engine import BGP
 from bgpy.shared.enums import Relationships
+from bgpy.simulation_engine import BGP
+from bgpy.simulation_engine import Announcement as Ann
 
 
-class PeerROV(BGPSimplePolicy):
+class PeerROV(BGP):
     """An Policy that deploys PeerROV"""
 
     name: str = "TutorialPeerROV"
 
-    def _valid_ann(self, ann: "Ann", recv_rel: "Relationships") -> bool:
+    def _valid_ann(self, ann: Ann, recv_rel: Relationships) -> bool:
         """Returns announcement validity
 
         Returns false if invalid by roa and coming from a peer,
@@ -63,7 +63,6 @@ class PeerROV(BGPSimplePolicy):
             return False
         # Use standard BGP to determine if the announcement is valid
         else:
-            # Mypy doesn't map superclasses properly
             return super(PeerROV, self)._valid_ann(ann, recv_rel)
 ```
 
