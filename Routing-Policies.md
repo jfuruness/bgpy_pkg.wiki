@@ -15,9 +15,10 @@ BGPy supports a plethora of routing policies. We currently support:
 
 * BGP
 * ROV
+* PeerROV
 * BGPSec
 * ASPA
-* Pathend
+* Path-End
 * OnlyToCustomers
 * EdgeFilter
 * BGPiSec (several variants)
@@ -28,6 +29,10 @@ BGPy supports a plethora of routing policies. We currently support:
   * BGPiSec (full version, with Transitive + OnlyToCustomers + ProviderConeID
 * EnforceFirstAS
 * ASPAwN
+* ROV++ (Several variants)
+  * ROV++V1 Lite
+  * ROV++V2 Lite
+  * ROV++V2Improved Lite
 
 You can also find other implementations of policies elsewhere, on old versions of BGPy, such as ROV++ and BGP-iSec (see the citations and use cases for links to the github repos)
 
