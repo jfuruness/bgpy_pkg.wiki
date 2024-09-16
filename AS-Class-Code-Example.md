@@ -15,13 +15,12 @@ from bgpy.simulation_engine import BGP
 from bgpy.simulation_engine import Announcement as Ann
 from bgpy.shared.enums import Relationships
 
-
 class ROV(BGP):
     """An Policy that deploys ROV"""
 
     name: str = "TutorialROV"
 
-    def _valid_ann(self, ann: Ann, recv_rel: "Relationships") -> bool:
+    def _valid_ann(self, ann: Ann, recv_rel: Relationships) -> bool:
         """Returns announcement validity
 
         Returns false if invalid by roa,
