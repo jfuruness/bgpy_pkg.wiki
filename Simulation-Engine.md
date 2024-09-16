@@ -10,7 +10,7 @@ A SimulationEngine in BGPy takes as input an AS graph as an attribute, and contr
 
 The setup function typically is divided into two parts. The first is setting the routing policies. This function defines the routing policies that are set for each AS. The second is seeding the announcements. This initializes the announcements at each AS.
 
-##### set_routing_policies
+##### set_as_classes
 
 The default implementation of this function can be seen [here](https://github.com/jfuruness/bgpy_pkg/blob/master/bgpy/simulation_engine/simulation_engines/simulation_engine.py#L42).
 
