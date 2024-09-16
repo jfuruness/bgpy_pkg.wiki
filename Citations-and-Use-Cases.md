@@ -74,6 +74,7 @@ BGP-iSec includes enhancements to BGPSec for defending against path manipulation
 
 ### BGP-iSec Links
 
+* NOTE: This used a very old version of BGPy. Most of the BGP-iSec policies have since been moved into BGPy
 * Github: https://github.com/c-morris/bgpy_pathsec
 * Paper: https://www.researchgate.net/publication/375553362_BGP-iSec_Improved_Security_of_Internet_Routing_Against_Post-ROV_Attacks
 
