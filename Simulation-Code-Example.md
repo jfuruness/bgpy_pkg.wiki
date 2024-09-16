@@ -19,7 +19,7 @@ from subprefix_hijack import SubprefixHijack
 from peer_rov_policy import PeerROV
 from rov_policy import ROV
 
-from bgpy.enums import SpecialPercentAdoptions
+from bgpy.shared.enums import SpecialPercentAdoptions
 from bgpy.simulation_framework import Simulation, ScenarioConfig
 
 
