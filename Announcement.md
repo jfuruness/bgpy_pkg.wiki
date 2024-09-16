@@ -36,10 +36,6 @@ There are a few attributes defined in the Announcement class:
 
 > If an announcement is withdrawing a previous one, this attribute will be set. It's unlikely that users will ever set this attribute, and is handled by underlying functions within the [BGPPolicy](https://github.com/jfuruness/bgpy_pkg/wiki/BGPPolicy) class. If you are using only the [BGPSimplePolicy](https://github.com/jfuruness/bgpy_pkg/wiki/BGPSimplePolicy) class, this will always be False.
 
-* traceback_end
-
-> We'll discuss traceback in later sections of this tutorial. For now, just know that if this attribute is set to True, that means the AS is blackholing or dropping traffic for everything at this prefix
-
 * Properties
 
 > There are also various useful properties of the Announcement class, such as origin, invalid_by_roa, etc.
@@ -63,5 +59,13 @@ It may also seem like it would make more sense to simply include these optional 
 * bgpsec_as_path, bgpsec_next_asn
 
 > These are two attributes used by the bgpsec policy. The bgpsec_as_path represents the valid, signed AS path. the bgpsec_next_asn is the next asn attribute that gets set by the bgpsec AS. Paradoxically named, the bgpsec_next_asn is the ASN that the announcement is being sent to, which is the opposite direction of next_hop_asn attribute or next_hop of normal BGP announcements
+
+* only_to_customers
+
+> OnlyToCustomers attribute as defined in RFC9234 and used in the OnlyToCustomersPolicy. BGP-iSec uses this as a "signed" OTC attribute. We only keep one attribute here for speed rather than keeping a list.
+
+* rovpp_blackhole
+
+> ROV++ blackhole attribute, used by the ROV++ policies
 
 [Next: Simulation Engine](https://github.com/jfuruness/bgpy/wiki/Simulation-Engine) 
