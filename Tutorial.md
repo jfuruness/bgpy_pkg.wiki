@@ -18,7 +18,7 @@ Additionally, this tutorial assumes that you've already [installed BGPy](https:/
 * [SupportedScenarios](https://github.com/jfuruness/bgpy_pkg/wiki/Supported-Scenarios)
 * [ScenarioConfig](https://github.com/jfuruness/bgpy_pkg/wiki/ScenarioConfig)
 * [ASGraphAnalyzer](https://github.com/jfuruness/bgpy_pkg/wiki/ASGraphAnalyzer)
-* [Metric Tracker](https://github.com/jfuruness/bgpy_pkg/wiki/MetricTracker)
+* [GraphDataAggregator](https://github.com/jfuruness/bgpy_pkg/wiki/GraphDataAggregator)
 * [Simulation](https://github.com/jfuruness/bgpy_pkg/wiki/Simulation)
 * [Simulation Framework](https://github.com/jfuruness/bgpy/wiki/Simulation-Framework)
 * [Scenario Code Example](https://github.com/jfuruness/bgpy/wiki/Scenario-Code-Example)
