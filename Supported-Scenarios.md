@@ -8,6 +8,10 @@
 
 > This scenario has no attackers, and simply announces a valid prefix covered by a ROA
 
+##### VictimsPrefix
+
+> In this scenario the victim announces a prefix, and the attacker announces nothing, winning only the traffic that passively flows through the attacker
+
 ##### AccidentalRouteLeak
 
 > This scenario requires two rounds of propagation. During the first round of propagation, the victim announces their prefix. Then the attacker gets the announcement. The graph is cleared. The victim announces their announcement, and the attacker leaks the announcement that they received from the previous round.
@@ -32,13 +36,17 @@
 
 > Victim announces prefix covered by a ROA. Attacker announces a subprefix that is invalid by ROA
 
-##### ForgedOriginExportAllHijack
+##### ForgedOriginPrefixHijack
 
-> Attacker announces an origin hijack that is valid by ROA for a prefix that is covered by a ROA. Victim announces a valid by ROA prefix. To do this attack, you'll need to set the preprocess_anns_func in the ScenarioConfig to origin_hijack.
+> Attacker announces an origin hijack that is valid by ROA for a prefix that is covered by a ROA. Victim announces a valid by ROA prefix.
 
-##### ShortestPathExportAllHijack
+##### ShortestPathPrefixHijack
 
-> Attacker finds the shortest valid path that can be announced to bypass various pathsec protections such as ASPA and BGP-iSec. Victim announces a prefix covered by a ROA. To do this attack, you'll need to set the preprocess_anns_func in the ScenarioConfig to shortest_path_export_all.
+> Attacker finds the shortest valid path that can be announced to bypass various pathsec protections such as ASPA and BGP-iSec. Victim announces a prefix covered by a ROA.
+
+##### FirstASNStrippingHijack
+
+> Extension of the ShortestPathPrefixHijack, but the attacker removes the first ASN from the AS-Path
 
 ##### SuperprefixPrefixHijack
 
