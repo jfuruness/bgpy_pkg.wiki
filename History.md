@@ -2,6 +2,87 @@
 
 # Stable releases
 
+* 9.0.0
+  * This is a backwards compatability breaking change.
+    * WE WILL CONTINUE TO SUPPORT V8 and it's subsequent releases. If you've already started a paper with v8, it's probably easier to just stick with V8.
+    * If you want to upgrade to V9, you're more than welcome to contact me and I can offer considerable help, because there were a lot of backwards compatibility breaking changes in this release (jfuruness@gmail.com)
+    * Most of the simulation framework was rewritten, as well as some parts of the simulation engine and system test suite.
+  * Unfortunately we discovered a bug in the roa_checker repo that required fixing. Doing so required a total rewrite of that repo and the roa_collector repo, and thus required a total rewrite of everything having to do with the ROA logic within BGPy. (NOTE: V8 does not have this bug, but to avoid the bug you can not use a max length in a ROA greater than a prefix length. You can still work around this though by simply using multiple ROAs for each length you want to cover, which is why staying on V8 is totally fine.
+    * If you didn't write your own attacks, or don't modify the ROAs, then this change likely doesn't affect you
+    * ROAChecker interface was dramatically changed
+    * scenario._get_roa_infos -> scenario._get_roas
+    * scenario.roa_infos -> scenario.roas
+    * scenario._get_roa_checker modified
+    * scenario._get_roa_origin modified
+    * scenario._get_roa_valid_length modified
+    * ROAInfo removed from simulation_framework.scenarios.roa_info, we now use the ROA from roa_checker
+  * Changed conftest.py for easier copy pasting
+  * ASGraphAnalyzer class was changed so that _get_most_specific_ann runs now off of an ordered prefix list, which you can pass in the __init__ func. Assuming you didn’t change the private methods this change should be backwards compatible, and now allows users to traceback for any arbitrary prefix
+  * Refactored the GraphFactory significantly, added a lot of features here.
+    * You can now pass in label, color, marker, and line style info for each label
+    * You can now average a line together if it's irrespective of the X axis (for example, ROV does nothing against a superprefix hijack on a non routed prefix, so you could average that line together)
+    * It's now possible to add a hardcoded line to your graph. This can be useful if you want to insert results from another paper onto your graphs to compare against
+    * Lines in the legend are now ordered based on the mean y value
+    * There is a legend hook for easy customizability
+    * There is a "strongest attack" parameter that allows you to take the highest of two lines and combine them for the strongest attack between the two
+  * Removed DependentSimulation. This was for internal use only, the file noted as such, and was never included in any tutorials or documentation. The purpose was to use the same attacker and victim pairs across all trials, but it was done so in a very janky way. The reason was so that lines that are irrespective of the percent adoption can remain flat, but now we can simply use the GraphFactory functionality to average these lines in a clean manner.
+  * Finally, finally added a dang progress bar and removed those annoying print statements. Removed Simulation._print_progress, Modified the _run_chunk, _get_mp_results for this, and added _get_completed_and_tasks, and _update_tqdm_progress for this
+  * Total refactor of the MetricTracker class. It was incredibly obtuse, and now has been removed completely in place of GraphDataAggregator. I've received pretty much universal negative feedback around the prior implementation, at the time it was just something we had to add so that we could get this out there. I think this version is much better and way more intuitive.
+    * This refactor also includes all classes within the metric_tracker folder, such as MetricKey, Metric, DataKey, etc. Everything is wayyy more modular and intuitive now.
+  * It was a required feature for several works for being able to keep attacker victim pairs the same across percent adoptions. This has now been added, but unfortunately this has caused major rewrites of most parts of the Simulator, including the Scenario class, Simulator class, and ScenarioConfig classes. All of the custom scenario classes have also had refactors as well. We additionally now multiprocess only across trials, rather than both across trials and percent adoptions, so that this can occur
+    * Removed parse_cpus as an argument to _get_mp_results since it was unused
+  * All these changes required updates in pretty much all the utils classes that ran the system test suite, such as the EngineRunner and it's subclasses. These were considerably modified.
+    * Almost all of the engine tests configs were modified as well
+  * preprocess_anns_funcs was an undocumented feature that never worked properly. This has been entirely removed and all these classes have been moved out into their own attacks.
+  * non_default_asn_cls_dict was completely removed. That feature was so messed up. We would try to pass it from scenario to scenario and try to heuristically extract the adopting_asns. Why not instead just pass the adopting_asns? Ridiculous, idk what I was thinking. Now we just pass the adopting ASNs. I also think that method is faster anyways, especially since it no longer uses frozendict, which was at least 2x as slow under pypy
+  * The SimulationEngine class was also modified to work with a Scenario class and all the other changes
+  * prev_scenario was also used in a lot of places, but this was also a terrible practice. The previous scenario from what? The last trial? The same trial but the last percent adoption? The same trial and percent adoption but the last scenario config? It was totally unclear. 've removed it for the much more clear parameters of attacker_asns, victim_asns, and adopting_asns, which are set in the Simulation class.
+  * The deprecated Pathend was removed, please use Path-End now
+  * All old policy classes that ended in "Policy" such as ASPAPolicy were removed. These were pointing towards the original policy (ASPA) anyways so no need to keep them, they've been deprecated for a while now.
+  * The Announcement class was modified.
+    * Previously there was a traceback_end parameter. This has been removed since it is redundant to next_hop_asn. It was listed as deprecated for a while now. This was also moved out of all other parts of BGPy
+    * Previously the announcement.copy would also under the hood modify the seed ASN and the traceback_end. This is just bad behavior, a user would not expect a .copy function to be modifying variables unexpectedly. Instead, seed_asn is now set in the copy_and_process functions in BGP, and there's an assert to check that it's been correctly used. Copy function now does as you'd expect - copies the announcement.
+  * Arguments to the ASGraph changed as well. 
+    * There new options include:
+      * store_customer_cone_size (stores customer cone size and as rank in the AS object)
+      * store_customer_asns (stores all customer ASNs in the AS object)
+      * store_provider_cone_size (stores provider cone size in the AS object)
+      * store_provider_asns (stores all provider ASNs in the AS object)
+    * It's important to note that storing the provider_cone_asns doubles the RAM, and with multiprocessing, you may run out depending on your machine, so plan the number of cores accordingly.
+    * Additionally, if you store the customer cone asns, the RAM balloons extremely fast. Plan accordingly.
+      * To combat this we now print the expected RAM usage and available RAM, and raise a warning if the two are less than 10% apart
+  * I've added an argument to be able to modify the DPI for the diagrams, which can be useful when reusing them for papers. To increase the DPI when running tests just use --dpi=300 or something
+    * (NOTE: this will make tests run slower)
+    * This is also now a parameter in the Diagram class and in the EngineRunner class and EngineTester class
+  * This should be about 10% faster than the previous version
+  * BGPSec now adopts from ROV because no one would deploy bgpsec without first ROV
+  * Changed all the announcement containers to public variables in the BGP and BGPFull classes. _local_rib -> local_rib, _recv_q -> recv_q. I've kept the old attributes as deprecated properties
+  * Changed the default locations of the CAIDACollector to not use tmp which is insecure, and to make them cross platform
+  * significant refactoring around linters, especially with ruff
+  * Significant refactoring around typing with mypy
+  * Added logging (removed all print statements)
+  * Added a lot of linters and obsoleted black in exchange for ruff format
+  * from bgpy.enums -> from bgpy.shared.enums (although the latter will work for now as this is backwards compatible)
+  * New policies:
+    * EdgeFilter
+    * ROVEdgeFilter
+    * EnforceFirstAS
+    * ROVEnforceFirstAS
+    * BGP-iSec
+      * Transitive
+      * Transitive + OTC
+      * ProviderConeID
+      * Transitive + ProviderConeID
+      * Transitive + OTC + ProviderConeID
+    * ASPAwN
+  * Added new hijack classes for
+    * ShortestPathPrefixHijack
+    * ForgedOriginPrefixHijack
+    * FirstASNStrippingHijack
+  * Added new attacker classes to work against ASPA in the ShortestPathPrefixASPAAttacker policy
+    * This sends forged-origins to customers
+  * Significantly extended the Grapher. Tutorial coming soon.
+  * Like I said, there were a lot of changes, so many I lost track, if I've missed something notable or you'd like help with anything please just let me know at jfuruness@gmail.com!
 * 8.1.1 pyproject.toml email update in the Authors list. Thanks Joel Braun for his contributions!
 * 8.1.0
   * The ASPA RFC was updated to version 18. Joel Braun, a new BGPy author, has pointed this out and made a great PR for this, thanks :)
@@ -249,86 +330,3 @@
 # In Development (DO NOT USE)
 
 NOTE: these are NOT stable branches, most of the time they won't run at all. Do NOT use them please :)
-
-
-* 9.0.0
-  * This is a backwards compatability breaking change.
-    * WE WILL CONTINUE TO SUPPORT V8 and it's subsequent releases. If you've already started a paper with v8, it's probably easier to just stick with V8.
-    * If you want to upgrade to V9, you're more than welcome to contact me and I can offer considerable help, because there were a lot of backwards compatibility breaking changes in this release (jfuruness@gmail.com)
-    * Most of the simulation framework was rewritten, as well as some parts of the simulation engine and system test suite.
-  * Unfortunately we discovered a bug in the roa_checker repo that required fixing. Doing so required a total rewrite of that repo and the roa_collector repo, and thus required a total rewrite of everything having to do with the ROA logic within BGPy. (NOTE: V8 does not have this bug, but to avoid the bug you can not use a max length in a ROA greater than a prefix length. You can still work around this though by simply using multiple ROAs for each length you want to cover, which is why staying on V8 is totally fine.
-    * If you didn't write your own attacks, or don't modify the ROAs, then this change likely doesn't affect you
-    * ROAChecker interface was dramatically changed
-    * scenario._get_roa_infos -> scenario._get_roas
-    * scenario.roa_infos -> scenario.roas
-    * scenario._get_roa_checker modified
-    * scenario._get_roa_origin modified
-    * scenario._get_roa_valid_length modified
-    * ROAInfo removed from simulation_framework.scenarios.roa_info, we now use the ROA from roa_checker
-  * Changed conftest.py for easier copy pasting
-  * ASGraphAnalyzer class was changed so that _get_most_specific_ann runs now off of an ordered prefix list, which you can pass in the __init__ func. Assuming you didn’t change the private methods this change should be backwards compatible, and now allows users to traceback for any arbitrary prefix
-  * Refactored the GraphFactory significantly, added a lot of features here.
-    * You can now pass in label, color, marker, and line style info for each label
-    * You can now average a line together if it's irrespective of the X axis (for example, ROV does nothing against a superprefix hijack on a non routed prefix, so you could average that line together)
-    * It's now possible to add a hardcoded line to your graph. This can be useful if you want to insert results from another paper onto your graphs to compare against
-    * Lines in the legend are now ordered based on the mean y value
-    * There is a legend hook for easy customizability
-    * There is a "strongest attack" parameter that allows you to take the highest of two lines and combine them for the strongest attack between the two
-  * Removed DependentSimulation. This was for internal use only, the file noted as such, and was never included in any tutorials or documentation. The purpose was to use the same attacker and victim pairs across all trials, but it was done so in a very janky way. The reason was so that lines that are irrespective of the percent adoption can remain flat, but now we can simply use the GraphFactory functionality to average these lines in a clean manner.
-  * Finally, finally added a dang progress bar and removed those annoying print statements. Removed Simulation._print_progress, Modified the _run_chunk, _get_mp_results for this, and added _get_completed_and_tasks, and _update_tqdm_progress for this
-  * Total refactor of the MetricTracker class. It was incredibly obtuse, and now has been removed completely in place of GraphDataAggregator. I've received pretty much universal negative feedback around the prior implementation, at the time it was just something we had to add so that we could get this out there. I think this version is much better and way more intuitive.
-    * This refactor also includes all classes within the metric_tracker folder, such as MetricKey, Metric, DataKey, etc. Everything is wayyy more modular and intuitive now.
-  * It was a required feature for several works for being able to keep attacker victim pairs the same across percent adoptions. This has now been added, but unfortunately this has caused major rewrites of most parts of the Simulator, including the Scenario class, Simulator class, and ScenarioConfig classes. All of the custom scenario classes have also had refactors as well. We additionally now multiprocess only across trials, rather than both across trials and percent adoptions, so that this can occur
-    * Removed parse_cpus as an argument to _get_mp_results since it was unused
-  * All these changes required updates in pretty much all the utils classes that ran the system test suite, such as the EngineRunner and it's subclasses. These were considerably modified.
-    * Almost all of the engine tests configs were modified as well
-  * preprocess_anns_funcs was an undocumented feature that never worked properly. This has been entirely removed and all these classes have been moved out into their own attacks.
-  * non_default_asn_cls_dict was completely removed. That feature was so messed up. We would try to pass it from scenario to scenario and try to heuristically extract the adopting_asns. Why not instead just pass the adopting_asns? Ridiculous, idk what I was thinking. Now we just pass the adopting ASNs. I also think that method is faster anyways, especially since it no longer uses frozendict, which was at least 2x as slow under pypy
-  * The SimulationEngine class was also modified to work with a Scenario class and all the other changes
-  * prev_scenario was also used in a lot of places, but this was also a terrible practice. The previous scenario from what? The last trial? The same trial but the last percent adoption? The same trial and percent adoption but the last scenario config? It was totally unclear. 've removed it for the much more clear parameters of attacker_asns, victim_asns, and adopting_asns, which are set in the Simulation class.
-  * The deprecated Pathend was removed, please use Path-End now
-  * All old policy classes that ended in "Policy" such as ASPAPolicy were removed. These were pointing towards the original policy (ASPA) anyways so no need to keep them, they've been deprecated for a while now.
-  * The Announcement class was modified.
-    * Previously there was a traceback_end parameter. This has been removed since it is redundant to next_hop_asn. It was listed as deprecated for a while now. This was also moved out of all other parts of BGPy
-    * Previously the announcement.copy would also under the hood modify the seed ASN and the traceback_end. This is just bad behavior, a user would not expect a .copy function to be modifying variables unexpectedly. Instead, seed_asn is now set in the copy_and_process functions in BGP, and there's an assert to check that it's been correctly used. Copy function now does as you'd expect - copies the announcement.
-  * Arguments to the ASGraph changed as well. 
-    * There new options include:
-      * store_customer_cone_size (stores customer cone size and as rank in the AS object)
-      * store_customer_asns (stores all customer ASNs in the AS object)
-      * store_provider_cone_size (stores provider cone size in the AS object)
-      * store_provider_asns (stores all provider ASNs in the AS object)
-    * It's important to note that storing the provider_cone_asns doubles the RAM, and with multiprocessing, you may run out depending on your machine, so plan the number of cores accordingly.
-    * Additionally, if you store the customer cone asns, the RAM balloons extremely fast. Plan accordingly.
-      * To combat this we now print the expected RAM usage and available RAM, and raise a warning if the two are less than 10% apart
-  * I've added an argument to be able to modify the DPI for the diagrams, which can be useful when reusing them for papers. To increase the DPI when running tests just use --dpi=300 or something
-    * (NOTE: this will make tests run slower)
-    * This is also now a parameter in the Diagram class and in the EngineRunner class and EngineTester class
-  * This should be about 10% faster than the previous version
-  * BGPSec now adopts from ROV because no one would deploy bgpsec without first ROV
-  * Changed all the announcement containers to public variables in the BGP and BGPFull classes. _local_rib -> local_rib, _recv_q -> recv_q. I've kept the old attributes as deprecated properties
-  * Changed the default locations of the CAIDACollector to not use tmp which is insecure, and to make them cross platform
-  * significant refactoring around linters, especially with ruff
-  * Significant refactoring around typing with mypy
-  * Added logging (removed all print statements)
-  * Added a lot of linters and obsoleted black in exchange for ruff format
-  * from bgpy.enums -> from bgpy.shared.enums (although the latter will work for now as this is backwards compatible)
-  * New policies:
-    * EdgeFilter
-    * ROVEdgeFilter
-    * EnforceFirstAS
-    * ROVEnforceFirstAS
-    * BGP-iSec
-      * Transitive
-      * Transitive + OTC
-      * ProviderConeID
-      * Transitive + ProviderConeID
-      * Transitive + OTC + ProviderConeID
-    * ASPAwN
-  * Added new hijack classes for
-    * ShortestPathPrefixHijack
-    * ForgedOriginPrefixHijack
-    * FirstASNStrippingHijack
-  * Added new attacker classes to work against ASPA in the ShortestPathPrefixASPAAttacker policy
-    * This sends forged-origins to customers
-  * Significantly extended the Grapher. Tutorial coming soon.
-  * Like I said, there were a lot of changes, so many I lost track, if I've missed something notable or you'd like help with anything please just let me know at jfuruness@gmail.com!
