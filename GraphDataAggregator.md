@@ -8,6 +8,6 @@ GraphDataAggregator, located [here](https://github.com/jfuruness/bgpy_pkg/blob/m
 
 It's not possible to be able to determine in advance all the types of metrics that users will want to have for their graphs, so this class can be swapped out in the Simulation class as a parameter. If you want to track new metrics, it's likely going to be easier to just write your own data aggregator from scratch than extend this.
 
-In general, this and the GraphFactory are the least extendable parts of BGPy. I highly, highly recommend just sticking with the defaults, and if you're working with a paper, changing the way the paper is written to conform to this.  It will make your life a lot easier. If you really want separate metrics, you can reach out at jfuruness@gmail.com, but since this really isn't supported (you should just rewrite it from scratch or use the defaults) I'm not sure I'll be of much help in this particular area.
+In general, this and the GraphFactory are the least extendable parts of BGPy. I highly, highly recommend just sticking with the defaults, and if you're working with a paper, changing the way the paper is written to conform to this.  It will make your life a lot easier. If you really want separate metrics, you can reach out at jfuruness@gmail.com, but since this really isn't supported (you should just rewrite it from scratch or use the defaults) I'm not sure I'll be of much help in this particular area. Can't hurt to ask though!
 
 [Next: Simulation](https://github.com/jfuruness/bgpy/wiki/Simulation) 
