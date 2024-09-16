@@ -16,6 +16,6 @@ The final thing that can be modified is the Announcement class itself. Currently
 
 You can see an example of this [here](https://github.com/jfuruness/bgpy_pkg/tree/master/scripts/tutorial/examples/speedup). Just by using a smaller announcement class, we have a 1.5x faster simulation runtime.
 
-We've also implemented BGPy in C++ with Python bindings as well, but that work is still in progress. For normal simulations it only resulted in about a 5X speedup, so unfortunately it's not the catch-all we were hoping for.
+We've also implemented BGPy in C++ with Python bindings as well, but since it only resulted in a 2-3x speed gain (it was a bit lossy going from python to C++ and back), we opted to leave it out since it drastically increased the complexity of the simulator.
 
 [ScenarioConfig examples](https://github.com/jfuruness/bgpy_pkg/wiki/ScenarioConfig-Examples-1)
