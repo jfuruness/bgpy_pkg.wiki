@@ -21,8 +21,6 @@ Thank you for taking this tutorial! This documentation is fairly new, and we wil
 * More unit tests
 * It would appear that there is a lot of function overhead being incurred by the recv_q. Remove this wherever possible - it's not needed to run.
 * Change the route leaks to cut relationships in round 0 that aren't relevant to the attacker
-* Make the ann_preprocessing_funcs more resilient
-* Progress bar when running a simulation
 * Allowing the setting of a default AS Class per AS instead of BGP (for routing policies that by default do down only attributes, etc)
 * Attempt speedups using matrix multiplication, cuda
 * etc
