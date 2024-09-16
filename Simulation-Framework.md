@@ -78,4 +78,20 @@ for trial in trials:
 
 Above is Psuedocode, see the actual implementation in the _run_chunk method [here](https://github.com/jfuruness/bgpy_pkg/tree/master/bgpy/simulation_framework/simulation.py)
 
+As far as the order of how every attribute is determined:
+
+* How the policy is determined for each AS:
+  * First default_adopters use AdoptPolicyCls.
+    * These include typically only the victim unless otherwise set
+  * hardcoded_asn_cls_dict
+    * asns in this dictionary use whatever policy is specified (located in the ScenarioConfig)
+  * adopting_asns
+    * Uses the AdoptPolicyCls. This is the same for all scenario configs within the same trial
+* How the attacker_asns (and victim ASNs) are determined:
+  * First use override_attacker_asns
+    * Typically only set during testing, in the ScenarioConfig
+  * Use trial_attacker_asns if set
+    * This is to reuse the same attackers from the last scenario_config or percent adoption
+  * Randomly select attackers from self.scenario_config.attacker_subcategory_attr
+
 [Next: Scenario Code Example](https://github.com/jfuruness/bgpy/wiki/Scenario-Code-Example) 
