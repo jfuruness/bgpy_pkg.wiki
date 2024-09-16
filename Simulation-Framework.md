@@ -31,23 +31,51 @@ Of course this is just a high level overview. You can see an example of the pseu
 
 ```python
 engine = SimulationEngine()
-metric_tracker = MetricTracker()
-for percent_adopt in percent_adoptions:
-    for trial in range(num_trials):
-        for scenario in scenarios:
-            # Select attacker(s) and victim(s), kept consistent across scenarios
-            scenario.select_attacker_and_victim(engine)
-            # Select Adopting ASes, kept consistent across scenarios
-            # Also sets Adopting ASes, which varies from scenario to scenario
-            scenario.set_adopting_ases(engine)
-            # Seeds the attacker(s) and victim(s) announcement in the engine
-            scenario.seed_attacker_victim_announcements(engine)
+graph_data_aggregator = GraphDataAggregator()
+for trial in trials:
+    # Use the same attacker victim pairs across all percent adoptions
+    trial_attacker_asns = None
+    trial_victim_asns = None
+    for percent_adopt in percent_adoptinos
+        # Use the same adopting ASNs across all scenario configs
+        adopting_asns = None
+        for scenario_config in scenario_configs:
+            scenario = scenario_config.ScenarioCls(
+                scenario_config=scenario_config,
+                percent_adoptions=percent_adopt,
+                engine=engine,
+                attacker_asns=trial_attacker_asns,
+                victim_asns=trial_victim_asns,
+                adopting_asns=adopting_asns,
+            )
+            # Within the Scenario's init func:
+            scenario._get_attacker_asns(trial_attacker_asns)
+            scenario._get_victim_asns(trial_victim_asns)
+            scenario.get_adopting_asns(adopting_asns)
+
+            # In the Scenario Subclass (such as SubprefixHijack)
+            # Gets announcements and adds ROA information to them
+            scenario._get_announcements()
+            scenario._get_roas()
+            scenario._add_roa_info_to_anns()
+
+            # Seeds the attacker(s) and victim(s) announcement in the engine,
+            # As well as the routing policies at each AS
+            scenario.setup_engine(engine)
             # Propagates announcements throughout the AS topology
             engine.run()
             # Records metrics for graphing later
-            metric_tracker.analyze(engine)
+            graph_data_aggregator.analyze(engine)
             # Remove announcements from the graph
             engine.clear()
+
+            # save the data for the next go around the loop
+            trial_attacker_asns = scenario.attacker_asns
+            trial_victim_asns = scenario.victim_asns
+            adopting_asns = scenario.adopting_asns
+
 ```
+
+Above is Psuedocode, see the actual implementation in the _run_chunk method [here](https://github.com/jfuruness/bgpy_pkg/tree/master/bgpy/simulation_framework/simulation.py)
 
 [Next: Scenario Code Example](https://github.com/jfuruness/bgpy/wiki/Scenario-Code-Example) 
