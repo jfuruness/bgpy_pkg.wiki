@@ -225,5 +225,11 @@ NOTE: To be updated after publication, this is from a preprint and is unofficial
 This work cited BGPy, although they didn't end up using it, since BGPy wasn't around when the work had been started, noting that it would potentially be useful for future works. It was recently accepted, but the paper is not yet out.
 
 ```bash
-Rodday, N., Dreo, G., 2024, May. Exploring the Benefit of Path Plausibility Algorithms in BGP. In Network Operations and Management Symposium (NOMS). IEEE. Accepted for publication.
-```
+@inproceedings{inproceedings,
+author = {Rodday, Nils and Rodosek, Gabi and Pras, Aiko and Deij, Roland},
+year = {2024},
+month = {05},
+pages = {1-10},
+title = {Exploring the Benefit of Path Plausibility Algorithms in BGP},
+doi = {10.1109/NOMS59830.2024.10575088}
+}```
