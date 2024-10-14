@@ -18,6 +18,7 @@ BGPy supports a plethora of routing policies. We currently support:
 * PeerROV
 * BGPSec
 * ASPA
+* ASRA
 * Path-End
 * OnlyToCustomers
 * EdgeFilter
@@ -28,7 +29,6 @@ BGPy supports a plethora of routing policies. We currently support:
   * Transitive + OnlyToCustomers
   * BGPiSec (full version, with Transitive + OnlyToCustomers + ProviderConeID
 * EnforceFirstAS
-* ASPAwN
 * ROV++ (Several variants)
   * ROV++V1 Lite
   * ROV++V2 Lite
