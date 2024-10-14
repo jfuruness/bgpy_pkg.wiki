@@ -2,6 +2,8 @@
 
 # Stable releases
 
+* 10.1.1 Fixed bug where simulations weren't tracking properly when running multiple percent adoptions. Also fixed BGPSec -> BGPsec typo (may require running tests with --overwrite in rare cases)
+* 10.1.0 Added the ability to remove lines from graphing and fixed a bug that included the scripts folder upon install
 * 10.0.0
   * For probably everyone this won't result in any backwards compatibility breaking changes, we just changed the ASPAwN policy to be ASRA instead. Considering that both ASPAwN and ASRA are as of yet unpublished, I doubt anyone was using them in the few months prior to this new release. Chances are, none of these changes will affect anyone.
   * Modified ASPAwN to be ASRA instead
