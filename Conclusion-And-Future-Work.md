@@ -8,7 +8,7 @@ This concludes our tutorial. Don't forget, after installing BGPy, you can now ru
 
 Below is some future work if you'd like to contribute, and some citations/use cases if you're interested.
 
-Thank you for taking this tutorial! This documentation is fairly new, and we will continue to add to it. We'll also continue to iterate on BGPy, we just released a new version prior to CSET2024. All this to say that any feedback is more than appreciated :) And any questions you may have, you can feel free to reach out directly to me at jfuruness@gmail.com, or other members of the team (below). Additionally, if you reach out with your specific use case, we can try to add documentation around whatever features you may need and potentially help walk you through how to get started, and we would just love to hear about how others are using BGPy!
+Thank you for taking this tutorial! This documentation is fairly new, and we will continue to add to it. We'll also continue to iterate on BGPy. All this to say that any feedback is more than appreciated :) And any questions you may have, you can feel free to reach out directly to me at jfuruness@gmail.com, or other members of the team (below). Additionally, if you reach out with your specific use case, we can try to add documentation around whatever features you may need and potentially help walk you through how to get started, and we would just love to hear about how others are using BGPy!
 
 * Justin Furuness: jfuruness@gmail.com
 * Cameron Morris: cameron.morris@uconn.edu
