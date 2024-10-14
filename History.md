@@ -2,6 +2,17 @@
 
 # Stable releases
 
+* 10.0.0
+  * For probably everyone this won't result in any backwards compatibility breaking changes, we just changed the ASPAwN policy to be ASRA instead. Considering that both ASPAwN and ASRA are as of yet unpublished, I doubt anyone was using them in the few months prior to this new release. Chances are, none of these changes will affect anyone.
+  * Modified ASPAwN to be ASRA instead
+  * Improved equality and hashing in the ASGraph, ASGraphInfo, Link, PeerLink, and CustomerProviderLink.
+  * Removed link_sets property of as_graph_info and replaced with links
+  * Added unlinked_asns to ASGraphInfo so that you could have an ASGraph where some ASNs aren't linked anywhere
+  * Made the Scenario class not be an abstract class, but instead return default no announcements
+  * Added ROA information to override_announcements when passed into the Scenario
+  * Added requires_provider_cones argument to the EngineRunConfig for policies that require the provider cones to be set
+  * Set a default argument for the base_dir in the EngineRunner (and because of this changed this to a kwarg and changed the order of args)
+  * Refactored EngineRunner, splitting methods into smaller ones and adding provider_cone functionality
 * 9.0.0
   * This is a backwards compatability breaking change.
     * WE WILL CONTINUE TO SUPPORT V8 and it's subsequent releases. If you've already started a paper with v8, it's probably easier to just stick with V8.
