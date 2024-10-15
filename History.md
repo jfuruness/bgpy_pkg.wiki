@@ -2,6 +2,7 @@
 
 # Stable releases
 
+* 10.2.0 Added ability to not plot legend by passing add_legend=False to the GraphFactory
 * 10.1.2 Fixed internal test failure
 * 10.1.1 Fixed bug where simulations weren't tracking properly when running multiple percent adoptions. Also fixed BGPSec -> BGPsec typo (may require running tests with --overwrite in rare cases)
 * 10.1.0 Added the ability to remove lines from graphing and fixed a bug that included the scripts folder upon install
