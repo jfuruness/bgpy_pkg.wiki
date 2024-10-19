@@ -52,10 +52,6 @@ There are several attributes of the announcement that are meant to support speci
 
 It may also seem like it would make more sense to simply include these optional attributes as a dictionary, but unfortunately this data structure significantly slows down simulation propagation
 
-* roa_valid_length and roa_origin
-
-> These two attributes are for ROAs. These were explained in the Background section of this tutorial so I won't re-explain them here. Normally ROA validity (both by length and by origin) are determined by something like [routinator](https://nlnetlabs.nl/projects/rpki/routinator/) which can validate a prefix for an announcement based on ROAs. However, doing this at each AS would be slow, and for our simulations, is not necessary. We can simply determine this attribute once per announcement, upon the announcement's initialization, since it will never change. In theory you could just implement something that would validate ROAs once, but again, that's overly complex for no reason. We can simply set the attribute upon announcement initialization.
-
 * bgpsec_as_path, bgpsec_next_asn
 
 > These are two attributes used by the bgpsec policy. The bgpsec_as_path represents the valid, signed AS path. the bgpsec_next_asn is the next asn attribute that gets set by the bgpsec AS. Paradoxically named, the bgpsec_next_asn is the ASN that the announcement is being sent to, which is the opposite direction of next_hop_asn attribute or next_hop of normal BGP announcements
