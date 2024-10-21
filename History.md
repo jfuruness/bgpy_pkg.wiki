@@ -2,6 +2,7 @@
 
 # Stable releases
 
+* 11.1.0 Added hardcoded_base_asn_cls_dict to the scenario_config. This can be used so that by default, an AS will use a specific policy instead of the BasePolicyCls. For example, this can be useful if by default you want to have ASes adopting ROV. 
 * 11.0.0
   * Apologies for the major release so quickly. This one does break a considerable amount of backwards compatability. Previously we stored ROA information within the announcements, storing the origin and valid_length attributes. This is a problem however if there are many ROAs per announcement. Initially this was not an issue, as having multiple ROAs per announcement was redundant, but for more realistic simulations, for the website, etc, this had to be changed. Unfortunately, storing more than one ROA per announcement is not possible, so I've made an RPKI-like structure in the Policy class called roa_checker (as a class attribute) with some helper functions attached such as self.ann_is_valid_by_roa etc, and have removed them from the announcement class. No discernible change in speed as far as I can tell. This also removed a good portion of code around the ROAs in the Scenario class, as well as from the announcement class. The announcement footprint is now smaller as well, and things are closer to how they are in the real world. 
 * 10.2.0 Added ability to not plot legend by passing add_legend=False to the GraphFactory
