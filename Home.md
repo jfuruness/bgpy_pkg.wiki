@@ -9,7 +9,7 @@ Informational Badges:
 ![macOS ARM](https://img.shields.io/badge/os-macOS_ARM-lightgrey.svg)
 ![Windows](https://img.shields.io/badge/os-Windows-blue.svg)
 
-Some Linting Badges (Where I could find them):
+Some Linting Badges (Where I could find them): 
 
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/charliermarsh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
