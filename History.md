@@ -2,6 +2,8 @@
 
 # Stable releases
 
+* 11.2.1 Fixed a bug in the ProviderConeID logic, an off by one error that did not check the last ASN (the receiving ASN) in the AS path. This would have affected ProviderConeID and BGP-iSec policies.
+* 11.2.0 Added a utils function to get the current ROV deployment
 * 11.1.1 Fixed a bug in ROV++ where all routed prefixes were being blackholed. If you were simulating with ROV++ this would affect results, and if you had tests using ROV++ you'd need to run pytest with --overwrite.
 * 11.1.0 Added hardcoded_base_asn_cls_dict to the scenario_config. This can be used so that by default, an AS will use a specific policy instead of the BasePolicyCls. For example, this can be useful if by default you want to have ASes adopting ROV. 
 * 11.0.0
