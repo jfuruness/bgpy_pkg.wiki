@@ -2,6 +2,7 @@
 
 # Stable releases
 
+* 11.2.2 Fixed another bug in the ProviderConeID logic, another off by one error. Everything should be all set now though lol
 * 11.2.1 Fixed a bug in the ProviderConeID logic, an off by one error that did not check the last ASN (the receiving ASN) in the AS path. This would have affected ProviderConeID and BGP-iSec policies.
 * 11.2.0 Added a utils function to get the current ROV deployment
 * 11.1.1 Fixed a bug in ROV++ where all routed prefixes were being blackholed. If you were simulating with ROV++ this would affect results, and if you had tests using ROV++ you'd need to run pytest with --overwrite.
