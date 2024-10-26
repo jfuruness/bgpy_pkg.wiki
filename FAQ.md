@@ -1,20 +1,8 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
-#### Q: Why don’t you implement BGP-iSec?
+#### Q: Why is windows now supported?
 
-A: BGP-iSec relies on the provider cones to be essentially stored at each AS. Unfortunately due to RAM constraints this is not possible. We’ve also discovered a potential flaw with BGP-iSec that would prevent it’s deployment, which we are currently studying and hope to publish soon.
-
-#### Q: Why we don’t store either the provider or customer cones of each AS?
-
-A: 
-One concern that we need to have is the RAM with these simulations. Currently each core typically takes up about 1 GB of RAM. Customer cones are far too large to store unfortunately. Provider cones are on average (in 2024) about 173 ASes. While intuitively this would seem to be only 173 * 4 bytes (for an integer) * 80k ASes for the total RAM this would consume, this unfortunately isn’t the total RAM required in Python. Unfortunately, Python takes up 28 bytes, not 4 bytes per integer due to it’s class like nature. Using the 28 bytes number, you get about .38 gigabytes. However, don’t forget that these integers are stored in sets! And each set over allocates the amount of RAM that it needs when the size of the set gets too large. Add on top of that overhead for a dictionary of size 80,000 and all those sets and you get about .72 gigabytes (when doing a recursive sys.getsizeof).
-
-This may seem small, but remember, this is .72 gigabytes for each graph. That means you’ve essentially doubled the size of the AS Graph. If you multiply that number by 12, you’re at around 21 gigabytes of RAM consumed for a simulation. And that’s only for the simplest of simulations, more complicated simulations with more announcements take even more RAM. For a lot of people, 21 gigabytes of RAM + a few gigabytes for the operating system will overflow the RAM in their laptop. So to keep this as something that can be run on a laptop, we can’t add provider cones to each AS.
-
-
-#### Q: Why don't you store customer cones and provider cones as an attribute in the AS class?
-
-A: I tried this. Unfortunately, while timing tests were basically unchanged, the RAM usage literally doubled to around 2GB/core. Too much for most machines and VMs. Just not worth it unfortunately, had to scrap it. Going to have to just calculate them on the fly.
+Well, it sort of is. If you go through the effort of installing matplotlib so that it can work with both windows and pypy you'll be all set. For whatever reason, this just never seemed to work in the CI/CD pipeline, so it's since been removed. I believe this is because matplotlib does not add their wheels for pypy3.10 to pypi (at least, that was the case as of this writing).
 
 #### Q: Why use weak references for the AS relationships instead of using dunder del to simply remove the references upon deletion?
 
