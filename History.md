@@ -2,6 +2,8 @@
 
 # Stable releases
 
+* 11.3.1 Removed windows support from CI/CD
+* 11.3.0 Added PeerlockLite
 * 11.2.2 Fixed another bug in the ProviderConeID logic, another off by one error. Everything should be all set now though lol
 * 11.2.1 Fixed a bug in the ProviderConeID logic, an off by one error that did not check the last ASN (the receiving ASN) in the AS path. This would have affected ProviderConeID and BGP-iSec policies.
 * 11.2.0 Added a utils function to get the current ROV deployment
