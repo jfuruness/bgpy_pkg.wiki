@@ -33,6 +33,7 @@ BGPy supports a plethora of routing policies. We currently support:
   * ROV++V1 Lite
   * ROV++V2 Lite
   * ROV++V2Improved Lite
+* PeerlockLite
 
 You can also find other implementations of policies elsewhere, on old versions of BGPy, such as ROV++ and BGP-iSec (see the citations and use cases for links to the github repos)
 
