@@ -1,8 +1,8 @@
 [Home](https://github.com/jfuruness/bgpy/wiki)
 
-#### Q: Why is windows now supported?
+#### Q: Why is windows not supported?
 
-Well, it sort of is. If you go through the effort of installing matplotlib so that it can work with both windows and pypy you'll be all set. For whatever reason, this just never seemed to work in the CI/CD pipeline, so it's since been removed. I believe this is because matplotlib does not add their wheels for pypy3.10 to pypi (at least, that was the case as of this writing).
+Well, it sort of is supported. If you go through the effort of installing matplotlib so that it can work with both windows and pypy you'll be all set. For whatever reason, this just never seemed to work in the CI/CD pipeline, so it's since been removed. I believe this is because matplotlib does not add their wheels for pypy3.10 to pypi (at least, that was the case as of this writing).
 
 #### Q: Why use weak references for the AS relationships instead of using dunder del to simply remove the references upon deletion?
 
