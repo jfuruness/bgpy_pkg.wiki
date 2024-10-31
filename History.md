@@ -2,6 +2,7 @@
 
 # Stable releases
 
+* 11.3.2 Added a check to the base BGP to drop announcements containing AS 0 in accordance with RFC7607
 * 11.3.1 Removed windows support from CI/CD
 * 11.3.0 Added PeerlockLite
 * 11.2.2 Fixed another bug in the ProviderConeID logic, another off by one error. Everything should be all set now though lol
