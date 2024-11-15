@@ -118,13 +118,13 @@ NOTE: To be updated after publication, this is from a preprint and is unofficial
 
 ```
 
-# Path Manipulation Evaluation:
+# ASPA evaluation:
 
-### Path Manipulation Evaluation Description
+### ASPA Evaluation Description
 
-(in progress)
+Evaluating ASPA, post-ROV defenses, and post-ROV attacks, including the novel first-ASN Stripping Hijack
 
-### Path Manipulation Evaluation Links
+### ASPA Evaluation Links
 
 * Github: https://github.com/jfuruness/aspa_eval/
 * Paper: Accepted to NDSS, preprint available upon request
