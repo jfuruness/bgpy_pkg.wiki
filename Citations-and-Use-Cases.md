@@ -126,14 +126,13 @@ NOTE: To be updated after publication, this is from a preprint and is unofficial
 
 ### Path Manipulation Evaluation Links
 
-* Github: (not yet public)
-* PyPi: (not yet public)
-* Paper: (in progress)
-* Unofficial paper: (in progress)
+* Github: https://github.com/jfuruness/aspa_eval/
+* Paper: Accepted to NDSS, preprint available upon request
+* Unofficial paper: Accepted to NDSS, preprint available upon request
 
-### Path Manipulation Evaluation Citation:
+### Securing BGP ASAP: ASPA and Other Post-ROV Defenses:
 
-(in progress)
+Accepted to NDSS, preprint available upon request
 
 # Advanced Prefix Interception Attacks:
 
