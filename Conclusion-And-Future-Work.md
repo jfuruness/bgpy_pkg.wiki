@@ -31,4 +31,6 @@ If you want to hear more about some citations and/or use cases, please check the
 
 A good framework for papers can be seen here, as used in the paper evaluating ASPA: https://github.com/jfuruness/aspa_eval/
 
+You can find a great example for how to customize the graphs here: https://github.com/jfuruness/aspa_eval/blob/master/scripts/format_graphs.py
+
 As far as some interesting things to note for your own project. Many of these projects use the same simulation_engine, but their own simulation_framework. That's because the engine is the tricky part, the simulation_framework is merely the tool used to seed attacks/defenses, and then after the engine propagates, record metrics afterwards. The seeding of attacks can be done with Scenario classes, which are commonly used across all simulation_frameworks, and then the Simulation class and whatever metrics you want to track are typically custom for each simulation (although if the default set of Hijacked, Connected, Disconnected is good enough for you, then you don't need to write a custom framework).
