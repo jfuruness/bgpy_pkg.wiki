@@ -1,5 +1,6 @@
 Informational Badges:
 
+![PyPI Downloads](https://static.pepy.tech/badge/bgpy-pkg)
 [![PyPI version](https://badge.fury.io/py/bgpy_pkg.svg)](https://badge.fury.io/py/bgpy_pkg)
 ![PyPy](https://img.shields.io/badge/PyPy-7.3.17-blue)
 [![PyPI - Python Version](https://img.shields.io/pypi/pyversions/bgpy_pkg)](https://pypi.org/project/bgpy_pkg/)
