@@ -17,8 +17,11 @@
 
 Welcome to BGPy! One of the worlds leading Python BGP security simulators. You're in good company; this simulator has been used by teams all around the world, including NIST, and has been featured in [several publications](https://github.com/jfuruness/bgpy/wiki/Citations-and-Use-Cases), with many more ongoing.
 
-BGPy from a high level is an extendable BGP simulator that allows for simulations of the entire internet topology. 
+With BGPy, you can simulate the entire internet topology on your laptop. You can program your own security policies & attacks, or just use the topology for analysis. BGPy also comes with a custom test suite that allows for easy testing of security protocols.
 
+If you're looking for an in depth tutorial as to the features, and how to use BGPy, I highly recommend the [tutorial](https://github.com/jfuruness/bgpy/wiki/Tutorial).
+
+If you're just looking to run/visualize attack/defense scenarios without programming, I recommend checking out the front-end for this tool: [BGPSimulator.com](https://www.bgpsimulator.com)
 
 
 
