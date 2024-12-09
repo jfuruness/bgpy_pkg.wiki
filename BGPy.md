@@ -15,6 +15,13 @@
 
 ### If you like the repo, it would be awesome if you could add a star to it! It really helps out the visibility. Also for any questions we'd love to hear from you at jfuruness@gmail.com
 
+Welcome to BGPy! One of the worlds leading Python BGP security simulators. You're in good company; this simulator has been used by teams all around the world, including NIST, and has been featured in [several publications](https://github.com/jfuruness/bgpy/wiki/Citations-and-Use-Cases), with many more ongoing.
+
+BGPy from a high level is an extendable BGP simulator that allows for simulations of the entire internet topology. 
+
+
+
+
 This documentation is meant to serve as an implementation guide for using and extending BGPy. From a high level, BGPy is an extendable BGP simulator that can be used for security simulations for attack and defense. You can see our previous publication of the tool [here](https://drive.google.com/file/d/1GNx_M6jd8KVjzvvCkrG6BhkRhf-F-7IM/view?usp=sharing) for a high level overview (albeit a bit outdated at this point). Additionally, unlike the paper, which takes a top down approach, this documentation takes a bottom up approach, from the as graph, to the simulation engine, to the framework, to the test suite.
 
 If you're using BGPy, you're in good hands! BGPy has powered many works and has been used by many teams around the world. Check out [Citations and Use Cases](https://github.com/jfuruness/bgpy/wiki/Citations-and-Use-Cases) if you're interested.
