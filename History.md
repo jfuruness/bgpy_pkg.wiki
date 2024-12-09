@@ -2,6 +2,8 @@
 
 # Stable releases
 
+* 12.0.2 Added support for python 3.13, updated README
+* 12.0.1 Updated dependencies and ruff settings
 * 12.0.0 Fixed a bug in the way withdrawals propagate, which will affecting anyone using the policies derived from BGPFull
 * 11.3.2 Added a check to the base BGP to drop announcements containing AS 0 in accordance with RFC7607
 * 11.3.1 Removed windows support from CI/CD
