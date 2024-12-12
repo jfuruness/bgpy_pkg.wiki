@@ -2,6 +2,7 @@
 
 # Stable releases
 
+* 12.0.3 Fixed a bug where after a withdrawal an invalid announcement could be chosen (such as anns that had their own ASN on the AS-Path), which sometimes resulted in routing loops when using BGPFull and doing withdrawals. Added a test for this and also updated some error messages for clarity.
 * 12.0.2 Added support for python 3.13, updated README
 * 12.0.1 Updated dependencies and ruff settings
 * 12.0.0 Fixed a bug in the way withdrawals propagate, which will affecting anyone using the policies derived from BGPFull
