@@ -2,6 +2,7 @@
 
 # Stable releases
 
+* 12.2.0 Added ability for BGPFull to ignore any errors when handling invalid routes (such as in the case of an attacker performing withdrawal suppression)
 * 12.1.1 Fixed the issue where non default graph_categories would cause the Simulation to error out at the end. This was due to the graph categories not being added to the __init__ of the new class in __add__ when aggregating the GraphDataAggregators at the end just prior to storing the data in Simulation.
 * 12.1.0 Added the ability to track routing loops
 * 12.0.5 Reduces CPUs to the number of trials if number of trials is less than total CPUs
