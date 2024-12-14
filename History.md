@@ -2,6 +2,8 @@
 
 # Stable releases
 
+* 12.1.1 Fixed the issue where non default graph_categories would cause the Simulation to error out at the end. This was due to the graph categories not being added to the __init__ of the new class in __add__ when aggregating the GraphDataAggregators at the end just prior to storing the data in Simulation.
+* 12.1.0 Added the ability to track routing loops
 * 12.0.5 Reduces CPUs to the number of trials if number of trials is less than total CPUs
 * 12.0.4 Updated Ruff linting rules in pyproject.toml
 * 12.0.3 Fixed a bug where after a withdrawal an invalid announcement could be chosen (such as announcements that had their own ASN on the AS-Path), which sometimes resulted in routing loops when using BGPFull and doing withdrawals. Added a test for this and also updated some error messages for clarity.
