@@ -14,6 +14,8 @@ The base class of the policy defines the core functionality. It must be able to:
 BGPy supports a plethora of routing policies. We currently support:
 
 * BGP
+* BGPIgnoreInvalid (ignores invalid withdrawals, such as during withdrawal suppression attacks)
+* BGPSuppressWithdrawals (Suppresses withdrawals, usually due to misconfigurations
 * ROV
 * PeerROV
 * BGPSec
@@ -34,6 +36,7 @@ BGPy supports a plethora of routing policies. We currently support:
   * ROV++V2 Lite
   * ROV++V2Improved Lite
 * PeerlockLite
+* RoST (Accepted to NDSI 2025)
 
 As far as our requirements for integrating a policy into the BGPy repo, this is typically our philosophy:
 
