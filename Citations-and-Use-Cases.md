@@ -90,6 +90,38 @@ doi = {10.14722/ndss.2024.241035}
 }
 ```
 
+# ASPA evaluation:
+
+### ASPA Evaluation Description
+
+Evaluating ASPA, post-ROV defenses, and post-ROV attacks, including the novel first-ASN Stripping Hijack
+
+### ASPA Evaluation Links
+
+* Github: https://github.com/jfuruness/aspa_eval/
+* Paper: Accepted to NDSS, preprint available upon request
+* Unofficial paper: Accepted to NDSS, preprint available upon request
+
+### Suppressing BGP Zombies with Route Status Transparency:
+
+Accepted to NDSI 2025
+
+# Suppressing BGP Zombies with Route Status Transparency:
+
+### RoST Evaluation Description
+
+In essence, preventing withdrawal suppression attacks/misconfigurations through a trusted repository
+
+### RoST Evaluation Links
+
+* Github: https://github.com/jfuruness/rost_eval/
+* Paper: Accepted to NDSI 2025
+* Unofficial paper: Accepted to NDSI 2025
+
+### Suppressing BGP Zombies with Route Status Transparency:
+
+Accepted to NDSS 2025
+
 # Ain’t How You Deploy: An Analysis of BGP Security Policies Performance Against Various Attack Scenarios with Differing Deployment Strategies:
 
 ### Ain't How You Deploy Description
@@ -117,22 +149,6 @@ NOTE: To be updated after publication, this is from a preprint and is unofficial
 }
 
 ```
-
-# ASPA evaluation:
-
-### ASPA Evaluation Description
-
-Evaluating ASPA, post-ROV defenses, and post-ROV attacks, including the novel first-ASN Stripping Hijack
-
-### ASPA Evaluation Links
-
-* Github: https://github.com/jfuruness/aspa_eval/
-* Paper: Accepted to NDSS, preprint available upon request
-* Unofficial paper: Accepted to NDSS, preprint available upon request
-
-### Securing BGP ASAP: ASPA and Other Post-ROV Defenses:
-
-Accepted to NDSS, preprint available upon request
 
 # Advanced Prefix Interception Attacks:
 
