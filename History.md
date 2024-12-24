@@ -2,6 +2,23 @@
 
 # Stable releases
 
+* 13.0.0
+  * This is a backwards compatability breaking release, however, 99% of groups will be able to just run their tests with --overwrite and be up to speed. If you have any issues at all please just lmk at jfuruness@gmail.com and I'm happy to help you out.
+  * The BGPFull class was __finally__ refactored. When we initially wrote this, we did not have a good understanding of withdrawals or BGP in general, so we made a lot of mistakes here. Those have all been fixed, and the class is now relatively clean.
+  * Several new policies have also been added:
+    * BGPFullIgnoreInvalid: BGP but ignores invalid routes such as the ones that might occur during withdrawal suppression attacks
+    * BGPFullSuppressWithdrawals: BGP but drops all withdrawals (usually due to misconfigurations)
+    * RoST: A new policy that was recently accepted, camera-ready is due in March for NDSI but I've been working with this group so I've gone ahead and added it to BGPy. It's a policy to help defend against withdrawal suppression.
+  * Fixed _prev_sent so that it checked for full equality
+  * Moved validation checks in BGPFull into functions
+  * Deprecated prefix_path_attributes_eq since this was quite a weird function that I’m not sure was even correct in it’s usage and certainly didn’t belong in the announcements class
+  * Deprecated Announcement.bgpsec_valid. This should always have belonged in the BGPSec class, I have moved it there as a staticmethod.
+  * Removed the check for if the seed_ann is None. Anns by default have a recv relationship of origin, so this check was doing nothing
+  * Added err_on_invalid to RIBsIn.remove_entry to ignore withdrawal attacks when desired
+  * Total rewrite of the propagation logic in BGPFull, no clue what was going on here. It should be almost the same as the default BGP, except it should store RIBsOut announcements. This also means the removal of the SendQueue.
+  * Removed the weirdness around the extra parameter in recieve_ann for BGP and BGPFull. To ensure classes that propagate withdrawals are not mixed with classes that do not propagate withdrawals this is checked in the ScenarioConfig
+  * Deprecated prep_withdrawal_for_next_propagation. This function misleadingly seems like it withdraws an announcement, however, it does not do so from the local RIB as it only is withdrawing a seeded announcement. Just use the inline function instead.
+
 * 12.2.0 Added ability for BGPFull to ignore any errors when handling invalid routes (such as in the case of an attacker performing withdrawal suppression)
 * 12.1.1 Fixed the issue where non default graph_categories would cause the Simulation to error out at the end. This was due to the graph categories not being added to the __init__ of the new class in __add__ when aggregating the GraphDataAggregators at the end just prior to storing the data in Simulation.
 * 12.1.0 Added the ability to track routing loops
