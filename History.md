@@ -2,6 +2,7 @@
 
 # Stable releases
 
+* 13.0.1 Fixed a bug where the shortest-path export-all algorithm would not take into account OTC attributes with BGP-iSec, resulting in shorter AS-Paths than should have been preferred.
 * 13.0.0
   * This is a backwards compatability breaking release, however, 99% of groups will be able to just run their tests with --overwrite and be up to speed. If you have any issues at all please just lmk at jfuruness@gmail.com and I'm happy to help you out.
   * The BGPFull class was __finally__ refactored. When we initially wrote this, we did not have a good understanding of withdrawals or BGP in general, so we made a lot of mistakes here. Those have all been fixed, and the class is now relatively clean.
