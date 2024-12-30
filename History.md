@@ -2,7 +2,7 @@
 
 # Stable releases
 
-* 13.0.4 Cameron fixed a bug in ASRA-B (that was introduced in 13.0.2) so now it should be valid
+* 13.0.4 Cameron fixed a bug in ASRA-B (that was introduced in 13.0.2) so now it should be valid, and it's the same as ASPAwN. Not sure how the bug got through, my bad!
 * 13.0.3 Fixed a bug in RoST that did not withdraw announcements from the recv_q
 * 13.0.2 Made ASRA-B more in line with ASRA instead of ASPAwN
 * 13.0.1 Fixed a bug where the shortest-path export-all algorithm would not take into account OTC attributes with BGP-iSec, resulting in shorter AS-Paths than should have been preferred, since these would have been detected at BGP-iSec ASes (due to the OTC attribute)
