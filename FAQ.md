@@ -54,7 +54,7 @@ Rust contains traits instead of classes, which don't do inheritance very well. T
 
 While some aspects like the AS-Graph creation require several unsafe keywords, fortunately, none of the rest is actually not possible to do in the Rust language, they just haven't been done __yet__. I hope the Rust developers will implement some of these things and then BGPy will be much more usable in this language. At present though the consensus seems to be that the developers of the language don't want the language to include these features since they are not explicit enough. I do find it ironic that everything must be so explicit except you can omit "return" and a semicolon to do an implicit return in Rust lol. 
 
-To be clear, it's not that BGPy would be impossible to implement without inheritance, you certainly could. But developers already struggle with the complexity, and imo taking this extra leap of non-intuitiveness would make development significantly harder. I think I'll move back to the C++ version and attempt to revisit this properly soon.
+To be clear, it's not that BGPy would be impossible to implement without inheritance, you certainly could. But developers already struggle with the complexity, and imo taking this extra leap of non-intuitiveness would make development significantly harder. I think I'll move back to the C++ version and attempt to revisit this properly when the time is right.
 
 #### Q: Why was pytest-cov removed from the defaults:
 
