@@ -26,15 +26,6 @@ I attempted a draft of this previously, there's still an old branch that has the
 
 A: I actually attempted this. Unfortunately, it does not play well with pypy, and was 3x slower. There's open issues about it on the PyO3 threads where the maintainer says that PyPy is more optimized and is the gold standard in that regard.
 
-#### Q: What about a Rust version?
-
-While Rust is awesome in terms of performance and memory safety, it's really terrible in terms of classes. It essentially doesn't have them at all. In their place are these things called "traits". Traits are supposed to be like templates for classes, but they have a few issues. The first is that you can't define a constructor method, and then use those attributes in other functions. Because of this, every attribute needs it's own getter and setter. However - every subclass __ also __ needs to __ reimplement __ every getter and setter that was defined in a previous parent "trait". This alone pretty much destroys any extendability that BGPy has, since any new user would need to know all the getters and setters of the original base class in order to use anything at all. The amount of boiler plate also becomes ridiculous pretty quickly.
-
-This isn't due to any inherent issues with the language itself, it's simply because the Rust developers do not like classes and thus intentionally did not include that as a feature of the language. Maybe in some cases object oriented programming doesn't make sense, but for situations like BGPy it is by far the best way for usability by others from my experience. It's not that BGPy would be impossible to implement without inheritance, you certainly could. But it would be non-intuitive and be significantly more difficult to use, and I think it would be a lot slower than the C++ version unless it had a lot of unsafe places.
-
-Rust also has some other oddities with traits. Such as if you have a base trait, and you "subclass" it, when you use the subclassed trait, you must import both the subclassed trait and the base trait. They also don't have default parameters because some Rust developers took a stand that everything must be extremely explicit. But then in other places the policies are reversed, such as how instead of writing return x; you can simply omit the "return" and the semicolon, just write x, and it's an implicit return lol.
-
-After hearing so many great things about Rust and then trying to convert BGPy to it, I'm quite dissapointed. Rust seems to me to be missing some very basic features that almost every other popular language has. But perhaps I am wrong and simply don't understand it well enough.
 
 #### Q: Why don't you output CSVs for each trial and then aggregate all the information later?
 
@@ -57,6 +48,15 @@ We still really need to do a better job of integrating this into BGPy but it's f
 
 A: __slots__ was initially used for a speedup, however this caused problems with extendability because we are swapping out the __class__ attribute for ASes that may have routing policies that require the use of new instance attributes. This is specifically noted as a use case against __slots__ in the documentation. Also, when we ran the testing with pypy to determine the time difference, it was less than 1 second with everything having slots or nothing have slots for 100 trials. In other words, the difference was negligable, so for easier development, __slots__ were removed from everything other than the announcements. Additionally, a lot of the benefit of these is likely negated by using the YamlAble base class, which, afaik, doesn't use slots.
 
+#### Q: What about a Rust version?
+
+While Rust is awesome in terms of performance and memory safety, it's really terrible in terms of classes. It essentially doesn't have them at all. In their place are these things called "traits". Traits are supposed to be like templates for classes, but they have a few issues. The first is that you can't define a constructor method, and then use those attributes in other functions. Because of this, every attribute needs it's own getter and setter. However - every subclass __ also __ needs to __ reimplement __ every getter and setter that was defined in a previous parent "trait". This alone pretty much destroys any extendability that BGPy has, since any new user would need to know all the getters and setters of the original base class in order to use anything at all. The amount of boiler plate also becomes ridiculous pretty quickly.
+
+This isn't due to any inherent issues with the language itself, it's simply because the Rust developers do not like classes and thus intentionally did not include that as a feature of the language. Maybe in some cases object oriented programming doesn't make sense, but for situations like BGPy it is by far the best way for usability by others from my experience. It's not that BGPy would be impossible to implement without inheritance, you certainly could. But it would be non-intuitive and be significantly more difficult to use, and I think it would be a lot slower than the C++ version unless it had a lot of unsafe places.
+
+Rust also has some other oddities with traits. Such as if you have a base trait, and you "subclass" it, when you use the subclassed trait, you must import both the subclassed trait and the base trait. They also don't have default parameters because some Rust developers took a stand that everything must be extremely explicit. But then in other places the policies are reversed, such as how instead of writing return x; you can simply omit the "return" and the semicolon, just write x, and it's an implicit return lol.
+
+After hearing so many great things about Rust and then trying to convert BGPy to it, I'm quite dissapointed. Rust seems to me to be missing some very basic features that almost every other popular language has. But perhaps I am wrong and simply don't understand it well enough.
 
 
 #### Q: Why was pytest-cov removed from the defaults:
