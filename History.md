@@ -2,6 +2,8 @@
 
 # Stable releases
 
+
+* 13.0.5 Updated ASPA, ASRA, ASPAwN, and Path-End to all allow for ASes to not exist in the AS-Path under path poisoning scenarios. Before it would error out if there was an ASN in the AS-Path that did not exist
 * 13.0.4 Cameron fixed a bug in ASRA-B (that was introduced in 13.0.2) so now it should be valid, and it's the same as ASPAwN. Not sure how the bug got through, my bad!
 * 13.0.3 Fixed a bug in RoST that did not withdraw announcements from the recv_q
 * 13.0.2 Made ASRA-B more in line with ASRA instead of ASPAwN
