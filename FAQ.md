@@ -18,7 +18,7 @@ With ROAs, this is a bit of an exception, because we are not actually adding whe
 
 That being said - if you'd like to do this for your specific simulation, go for it! That's the approach some papers have taken, such as BGP-iSec (see sections and use cases). It's an easy way to get results quickly, we just can't support it in BGPy since then it would need to work in all cases, rather than for a specific simulation in a paper.
 
-### Q: Why no C++ bindings?
+#### Q: Why no C++ bindings?
 
 I attempted a draft of this previously, there's still an old branch that has the implementation. If you replace the simulation engine and ASGraphAnalyzer, you get about a 5x improvement overall. I think more would need C++ bindings to get a greater improvement but I haven't had the time to do this properly. I believe I will get back to this, just not sure when.
 
