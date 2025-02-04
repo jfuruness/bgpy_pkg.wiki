@@ -100,6 +100,7 @@ Evaluating ASPA, post-ROV defenses, and post-ROV attacks, including the novel fi
 
 * Github: https://github.com/jfuruness/aspa_eval/
 * Paper: Accepted to NDSS, preprint available upon request
+* ASPA Slides: https://docs.google.com/presentation/d/1ffXu7uHWJkMTjUOI4LQcogn7lAft1Ebv0-BxycvTKyI/edit?usp=sharing
 * Unofficial paper: Accepted to NDSS, preprint available upon request
 
 ### Suppressing BGP Zombies with Route Status Transparency:
