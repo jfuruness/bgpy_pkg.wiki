@@ -11,9 +11,7 @@ BGPy is a BGP Python Simulator used to analyze various attack and defense scenar
 ### BGPy Links
 
 * Github: https://github.com/jfuruness/bgpy_pkg
-* PyPi: https://pypi.org/project/bgpy-pkg/
 * Paper: https://dl.acm.org/doi/fullHtml/10.1145/3607505.3607509
-* Unofficial paper: https://drive.google.com/file/d/1GNx_M6jd8KVjzvvCkrG6BhkRhf-F-7IM/view?usp=sharing
 
 ### BGPy Citation:
 
@@ -46,14 +44,9 @@ ROV++ contains multiple variants that are incremental improvements over ROV
 
 * NOTE: This used a very old version of BGPy. Most of the ROV++ policies have since been moved into BGPy
 * Github: https://github.com/jfuruness/rovpp
-* PyPi: https://pypi.org/project/rovpp/
 * Paper: https://www.ndss-symposium.org/wp-content/uploads/ndss2021_1A-4_24438_paper.pdf
-* Unofficial Paper: https://www.researchgate.net/publication/346777643_ROV_Improved_Deployable_Defense_against_BGP_Hijacking
-* Journal Version: (in progress)
 
 ### ROV++ Citation:
-
-(Journal version in progress)
 
 ```
 @inproceedings{inproceedings,
@@ -99,9 +92,20 @@ Evaluating ASPA, post-ROV defenses, and post-ROV attacks, including the novel fi
 ### ASPA Evaluation Links
 
 * Github: https://github.com/jfuruness/aspa_eval/
-* Paper: Accepted to NDSS, preprint available upon request
-* ASPA Slides: https://docs.google.com/presentation/d/1ffXu7uHWJkMTjUOI4LQcogn7lAft1Ebv0-BxycvTKyI/edit?usp=sharing
-* Unofficial paper: Accepted to NDSS, preprint available upon request
+* Paper: https://www.ndss-symposium.org/ndss-paper/securing-bgp-asap-aspa-and-other-post-rov-defenses/
+
+### ASPA Evaluation Citation:
+
+```
+@inproceedings{inproceedings,
+author = {Furuness, Justin and Morris, Cameron and Wang, Bing and Morillo, Reynaldo and Herzberg, Amir and Kasiliya, Arvind},
+year = {2025},
+month = {01},
+pages = {},
+title = {Securing BGP ASAP: ASPA and other Post-ROV Defenses},
+doi = {10.14722/ndss.2025.240675}
+}
+```
 
 ### Suppressing BGP Zombies with Route Status Transparency:
 
@@ -116,12 +120,24 @@ In essence, preventing withdrawal suppression attacks/misconfigurations through 
 ### RoST Evaluation Links
 
 * Github: https://github.com/jfuruness/rost_eval/
-* Paper: Accepted to NDSI 2025
-* Unofficial paper: Accepted to NDSI 2025
+* Paper: https://www.usenix.org/conference/nsdi25/presentation/anahory
 
-### Suppressing BGP Zombies with Route Status Transparency:
+### Suppressing BGP Zombies with Route Status Transparency Citation
 
-Accepted to NDSS 2025
+```
+@inproceedings {305999,
+author = {Yosef Edery Anahory and Jie Kong and Nicholas Scaglione and Justin Furuness and Hemi Leibowitz and Amir Herzberg and Bing Wang and Yossi Gilad},
+title = {Suppressing {BGP} Zombies with Route Status Transparency},
+booktitle = {22nd USENIX Symposium on Networked Systems Design and Implementation (NSDI 25)},
+year = {2025},
+isbn = {978-1-939133-46-5},
+address = {Philadelphia, PA},
+pages = {1349--1366},
+url = {https://www.usenix.org/conference/nsdi25/presentation/anahory},
+publisher = {USENIX Association},
+month = apr
+}
+```
 
 # Ain’t How You Deploy: An Analysis of BGP Security Policies Performance Against Various Attack Scenarios with Differing Deployment Strategies:
 
@@ -132,23 +148,21 @@ An Analysis of BGP Security Policies Performance Against Various Attack Scenario
 ### Ain't How You Deploy Links
 
 * Github: https://github.com/sethbarrett50/BGPy_Analysis/tree/main
-* Paper: Accepted, but conference has not occurred yet
-* Unofficial paper: Accepted, but conference has not occurred yet
+* Paper: [Accepted, but conference has not occurred yet](https://ieeexplore.ieee.org/document/10758948)
 
 ### Ain't How You Deploy Citation:
 
-NOTE: To be updated after publication, this is from a preprint and is unofficial
-
 ```
-@inproceedings{barrett2024bgp,
-  title={Ain't How You Deploy: An Analysis of BGP Security Policies Performance Against Various Attack Scenarios with Differing Deployment Strategies},
-  author={Barrett, Seth and Idom, Calvin and Zavala Villafuerte, German and Byers, Andrew and Gulmezoglu, Berk},
-  booktitle={Proceedings of the 11th International Symposium on Networks, Computers, and Communications (ISNCC)},
+@INPROCEEDINGS{10758948,
+  author={Barrett, Seth and Idom, Calvin and Villafuerte, German Zavala and Byers, Andrew and Gulmezoglu, Berk},
+  booktitle={2024 International Symposium on Networks, Computers and Communications (ISNCC)}, 
+  title={Ain't How You Deploy: An Analysis of BGP Security Policies Performance Against Various Attack Scenarios with Differing Deployment Strategies1}, 
   year={2024},
-  month={June},
-  note={Accepted for publication}
-}
-
+  volume={},
+  number={},
+  pages={1-8},
+  keywords={Computers;Authorization;Autonomous systems;Current measurement;Border Gateway Protocol;Security;Protection;BGP;Security;Simulation;Defensive Strategies},
+  doi={10.1109/ISNCC62547.2024.10758948}}
 ```
 
 # Advanced Prefix Interception Attacks:
@@ -160,9 +174,7 @@ NOTE: To be updated after publication, this is from a preprint and is unofficial
 ### Advanced Prefix Interception Attacks Links
 
 * Github: (not yet public)
-* PyPi: (not yet public)
 * Paper: (in progress)
-* Unofficial paper: (in progress)
 
 ### Advanced Prefix Interception Attacks Citation:
 
@@ -177,9 +189,7 @@ NOTE: To be updated after publication, this is from a preprint and is unofficial
 ### ASPA++ Links
 
 * Github: (not yet public)
-* PyPi: (not yet public)
 * Paper: (in progress)
-* Unofficial paper: (in progress)
 
 ### ASPA++ Citation:
 
@@ -194,9 +204,7 @@ NOTE: To be updated after publication, this is from a preprint and is unofficial
 ### SAV Links
 
 * Github: (not yet public)
-* PyPi: (not yet public)
 * Paper: (in progress)
-* Unofficial paper: (in progress)
 
 ### SAV Citation:
 
