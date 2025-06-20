@@ -2,6 +2,8 @@
 
 # Stable releases
 
+* 13.0.9 Fixed a typo for the RAM check (and -> or); just an issue with the RAM warning, zero impact on simulations/accuracy
+* 13.0.8 Updated the license to be more open-source with MIT license
 * 13.0.7 Fixed an off by one error in the RoST BGP policy and added a test case for it
 * 13.0.6 Removed prepending logic in ASPA to be updated with the latest in the internet-draft, which states that the algorithm doesn't deal with prepending (unlike in earlier versions of the draft)
 * 13.0.5 Updated ASPA, ASRA, ASPAwN, and Path-End to all allow for ASes to not exist in the AS-Path under path poisoning scenarios. Before it would error out if there was an ASN in the AS-Path that did not exist
