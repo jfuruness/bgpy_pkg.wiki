@@ -2,6 +2,7 @@
 
 # Stable releases
 
+* 13.0.10 Update dependencies and supported Python versions
 * 13.0.9 Fixed a typo for the RAM check (and -> or); just an issue with the RAM warning, zero impact on simulations/accuracy
 * 13.0.8 Updated the license to be more open-source with MIT license
 * 13.0.7 Fixed an off by one error in the RoST BGP policy and added a test case for it
