@@ -6,9 +6,11 @@ Thanks to Cameron and Reynaldo for helping out a ton with this simulator and it'
 
 Also thanks to Reynaldo for the awesome name, love it.
 
-Thanks to Arvind for various bug fixes, updates, and our glorious BGPy website!
+Thanks to Arvind for various bug fixes, updates, and an inspiring BGP website! While it is not defunct it has inspired the current iteration!
 
 Thanks to Dr. Herzberg and Dr. Wang for employing me and allowing this project to be open source, as well as advising me throughout my research on BGP for my PhD.
+
+Thanks to Dan Foster for tutorial fixes :) 
 
 Thanks to Joel as well for the great feedback around BGPy and his contributions around ASPA (in particular the latest implementation comes from his PR!). It's been a pleasure working with you :)
 
