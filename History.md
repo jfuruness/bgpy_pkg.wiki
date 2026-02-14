@@ -2,6 +2,7 @@
 
 # Stable releases
 
+* 13.0.11 Updated ruff settings and some ruff fixes. Merged PR from Dan Foster fixing the tutorial, thanks Dan!
 * 13.0.10 Update dependencies and supported Python versions
 * 13.0.9 Fixed a typo for the RAM check (and -> or); just an issue with the RAM warning, zero impact on simulations/accuracy
 * 13.0.8 Updated the license to be more open-source with MIT license
