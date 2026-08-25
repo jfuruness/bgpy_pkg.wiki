@@ -2,6 +2,8 @@
 
 # Stable releases
 
+* 13.0.13 Updated graphing algorithm (Thanks Cooper and Amr!), Fixed accidental route leak typo (Thanks Amr!), added uv to ci/cd, updated some dev dependencies
+* 13.0.12 Minor bug fix surrounding UV dependencies
 * 13.0.11 Updated ruff settings and some ruff fixes. Merged PR from Dan Foster fixing the tutorial, thanks Dan!
 * 13.0.10 Update dependencies and supported Python versions
 * 13.0.9 Fixed a typo for the RAM check (and -> or); just an issue with the RAM warning, zero impact on simulations/accuracy
